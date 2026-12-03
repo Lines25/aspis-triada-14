@@ -1,0 +1,18 @@
+- type: jukebox
+  id: AspisJukeboxTrendAngelina
+  name: Trend Angelina - jon-YAKITORY feat. Hatsune Miku
+  artist: jon-YAKITORY feat. Hatsune Miku
+  path:
+    path: /Audio/_Aspis/Jukebox/trend_angelina.ogg
+- type: jukebox
+  id: AspisJukeboxKontonBoogie
+  name: Konton Boogie - jon-YAKITORY feat. Hatsune Miku
+  artist: jon-YAKITORY feat. Hatsune Miku
+  path:
+    path: /Audio/_Aspis/Jukebox/konton_boogie.ogg
+- type: jukebox
+  id: AspisJukeboxYamadaPerfect
+  name: Yamada Perfect - jon-YAKITORY feat. Hatsune Miku
+  artist: jon-YAKITORY feat. Hatsune Miku
+  path:
+    path: /Audio/_Aspis/Jukebox/yamada_perfect.ogg
