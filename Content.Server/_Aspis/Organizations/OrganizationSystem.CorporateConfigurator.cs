@@ -86,6 +86,7 @@ public sealed partial class OrganizationSystem
         access.RequiredSlot = Enumerable.Range(1, MaxOrganizationAccessSlots)
             .First(i => (newMask & (1 << (i - 1))) != 0);
         EnsureComp<OrganizationDoorAccessMaskComponent>(target).AllowedMask = newMask;
+        access.PredictionMask = newMask;
         Dirty(target, access);
 
         if (HasComp<OrganizationOutpostDoorComponent>(target))

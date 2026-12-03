@@ -62,6 +62,7 @@ public sealed class AspisPlanetaryAirspaceSystem : EntitySystem
     [Dependency] private ShuttleConsoleSystem _console = default!;
     [Dependency] private AspisWheatFieldSystem _wheat = default!;
     [Dependency] private AspisAgroStationSystem _agro = default!;
+    [Dependency] private AspisDefenceEncounterSystem _defence = default!;
     [Dependency] private AspisAgriculturalFlightSystem _agricultural = default!;
     [Dependency] private AspisAgroAftermathSystem _aftermath = default!;
     [Dependency] private AtmosphereSystem _atmos = default!;
@@ -104,6 +105,7 @@ public sealed class AspisPlanetaryAirspaceSystem : EntitySystem
 
     private sealed class Site
     {
+        public string? DefenceCode;
         public EntityUid AirMap;
         public EntityUid SurfaceMap;
         public EntityUid Beacon;
@@ -170,6 +172,13 @@ public sealed class AspisPlanetaryAirspaceSystem : EntitySystem
         => TryIssueTestRoute(player, out result, out _);
 
     public bool TryIssueTestRoute(EntityUid player, out string result, out EntityUid issuedDisk)
+        => TryIssuePlanetaryRoute(player, out result, out issuedDisk, null, 0, false);
+
+    public bool TryIssueDefenceRoute(EntityUid player, string code, int slot, bool robots, out string result)
+        => TryIssuePlanetaryRoute(player, out result, out _, code, slot, robots);
+
+    private bool TryIssuePlanetaryRoute(EntityUid player, out string result, out EntityUid issuedDisk,
+        string? defenceCode, int slot, bool robots)
     {
         issuedDisk = EntityUid.Invalid;
         result = "Не вдалося створити планетарний маршрут.";
@@ -181,14 +190,19 @@ public sealed class AspisPlanetaryAirspaceSystem : EntitySystem
             return false;
         }
 
+        if (defenceCode != null && (Deleted(player) || Transform(player).MapUid is null))
+            return false;
+        var existingSite = defenceCode == null ? _sites.LastOrDefault(s => s.DefenceCode == null &&
+            !Deleted(s.AirMap) && !Deleted(s.SurfaceMap)) : null;
         Site site;
-        if (_sites.Count > 0 && !Deleted(_sites[^1].AirMap) && !Deleted(_sites[^1].SurfaceMap))
+        if (existingSite != null)
         {
-            site = _sites[^1];
+            site = existingSite;
         }
         else
         {
-            if (_sites.Count >= MaxTestSitesPerRound)
+            if (defenceCode == null ? _sites.Count(s => s.DefenceCode == null) >= MaxTestSitesPerRound :
+                _sites.Count(s => s.DefenceCode != null) >= 5)
             {
                 result = "Ліміт тестових планетарних маршрутів у раунді вичерпано.";
                 return false;
@@ -237,12 +251,26 @@ public sealed class AspisPlanetaryAirspaceSystem : EntitySystem
                 // ShuttleConsoleSystem.FTL expects a beacon with the MAP as its
                 // Transform parent. The map entity itself has no map-parented
                 // coordinates, and shows an empty destination category in FTL UI.
-                site = new Site { AirMap = air.Value, SurfaceMap = ground.Value };
+                site = new Site { AirMap = air.Value, SurfaceMap = ground.Value, DefenceCode = defenceCode };
+                if (defenceCode != null)
+                {
+                    if (Transform(player).MapUid is not { } returnMap ||
+                        !_defence.TryDeploy(defenceCode, ground.Value, air.Value, returnMap, slot, robots))
+                    {
+                        result = "Не вдалося розгорнути оборонний комплекс.";
+                        return false;
+                    }
+                    _metadata.SetEntityName(air.Value, "Атмосфера: оборонний комплекс");
+                    _metadata.SetEntityName(ground.Value, "Поверхня: оборонний комплекс");
+                }
+                else
+                {
+                    // Failure of a custom expedition grid must not invalidate an FTL route.
+                    try { _agro.TryDeployStation(ground.Value); }
+                    catch (Exception ex) { Logger.Error($"Aspis Agro: station deployment failed: {ex}"); }
+                }
                 EnsureRouteBeacon(site);
                 _sites.Add(site);
-                // Failure of a custom expedition grid must not invalidate an FTL route.
-                try { _agro.TryDeployStation(ground.Value); }
-                catch (Exception ex) { Logger.Error($"Aspis Agro: station deployment failed: {ex}"); }
                 created = true;
             }
             catch (Exception e)
@@ -270,7 +298,8 @@ public sealed class AspisPlanetaryAirspaceSystem : EntitySystem
         var destination = EnsureComp<ShuttleDestinationCoordinatesComponent>(disk);
         destination.Destination = site.AirMap;
         Dirty(disk, destination);
-        _metadata.SetEntityName(disk, "Координати атмосферного коридору");
+        if (defenceCode != null) _defence.SetDisk(defenceCode, disk);
+        _metadata.SetEntityName(disk, defenceCode == null ? "Координати атмосферного коридору" : "Координати оборонного комплексу");
         _hands.TryPickupAnyHand(player, disk);
         // First refresh ran before any disk existed; send the new beacon and
         // destination to already-open helms as soon as this route is issued.
@@ -524,24 +553,30 @@ public sealed class AspisPlanetaryAirspaceSystem : EntitySystem
 
         if (!toAir)
         {
-            _agricultural.NotifyPlanetaryTransition(ship, site.SurfaceMap, site.AirMap, false, pilot);
             _wheat.ClearShipLanding(site.SurfaceMap, ship);
-            _agro.EnsureShipReceiver(ship, site.SurfaceMap);
-            var agroBearing = _agro.Bearing(ship, site.SurfaceMap);
+            string agroBearing;
+            if (site.DefenceCode is { } defenceCode)
+            {
+                _defence.NotifyLanding(defenceCode, ship, pilot);
+                agroBearing = _defence.Bearing(defenceCode, ship);
+            }
+            else
+            {
+                _agricultural.NotifyPlanetaryTransition(ship, site.SurfaceMap, site.AirMap, false, pilot);
+                _agro.EnsureShipReceiver(ship, site.SurfaceMap);
+                agroBearing = _agro.Bearing(ship, site.SurfaceMap);
+            }
             _popup.PopupEntity(agroBearing, pilot, pilot);
             if (_aftermath.IsActive(site.SurfaceMap))
                 _popup.PopupEntity(
                     "КАРАНТИН! Після гербіциду триває кислотний дощ. Для виходу потрібні захисний костюм, маска й активний балон. Нестабільні біокультури мають високу дослідницьку цінність.",
                     pilot, pilot, PopupType.MediumCaution);
-            // Handheld is the stock portable-radio channel (1330 kHz). Sender
-            // is a living pilot for correct speech/language handling; ship is
-            // the broadcast origin. A popup is retained as a radio fallback.
+            // Shared native Shortband (Traffic) notification for all planetary routes.
+            // The pilot remains the message source; the local mission transmitter
+            // supplies the radio origin. The popup remains a fallback.
             try
             {
-                if (_prototypes.TryIndex<RadioChannelPrototype>("Handheld", out var channel))
-                    _radio.SendRadioMessage(pilot,
-                        $"[Планетарна служба] Посадку завершено. {agroBearing}",
-                        channel, ship);
+                _defence.BroadcastLandingBearing(pilot, agroBearing);
             }
             catch (Exception ex)
             {
@@ -560,7 +595,8 @@ public sealed class AspisPlanetaryAirspaceSystem : EntitySystem
             if (site.InitiallyNoFtl.TryGetValue(ship, out var hadNoFtl) && !hadNoFtl)
                 RemComp<NoFTLComponent>(ship);
             PrepareAtmosphericFlight(ship, site);
-            _agricultural.NotifyPlanetaryTransition(ship, site.SurfaceMap, site.AirMap, true, pilot);
+            if (site.DefenceCode == null)
+                _agricultural.NotifyPlanetaryTransition(ship, site.SurfaceMap, site.AirMap, true, pilot);
             if (TryComp<ShuttleComponent>(ship, out var poweredShip) &&
                 poweredShip.Enabled && poweredShip.LinearThrusters.Any(t => t.Count > 0))
             {
@@ -725,8 +761,9 @@ public sealed class AspisPlanetaryAirspaceSystem : EntitySystem
             site.LaunchThrust.Add(ship); // also FTL -> air, not only surface -> air
             // Direct FTL arrival must register the same physical installed
             // sprayer as a normal NAV takeoff, never create another air map.
-            _agricultural.NotifyPlanetaryTransition(ship, site.SurfaceMap,
-                site.AirMap, true, EntityUid.Invalid);
+            if (site.DefenceCode == null)
+                _agricultural.NotifyPlanetaryTransition(ship, site.SurfaceMap,
+                    site.AirMap, true, EntityUid.Invalid);
         }
         // FTL and normal shuttle logic restore DampingModifier from BodyModifier.
         // Change both so it stays inertial during the atmospheric flight.

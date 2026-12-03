@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Off/on sprites supplied by contributor; destroyed state derived from those sprites. Verify contributor attribution and license before upstream distribution.",
+  "size": {
+    "x": 32,
+    "y": 96
+  },
+  "states": [
+    {
+      "name": "off"
+    },
+    {
+      "name": "on"
+    },
+    {
+      "name": "destroyed"
+    }
+  ]
+}

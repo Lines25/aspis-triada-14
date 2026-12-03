@@ -65,6 +65,9 @@ public sealed partial class OrganizationSystem
     {
         if (TerminatingOrDeleted(target) || Transform(target).GridUid is not { } gridUid)
             return false;
+        // Active contract grids are corporate property for access checks, not fleet ships.
+        if (IsActiveSpaceVaultProperty(gridUid, orgId))
+            return true;
         if (_spawnedOrganizationOutposts.TryGetValue(orgId, out var outpost) && !TerminatingOrDeleted(outpost.Grid) && outpost.Grid == gridUid)
             return true;
         if (TryComp<OrganizationFleetShuttleComponent>(gridUid, out var fleet) && fleet.OrganizationId == orgId)
@@ -136,6 +139,7 @@ public sealed partial class OrganizationSystem
         access.RequiredSlot = card.PrimarySlot;
         EnsureComp<OrganizationDoorAccessMaskComponent>(uid).AllowedMask =
             1 << (card.PrimarySlot - 1);
+        access.PredictionMask = 1 << (card.PrimarySlot - 1);
         Dirty(uid, access);
         // The corporate authorization is performed by BeforeDoorOpenedEvent.
         // Leaving the stock station tags in place would incorrectly reject a

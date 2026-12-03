@@ -483,6 +483,14 @@ namespace Content.Server.Construction
 
             var startNode = constructionGraph.Nodes[constructionPrototype.StartNode];
             var targetNode = constructionGraph.Nodes[constructionPrototype.TargetNode];
+            if (_defenceConstruction.Blocks(location, prototypeName) ||
+                (targetNode.Entity.GetId(user, user, new(EntityManager)) is { } targetPrototype &&
+                 _defenceConstruction.Blocks(location, targetPrototype)))
+            {
+                _popup.PopupEntity("На цьому комплексі не можна будувати стіни та вікна.", user, user);
+                RaiseNetworkEvent(new AckStructureConstructionMessage(ack), user);
+                return false;
+            }
             var pathFind = constructionGraph.Path(startNode.Name, targetNode.Name);
 
             if (senderSession is {} session) // Goobstation - ignore check for constructor

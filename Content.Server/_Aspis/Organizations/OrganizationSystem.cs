@@ -270,6 +270,7 @@ public sealed partial class OrganizationSystem : EntitySystem
         public string DiscordLink = string.Empty;
         public byte[] Banner = [];
         public long Treasury;
+        public long SpaceVaultEscrow; // Persisted collateral for the round-local security contract.
         public int InitialInvestment;
         public int SectorInfluenceBp;
         public int IndustryInfluenceBp;
@@ -424,7 +425,7 @@ public sealed partial class OrganizationSystem : EntitySystem
         SubscribeLocalEvent<OrganizationConsoleComponent, OrganizationPrintOutpostToolMessage>(OnPrintOutpostTool);
         SubscribeLocalEvent<OrganizationConsoleComponent, OrganizationConfigureOutpostListingMessage>(OnConfigureOutpostListing);
         SubscribeLocalEvent<OrganizationOutpostDoorComponent, OrganizationOutpostAccessCheckEvent>(OnOrganizationReaderCheck);
-        SubscribeLocalEvent<OrganizationPropertyAccessReaderComponent, Content.Shared.Doors.BeforeDoorOpenedEvent>(OnCorporateDoorAccess);
+        SubscribeLocalEvent<OrganizationPropertyAccessReaderComponent, Content.Shared.Doors.BeforeDoorOpenedEvent>(OnCorporateDoorAccessNative);
         SubscribeLocalEvent<OrganizationOutpostDoorComponent, Content.Shared.Doors.BeforeDoorOpenedEvent>(OnLegacyOutpostDoorAccess);
         SubscribeLocalEvent<OrganizationOutpostConfiguratorComponent, ComponentInit>(OnAdvancedConfiguratorInit);
         SubscribeLocalEvent<OrganizationOutpostConfiguratorComponent, ComponentRemove>(OnAdvancedConfiguratorRemoved);
@@ -510,6 +511,7 @@ public sealed partial class OrganizationSystem : EntitySystem
             Content.Shared.Interaction.InteractUsingEvent>(OnFactionServiceWreckTerminal);
         SubscribeLocalEvent<AspisFactionWreckInspectionComponent,
             AspisFactionWreckToolCompletedEvent>(OnFactionWreckToolCompleted);
+        InitializeSpaceVaults();
         SubscribeLocalEvent<RoundRestartCleanupEvent>(OnRoundRestart);
         SubscribeLocalEvent<RoundStartingEvent>(OnOutpostRoundStarting);
 
@@ -682,6 +684,7 @@ public sealed partial class OrganizationSystem : EntitySystem
     {
         base.Update(frameTime);
         var now = _gameTiming.CurTime;
+        TickSpaceVaults();
         UpdateFactionLocators();
         TickFrontierRoutes();
         if (now >= _nextQuotaSweep)
@@ -1372,6 +1375,7 @@ public sealed partial class OrganizationSystem : EntitySystem
                 DiscordLink = org.DiscordLink,
                 Banner = (byte[])org.Banner.Clone(),
                 Treasury = org.Treasury,
+                SpaceVaultEscrow = org.SpaceVaultEscrow,
                 InitialInvestment = org.InitialInvestment,
                 SectorInfluenceBp = org.SectorInfluenceBp,
                 IndustryInfluenceBp = org.IndustryInfluenceBp,
@@ -1542,6 +1546,7 @@ public sealed partial class OrganizationSystem : EntitySystem
                 !ValidExternalInvestors(data.ExternalInvestors) || data.CapitalSpent < 0 || data.GrossRevenue < 0 || data.OperatingCosts < 0 ||
                 data.DailyGrossRevenue is < 0 or > DailyCompanyRevenueLimit ||
                 data.EntryFee is < 0 or > MaxEntryFee || data.Treasury is < 0 or > MaxTreasury ||
+                (data.SpaceVaultEscrow != 0 && (!ValidSpaceVaultEscrow(data.SpaceVaultEscrow) || data.Kind != OrganizationKind.Company || data.Industry != OrganizationIndustry.Security)) ||
                 data.InitialInvestment is < 0 or > MaxInitialInvestment || !ValidShares(data.BudgetShares) ||
                 data.PayrollPerMember is < 0 or > MaxPayrollPerMember ||
                 data.PayrollProfitPercent is < 0 or > 60 ||
@@ -1679,6 +1684,7 @@ public sealed partial class OrganizationSystem : EntitySystem
                 DiscordLink = data.DiscordLink ?? string.Empty,
                 Banner = data.Banner ?? [],
                 Treasury = data.Treasury,
+                SpaceVaultEscrow = data.SpaceVaultEscrow,
                 InitialInvestment = data.InitialInvestment,
                 SectorInfluenceBp = data.SectorInfluenceBp,
                 IndustryInfluenceBp = data.IndustryInfluenceBp,
@@ -1997,7 +2003,10 @@ public sealed partial class OrganizationSystem : EntitySystem
         var before = Snapshot();
         apply();
         if (_store.Save(Snapshot()))
+        {
+            RememberSpaceVaultMembers();
             return true;
+        }
         Restore(before);
         return false;
     }
@@ -2094,6 +2103,7 @@ public sealed partial class OrganizationSystem : EntitySystem
             });
         }
 
+        GrantSecurityStarterAccess(org);
         var totalDebit = args.Investment + FoundingCost(args.Kind, args.IsPrivate);
         if (!_bank.TryBankWithdraw(actor, totalDebit))
         {
@@ -3226,6 +3236,7 @@ public sealed partial class OrganizationSystem : EntitySystem
         ResetFrontierRoutesForRound();
         _factionWreckMapsCreatedThisRound = 0;
         _factionPlanetMapsCreatedThisRound = 0;
+        ResetSpaceVaultsForRound();
         _sectorQuotaClaims.Clear();
         _sectorQuotaOffers.Clear();
         _factionNextTaskAt.Clear();

@@ -1,5 +1,6 @@
 using Content.Shared.Access;
 using Content.Shared.Access.Systems;
+using Content.Shared._Aspis.Organizations;
 using JetBrains.Annotations;
 using Robust.Shared.Prototypes;
 
@@ -113,6 +114,22 @@ public sealed partial class TurretTargetSettingsSystem : EntitySystem
     [PublicAPI]
     public bool EntityIsTargetForTurret(Entity<TurretTargetSettingsComponent> ent, EntityUid target)
     {
+        // Aspis: check the actual corporate ID, not global station access tags.
+        // A vault sentry only engages people on its own grid, never visiting ships.
+        if (HasComp<AspisSpaceVaultTurretComponent>(ent.Owner))
+        {
+            if (!HasComp<OrganizationPropertyAccessReaderComponent>(ent.Owner) ||
+                HasComp<AspisSpaceVaultTurretComponent>(target) ||
+                !TryComp<TransformComponent>(ent.Owner, out var turretTransform) ||
+                !TryComp<TransformComponent>(target, out var targetTransform) ||
+                turretTransform.GridUid is not { } grid || targetTransform.GridUid != grid)
+                return false;
+
+            var ev = new OrganizationPropertyAccessCheckEvent(target);
+            RaiseLocalEvent(ent.Owner, ev);
+            return !ev.Authorized;
+        }
+
         var accessLevels = _accessReader.FindAccessTags(target);
 
         if (accessLevels.Contains(_accessLevelBorg))

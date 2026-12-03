@@ -280,6 +280,7 @@ public sealed class OrganizationRecord
     public string DiscordLink { get; set; } = string.Empty;
     public byte[] Banner { get; set; } = [];
     public long Treasury { get; set; }
+    public long SpaceVaultEscrow { get; set; }
     public int InitialInvestment { get; set; }
     public int SectorInfluenceBp { get; set; }
     public int IndustryInfluenceBp { get; set; }

@@ -831,7 +831,8 @@ public sealed partial class OrganizationConsoleWindow : DefaultWindow
                     FontColorOverride = Color.FromHex("#BECBD7") });
             if (!quota.IsFactionOperation)
             {
-                AddMetric(body, "Обсяг", quota.Workflow == OrganizationQuotaWorkflow.ConstructionYard
+                AddMetric(body, "Обсяг", quota.Workflow == OrganizationQuotaWorkflow.PlanetaryDefence
+                    ? $"{quota.Units} хвиль" : quota.Workflow == OrganizationQuotaWorkflow.ConstructionYard
                     ? "1 контрактний корабель" : quota.Workflow == OrganizationQuotaWorkflow.AgriculturalExport && quota.Slot == 4
                     ? "1 колба гербіциду · обробка поля" : quota.Workflow == OrganizationQuotaWorkflow.MedicalTreatment
                     ? $"{quota.Units} пацієнтів" : quota.ScenarioId == "company.delivery.frontier"
@@ -878,6 +879,7 @@ public sealed partial class OrganizationConsoleWindow : DefaultWindow
                         OrganizationQuotaWorkflow.MedicalTreatment => "Реальна допомога пацієнтам",
                         OrganizationQuotaWorkflow.AgriculturalExport when quota.Slot == 4 => "Отримати диск і флетпак · забрати колбу · заправити · увімкнути розпилення",
                         OrganizationQuotaWorkflow.ConstructionYard => "Ремонт корпусу на секторній верфі",
+                        OrganizationQuotaWorkflow.PlanetaryDefence => "Посадка · підготовка · відбиття всіх хвиль",
                         _ => "Вантажні ящики з накладною"
                     });
             }
@@ -962,6 +964,8 @@ public sealed partial class OrganizationConsoleWindow : DefaultWindow
             AddMetric(body, "Прийняв", quota.AssignedTo + (quota.AssignedToMe ? " (ви)" : ""));
             AddMetric(body, "Прогрес", quota.IsFactionOperation
                 ? $"{quota.FactionSteps.Count(step => step.Completed)} / {quota.FactionSteps.Length} етапів"
+                : quota.Workflow == OrganizationQuotaWorkflow.PlanetaryDefence
+                ? $"{quota.Delivered} / {quota.Units} хвиль"
                 : quota.Workflow == OrganizationQuotaWorkflow.MedicalTreatment
                 ? $"{quota.Delivered} / {quota.Units} пацієнтів"
                 : quota.Workflow == OrganizationQuotaWorkflow.ConstructionYard
@@ -1027,9 +1031,17 @@ public sealed partial class OrganizationConsoleWindow : DefaultWindow
                         : "Здача вантажу: відповідний торговий пост A–D",
                     FontColorOverride = Color.FromHex("#9DB7C8")
                 });
-            var release = new Button { Text = "Відмовитися від завдання", MinHeight = 31,
+            if (quota.Workflow == OrganizationQuotaWorkflow.SpaceVault)
+            {
+                AddMetric(body, "Збережено / всього", $"{quota.Delivered} / {quota.Units}");
+                body.AddChild(new Label { Text = WrapText(quota.LastInspectionReport, 43),
+                    FontColorOverride = Color.FromHex("#E5CB69") });
+            }
+            var release = new Button { Text = quota.Workflow == OrganizationQuotaWorkflow.SpaceVault
+                    ? "Відмова недоступна" : "Відмовитися від завдання", MinHeight = 31,
                 Disabled = (quota.IsFactionOperation && quota.Delivered > 0) ||
-                    quota.Workflow == OrganizationQuotaWorkflow.ConstructionYard };
+                    quota.Workflow == OrganizationQuotaWorkflow.ConstructionYard ||
+                    quota.Workflow == OrganizationQuotaWorkflow.SpaceVault };
             release.OnPressed += _ => QuotaReleaseRequested?.Invoke(org.Id, quota.Category, quota.Slot);
             body.AddChild(release);
             _quotaActionsBody.AddChild(panel);
@@ -1043,16 +1055,18 @@ public sealed partial class OrganizationConsoleWindow : DefaultWindow
                 Color.FromHex("#E6BD76"));
         var completed = _state.SectorQuotas.Count(q => q.ReservedByUs && q.Completed && !q.SettlementPending);
         if (completed > 0)
-            AddMetric(_quotaActionsBody, "Виконано цього раунду", completed.ToString(),
+            AddMetric(_quotaActionsBody, "Завершено цього раунду", completed.ToString(),
                 Color.FromHex("#A4D4B2"));
         foreach (var finished in _state.SectorQuotas.Where(q => q.ReservedByUs && q.Completed &&
                      (q.Workflow == OrganizationQuotaWorkflow.PharmaceuticalExport ||
-                      q.Workflow == OrganizationQuotaWorkflow.ConstructionYard) &&
+                      q.Workflow == OrganizationQuotaWorkflow.ConstructionYard ||
+                      q.Workflow == OrganizationQuotaWorkflow.SpaceVault) &&
                      !string.IsNullOrWhiteSpace(q.LastInspectionReport)))
         {
             var report = BuildQuotaCard(finished, out var details);
             AddMetric(details, "Завершена квота", finished.Code);
             AddMetric(details,
+                finished.Workflow == OrganizationQuotaWorkflow.SpaceVault ? "Збережено вантажу" :
                 finished.Workflow == OrganizationQuotaWorkflow.ConstructionYard
                     ? "Відновлення корпусу" : "Якість поставки",
                 $"{finished.LastInspectionQuality}%",
@@ -1162,8 +1176,12 @@ public sealed partial class OrganizationConsoleWindow : DefaultWindow
 
     private static QuotaBoardType ClassifyQuotaBoardType(OrganizationQuotaEntry quota)
     {
+        if (quota.Workflow == OrganizationQuotaWorkflow.SpaceVault)
+            return QuotaBoardType.Space;
         // Q2.5E: the farm mission is a planetary activity, not generic cargo.
         // Preserve all existing industry, faction, shipyard, and frontier routes.
+        if (quota.Workflow == OrganizationQuotaWorkflow.PlanetaryDefence)
+            return QuotaBoardType.Planetary;
         if (quota.Workflow == OrganizationQuotaWorkflow.AgriculturalExport)
             return quota.Slot == 4 ? QuotaBoardType.Planetary : QuotaBoardType.Space;
         if (quota.ScenarioId == "company.delivery.frontier")
@@ -1269,7 +1287,7 @@ public sealed partial class OrganizationConsoleWindow : DefaultWindow
 
     private static PanelContainer BuildQuotaCard(OrganizationQuotaEntry quota, out BoxContainer body)
     {
-        var difficulty = OrganizationQuotaRules.Difficulty(quota.Slot);
+        var difficulty = quota.Workflow == OrganizationQuotaWorkflow.SpaceVault ? quota.Slot - 3 : OrganizationQuotaRules.Difficulty(quota.Slot);
         var ribbonColor = difficulty switch
         {
             1 => Color.FromHex("#75BD88"),
@@ -1299,7 +1317,7 @@ public sealed partial class OrganizationConsoleWindow : DefaultWindow
         header.AddChild(new Label { Text = WrapText(quota.Title, 38), HorizontalExpand = true,
             FontColorOverride = Color.FromHex("#E4ECF4") });
         header.AddChild(new Label { Text = new string('★', difficulty),
-            ToolTip = OrganizationQuotaRules.DifficultyName(quota.Slot), FontColorOverride = ribbonColor });
+            ToolTip = OrganizationQuotaRules.DifficultyName(quota.Workflow == OrganizationQuotaWorkflow.SpaceVault ? quota.Slot - 4 : quota.Slot), FontColorOverride = ribbonColor });
         body.AddChild(header);
         row.AddChild(body);
         card.AddChild(row);
