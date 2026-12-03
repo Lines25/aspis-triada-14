@@ -1,6 +1,9 @@
 using Content.Server.DeviceLinking.Components;
 using Content.Server.DeviceNetwork;
 using Content.Shared.Interaction;
+using Content.Shared._Aspis.Organizations;
+using Content.Shared.Access.Systems;
+using Content.Shared.Popups;
 using Robust.Shared.Audio;
 using Robust.Shared.Audio.Systems;
 
@@ -10,6 +13,8 @@ public sealed partial class SignalSwitchSystem : EntitySystem
 {
     [Dependency] private DeviceLinkSystem _deviceLink = default!;
     [Dependency] private SharedAudioSystem _audio = default!;
+    [Dependency] private AccessReaderSystem _accessReader = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
 
     public override void Initialize()
     {
@@ -28,6 +33,16 @@ public sealed partial class SignalSwitchSystem : EntitySystem
     {
         if (args.Handled || !args.Complex)
             return;
+
+        // Authorize the actual player at the signal source. Door receivers may
+        // then process ordinary actor-less Open/Close signals on a vault.
+        if (HasComp<OrganizationPropertyAccessReaderComponent>(uid) &&
+            !_accessReader.IsAllowed(args.User, uid))
+        {
+            _popup.PopupEntity("Доступ заборонено.", uid, args.User);
+            args.Handled = true;
+            return;
+        }
 
         comp.State = !comp.State;
         _deviceLink.InvokePort(uid, comp.State ? comp.OnPort : comp.OffPort);

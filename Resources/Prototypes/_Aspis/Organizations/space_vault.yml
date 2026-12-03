@@ -1,0 +1,155 @@
+# Styled like a route crate so it visually fits cargo depots / Trade Mall deliveries.
+# Still not ordinary contraband: sale is handled by the Aspis space-vault contract logic.
+- type: entity
+  parent: CrateTradeBaseSecure
+  id: AspisStrategicVaultContainer
+  name: опломбований вантажний контейнер
+  description: Герметичний контрактний контейнер з вантажем обмеженого доступу. Відкриття не передбачене конструкцією. Відчуження регулюється контрактом охорони.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: AspisSpaceVaultCargo
+  - type: CargoSellBlacklist
+  - type: TradeCrate
+    valueAtDestination: 90000
+    valueElsewhere: 0
+    expressDeliveryDuration: 0
+    expressOnTimeBonus: 0
+    expressLatePenalty: 0
+  - type: Icon
+    sprite: _NF/Structures/Storage/Crates/tradelight.rsi
+    state: icon
+  - type: Sprite
+    noRot: true
+    sprite: _NF/Structures/Storage/Crates/tradelight.rsi
+    layers:
+    - state: icon
+    - sprite: _NF/Interface/Misc/cargo_destination_icons.rsi
+      state: cargo_other
+      offset: 0.275,-0.265
+      map: ["enum.TradeCrateVisualLayers.Icon"]
+      visible: false
+    - sprite: _NF/Interface/Misc/cargo_destination_icons.rsi
+      state: cargo_priority_inactive
+      offset: 0.025,-0.265
+      map: ["enum.TradeCrateVisualLayers.Priority"]
+      visible: false
+    - state: paper
+      sprite: Structures/Storage/Crates/labels.rsi
+      offset: "-0.5,0"
+      map: ["enum.PaperLabelVisuals.Layer"]
+  - type: RadarBlip
+    radarColor: "#FFCCCB"
+    scale: 1.5
+    shape: hexagon
+    visibleFromOtherGrids: true
+    maxDistance: 256
+  - type: Damageable
+    damageContainer: Inorganic
+    damageModifierSet: StrongMetallic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 150
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: StaticPrice
+    price: 0
+
+# Internal autonomous sentry, not the manually operated L85 ship artillery.
+- type: entity
+  parent: WeaponTurretLaserHostileNF
+  id: AspisSpaceVaultLaserTurret
+  name: охоронна турель
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: AspisSpaceVaultTurret
+  - type: TurretTargetSettings
+    exemptAccessLevels: []
+  - type: HTN
+    rootTask:
+      task: AspisSpaceVaultTurretCompound
+    blackboard:
+      AggroVisionRadius: !type:Single
+        12
+      VisionRadius: !type:Single
+        12
+      RangedRange: !type:Single
+        12
+      RotateSpeed: !type:Single
+        3.141
+      SoundTargetInLOS: !type:SoundPathSpecifier
+        path: /Audio/Effects/double_beep.ogg
+
+# Use actual player bodies rather than the stock faction-hostility candidate list.
+# TurretTargetingCon calls the corporate ID check in TurretTargetSettingsSystem.
+- type: utilityQuery
+  id: AspisSpaceVaultGunTargets
+  query:
+    - !type:ComponentQuery
+      components:
+        - type: MindContainer
+        - type: MobState
+  considerations:
+    - !type:TargetIsAliveCon
+      curve: !type:BoolCurve
+    - !type:TargetIsCritCon
+      curve: !type:InverseBoolCurve
+    - !type:TurretTargetingCon
+      curve: !type:BoolCurve
+    - !type:TargetDistanceCon
+      curve: !type:PresetCurve
+        preset: TargetDistance
+    - !type:TargetHealthCon
+      curve: !type:PresetCurve
+        preset: TargetHealth
+    - !type:TargetAccessibleCon
+      curve: !type:BoolCurve
+    - !type:GunTargetGoodCon
+      curve: !type:BoolCurve
+
+- type: htnCompound
+  id: AspisSpaceVaultTurretCompound
+  branches:
+    - tasks:
+        - !type:HTNPrimitiveTask
+          operator: !type:UtilityOperator
+            proto: AspisSpaceVaultGunTargets
+        - !type:HTNPrimitiveTask
+          preconditions:
+            - !type:KeyExistsPrecondition
+              key: Target
+          operator: !type:GunOperator
+            targetKey: Target
+            requireLOS: true
+          services:
+            - !type:UtilityService
+              id: AspisVaultRangedService
+              proto: AspisSpaceVaultGunTargets
+              key: Target
+    - tasks:
+        - !type:HTNCompoundTask
+          task: IdleSpinCompound
+
+# Only the external perimeter mesh uses this variant. Glass, ordinary grilles,
+# internal walls and the rest of the sector retain their original collision layers.
+- type: entity
+  parent: Grille
+  id: AspisSpaceVaultPerimeterGrille
+  name: захисна сітка
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: AspisSpaceVaultFence
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.5,-0.5,0.5,0.5"
+        layer:
+        - HighImpassable
+        - MidImpassable
+        - LowImpassable
+        - BulletImpassable
+        - InteractImpassable

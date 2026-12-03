@@ -80,7 +80,7 @@ public sealed partial class OrganizationSystem
     private void TryFinalizeLiquidation(Organization company)
     {
         CloseOpenMarketOrders(company);
-        if (company.Treasury != 0 || company.MarketOrders.Count != 0 ||
+        if (company.Treasury != 0 || company.SpaceVaultEscrow != 0 || company.MarketOrders.Count != 0 ||
             company.DividendAccounts.Any(d => d.Available != 0 || d.Pending != 0) ||
             company.PayrollAccounts.Any(p => p.Available != 0 || p.Pending != 0) ||
             company.MarketCash.Any(w => w.Available != 0 || w.Pending != 0) ||

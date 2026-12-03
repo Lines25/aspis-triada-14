@@ -1,5 +1,6 @@
 using System.Linq;
 using Content.Shared.Access.Components;
+using Content.Shared._Aspis.Organizations;
 using Content.Shared.Access.Systems;
 using Content.Shared.Administration.Logs;
 using Content.Shared.Damage;
@@ -343,7 +344,11 @@ public abstract partial class SharedDoorSystem : EntitySystem
         if (!CanOpen(uid, door, user, quiet))
             return false;
 
-        StartOpening(uid, door, user, predicted);
+        // Card-based company readers now have replicated prediction data. Only
+        // legacy outpost membership readers still require a server-only sound.
+        var legacyCorporate = HasComp<OrganizationOutpostDoorComponent>(uid) &&
+                              !HasComp<OrganizationPropertyAccessReaderComponent>(uid);
+        StartOpening(uid, door, user, predicted && !legacyCorporate);
 
         return true;
     }
@@ -359,6 +364,12 @@ public abstract partial class SharedDoorSystem : EntitySystem
         var ev = new BeforeDoorOpenedEvent() { User = user };
         RaiseLocalEvent(uid, ev);
         if (ev.Cancelled)
+            return false;
+
+        // Only the legacy membership reader lacks client prediction data.
+        // Card-based readers use the regular HasAccess / Deny path on both peers.
+        if (_net.IsClient && HasComp<OrganizationOutpostDoorComponent>(uid) &&
+            !HasComp<OrganizationPropertyAccessReaderComponent>(uid))
             return false;
 
         if (!HasAccess(uid, user, door))
@@ -659,7 +670,16 @@ public abstract partial class SharedDoorSystem : EntitySystem
     /// </summary>
     public bool HasAccess(EntityUid uid, EntityUid? user = null, DoorComponent? door = null, AccessReaderComponent? access = null)
     {
-        // TODO network AccessComponent for predicting doors
+        // Corporate card access is a separate namespace, even if the stock
+        // reader has no station tags or the game mode enables station access.
+        // The server answers from the live registry; the client predicts from
+        // replicated reader/card data. A failed check reaches the normal Deny.
+        if (user is { } actor && HasComp<OrganizationPropertyAccessReaderComponent>(uid))
+        {
+            var check = new OrganizationPropertyAccessCheckEvent(actor);
+            RaiseLocalEvent(uid, check);
+            return check.Authorized;
+        }
 
         // if there is no "user" we skip the access checks. Access is also ignored in some game-modes.
         if (user == null || AccessType == AccessTypes.AllowAll)

@@ -200,6 +200,12 @@ public sealed class OrganizationEntry(
     public OrganizationFactionFocus[] FactionFoci = [];
     public bool IsPrivate = isPrivate;
     public bool RosterPublic = true;
+    public bool InvestorsPublic;
+    public long ExternalInvestmentTotal;
+    public int ExternalInvestorCount;
+    public bool InvestorListVisible;
+    public OrganizationInvestorEntry[] ExternalInvestors = [];
+    public int InvestmentDemandPercent;
     public int EntryFee = entryFee;
     public string Color = color;
     public int Members = members;
@@ -283,7 +289,7 @@ public sealed class OrganizationCastVoteMessage(Guid organization, Guid vote, bo
 }
 
 [Serializable, NetSerializable]
-public enum OrganizationStockOrder : byte { Buy, Sell, Issue }
+public enum OrganizationStockOrder : byte { Buy, Sell, Issue, ExternalInvestment }
 
 [Serializable, NetSerializable]
 public sealed class OrganizationStockEntry(Guid id, string name, string color, int quote,
@@ -321,6 +327,11 @@ public sealed class OrganizationTradeAlertEntry(DateTime utc, string company, st
     public bool Flagged = flagged;
     // Stable server-supplied key for flagged evidence only; never trust it as an authorization token.
     public string SourceKey = string.Empty;
+    public string Operation = string.Empty;
+    public string Reason = string.Empty;
+    public string Counterparty = string.Empty;
+    public long Amount;
+    public int Quantity;
 }
 
 [Serializable, NetSerializable]
@@ -486,6 +497,8 @@ public sealed class OrganizationConsoleState(
     public OrganizationMemberEntry[] Members = members;
     public OrganizationApplicationEntry[] Applications = applications;
     public string Notice = notice;
+    // Private snapshot of the current organization's one-time purchase, independent of its active mode.
+    public bool PrivateAccessPurchased;
     public long Treasury = treasury;
     public int PersonalBalance = personalBalance;
     public int InitialInvestment = initialInvestment;
@@ -523,6 +536,8 @@ public sealed class OrganizationConsoleState(
     public bool CanClaimLeadership;
     public int OnlineMembers;
     public OrganizationOperatingPolicy OperatingPolicy;
+    public OrganizationMarketProgram MarketProgram;
+    public int MarketProgramCycles;
     public OrganizationPermission UserPermissions;
     public OrganizationPermission DeputyPermissions;
     public OrganizationPermission OfficerPermissions;
@@ -640,6 +655,7 @@ public sealed class OrganizationCreateMessage(
     public string Color = color;
     public int Investment = investment;
     public bool RosterPublic = true;
+    public bool InvestorsPublic;
     public int Marketing = marketing;
     public int Logistics = logistics;
     public int Security = security;
@@ -771,7 +787,9 @@ public enum OrganizationQuotaWorkflow : byte
     // Keep previous workflow byte IDs stable for older versions and saved data.
     PharmaceuticalExport,
     // Server-verified restoration of a physical ship at a sector shipyard.
-    ConstructionYard
+    ConstructionYard,
+    PlanetaryDefence,
+    SpaceVault
 }
 
 // A faction's registered sector infrastructure (not a live spawned grid).
@@ -919,6 +937,7 @@ public static class OrganizationQuotaRules
             OrganizationIndustry.Mining => OrganizationQuotaWorkflow.MiningExport,
             OrganizationIndustry.Construction => OrganizationQuotaWorkflow.ConstructionYard,
             OrganizationIndustry.Manufacturing => OrganizationQuotaWorkflow.IndustrialExport,
+            OrganizationIndustry.Security => OrganizationQuotaWorkflow.PlanetaryDefence,
             _ => OrganizationQuotaWorkflow.SectorService
         };
     }
@@ -980,6 +999,8 @@ public static class OrganizationQuotaRules
         OrganizationQuotaWorkflow.MiningExport => "Експорт руди й ресурсів в ящиках",
         OrganizationQuotaWorkflow.IndustrialExport => "Постачання промислових партій",
         OrganizationQuotaWorkflow.ConstructionYard => "Відновлення контрактного корабля на секторній верфі",
+        OrganizationQuotaWorkflow.PlanetaryDefence => "Планетарна оборона",
+        OrganizationQuotaWorkflow.SpaceVault => "Охорона сховища в секторі",
         OrganizationQuotaWorkflow.TradeExport => "Експорт торговельних товарів через Cargo",
         OrganizationQuotaWorkflow.MedicalTreatment => "Медична допомога: підтверджене лікування пацієнтів",
         OrganizationQuotaWorkflow.PharmaceuticalExport => "Експорт фармацевтичної продукції через Cargo",
@@ -1082,7 +1103,7 @@ public static class OrganizationQuotaRules
                 $"Підготуйте {crates} ящиків промислових матеріалів, від {ExportItemsPerCrate(workflow, slot)} одиниць на ящик. Прикріпіть накладну й здайте через Cargo.",
             OrganizationQuotaWorkflow.ConstructionYard =>
                 "На спільній космічній мапі буде розгорнуто нерухому секторну верф із пошкодженим кораблем. " +
-                "Привезіть будматеріали з Trade Mall, відновіть усі відсутні частини корпусу й " +
+                "Привезіть будматеріали з Auric Trade Center, відновіть усі відсутні частини корпусу й " +
                 "утримуйте його цілісним 20 секунд для серверної інспекції. " +
                 "Створення поста відбувається під час прийняття замовлення; інший Cargo-експорт не зараховується.",
             OrganizationQuotaWorkflow.TradeExport =>
@@ -1499,4 +1520,18 @@ public static class OrganizationFleetRules
     public const int MinimumRentalPrice = 1_000;
     public const int MaximumRentalPrice = 20_000;
     public const int MaximumSimultaneousRentals = 8;
+}
+
+[Serializable, NetSerializable]
+public sealed class OrganizationInvestorEntry(string name, long amount)
+{
+    public string Name = name;
+    public long Amount = amount;
+}
+
+[Serializable, NetSerializable]
+public sealed class OrganizationExternalInvestmentMessage(Guid organization, int amount) : BoundUserInterfaceMessage
+{
+    public Guid Organization = organization;
+    public int Amount = amount;
 }
