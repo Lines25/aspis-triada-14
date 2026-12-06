@@ -787,7 +787,9 @@ public enum OrganizationQuotaWorkflow : byte
     // Keep previous workflow byte IDs stable for older versions and saved data.
     PharmaceuticalExport,
     // Server-verified restoration of a physical ship at a sector shipyard.
-    ConstructionYard
+    ConstructionYard,
+    PlanetaryDefence,
+    SpaceVault
 }
 
 // A faction's registered sector infrastructure (not a live spawned grid).
@@ -935,6 +937,7 @@ public static class OrganizationQuotaRules
             OrganizationIndustry.Mining => OrganizationQuotaWorkflow.MiningExport,
             OrganizationIndustry.Construction => OrganizationQuotaWorkflow.ConstructionYard,
             OrganizationIndustry.Manufacturing => OrganizationQuotaWorkflow.IndustrialExport,
+            OrganizationIndustry.Security => OrganizationQuotaWorkflow.PlanetaryDefence,
             _ => OrganizationQuotaWorkflow.SectorService
         };
     }
@@ -996,6 +999,8 @@ public static class OrganizationQuotaRules
         OrganizationQuotaWorkflow.MiningExport => "Експорт руди й ресурсів в ящиках",
         OrganizationQuotaWorkflow.IndustrialExport => "Постачання промислових партій",
         OrganizationQuotaWorkflow.ConstructionYard => "Відновлення контрактного корабля на секторній верфі",
+        OrganizationQuotaWorkflow.PlanetaryDefence => "Планетарна оборона",
+        OrganizationQuotaWorkflow.SpaceVault => "Охорона сховища в секторі",
         OrganizationQuotaWorkflow.TradeExport => "Експорт торговельних товарів через Cargo",
         OrganizationQuotaWorkflow.MedicalTreatment => "Медична допомога: підтверджене лікування пацієнтів",
         OrganizationQuotaWorkflow.PharmaceuticalExport => "Експорт фармацевтичної продукції через Cargo",

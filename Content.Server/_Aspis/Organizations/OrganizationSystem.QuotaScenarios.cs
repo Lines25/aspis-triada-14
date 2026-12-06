@@ -20,7 +20,9 @@ public sealed partial class OrganizationSystem
         FactionRelay,
         FactionSurvey,
         // Distinct physical proof: the server compares the real docked ship to its repair snapshot.
-        ConstructionHull
+        ConstructionHull,
+        PlanetaryDefence,
+        SpaceVault
     }
 
     private sealed record QuotaScenarioDefinition(
@@ -172,6 +174,11 @@ public sealed partial class OrganizationSystem
     private static string QuotaCompanyScenarioTitle(QuotaScenarioDefinition scenario,
         OrganizationIndustry industry, int category, int slot, int pharmaceuticalVariant)
     {
+        if (scenario.Workflow == OrganizationQuotaWorkflow.SpaceVault)
+            return "Охорона вантажного сховища";
+        if (scenario.Workflow == OrganizationQuotaWorkflow.PlanetaryDefence)
+            return scenario.Id.EndsWith(".robots", StringComparison.Ordinal)
+                ? "Оборона ретранслятора: автономні машини" : "Оборона ретранслятора: чужорідна фауна";
         if (scenario.Workflow == OrganizationQuotaWorkflow.AgriculturalExport)
             return $"Агроекспедиція {slot + 1}: пшенична планета";
         if (scenario.Id == "company.pharma.inspected")
@@ -211,6 +218,18 @@ public sealed partial class OrganizationSystem
         OrganizationIndustry industry, int category, int slot, int units, int pharmaceuticalVariant,
         int[] postTargets, int workMinutes)
     {
+        if (scenario.Workflow == OrganizationQuotaWorkflow.SpaceVault)
+        {
+            var tier = SpaceVaultTierFor(slot);
+            return $"Охороняйте {units} опломбованих контейнерів протягом {tier.Minutes} хвилин у спільному секторі. " +
+                $"Забезпечення {units * tier.Price:N0} $. Штраф за втрачений контейнер: {tier.Price:N0} $. " +
+                "Для доступу потрібна ID-картка компанії з доступом №1. Контракт не можна скасувати. " +
+                $"Викрадений контейнер можна продати на призначеному торговому посту за {tier.Price:N0} $.";
+        }
+        if (scenario.Workflow == OrganizationQuotaWorkflow.PlanetaryDefence)
+            return (scenario.Id.EndsWith(".robots", StringComparison.Ordinal)
+                ? "Зафіксовано активність автономних бойових машин. " : "Виявлено агресивну чужорідну фауну. ") +
+                $"Приземліться, підготуйте комплекс за 5 хвилин та відбийте {units} хвиль. Щогла має вціліти.";
         string description;
         if (scenario.Workflow == OrganizationQuotaWorkflow.PharmaceuticalExport)
         {

@@ -25,6 +25,7 @@ namespace Content.Server.Construction
     public sealed partial class ConstructionSystem
     {
         [Dependency] private IAdminLogManager _adminLogger = default!;
+        [Dependency] private Content.Server._Aspis.Organizations.AspisDefenceConstructionSystem _defenceConstruction = default!;
 #if EXCEPTION_TOLERANCE
         [Dependency] private IRuntimeLog _runtimeLog = default!;
 #endif
@@ -152,6 +153,12 @@ namespace Content.Server.Construction
                 Log.Warning($"Called {nameof(HandleEdge)} on entity {ToPrettyString(uid)} but the current state is not valid for that!");
                 return HandleResult.False;
             }
+
+            if (GetCurrentGraph(uid, construction) is { } graph &&
+                GetNodeFromGraph(graph, edge.Target) is { } nextNode &&
+                nextNode.Entity.GetId(uid, null, new(EntityManager)) is { } nextPrototype &&
+                _defenceConstruction.Blocks(Transform(uid).Coordinates, nextPrototype))
+                return HandleResult.False;
 
             // We need to ensure we currently satisfy any and all edge conditions.
             if (!CheckConditions(uid, edge.Conditions))

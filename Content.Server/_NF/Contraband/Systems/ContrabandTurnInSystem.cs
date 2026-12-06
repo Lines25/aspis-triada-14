@@ -47,7 +47,7 @@ public sealed partial class ContrabandTurnInSystem : SharedContrabandTurnInSyste
         SubscribeLocalEvent<ContrabandPalletConsoleComponent, BoundUIOpenedEvent>(OnPalletUIOpen);
     }
 
-    private void UpdatePalletConsoleInterface(EntityUid uid, ContrabandPalletConsoleComponent comp)
+    private void UpdatePalletConsoleInterface(EntityUid uid, ContrabandPalletConsoleComponent comp, EntityUid? actor = null)
     {
         var bui = _uiSystem.HasUi(uid, ContrabandPalletConsoleUiKey.Contraband);
         if (Transform(uid).GridUid is not EntityUid gridUid)
@@ -57,7 +57,7 @@ public sealed partial class ContrabandTurnInSystem : SharedContrabandTurnInSyste
             return;
         }
 
-        GetPalletGoods(gridUid, comp, out var toSell, out var amount);
+        GetPalletGoods(gridUid, comp, out var toSell, out var amount, actor);
 
         _uiSystem.SetUiState(uid, ContrabandPalletConsoleUiKey.Contraband,
             new ContrabandPalletConsoleInterfaceState((int) amount, toSell.Count, true));
@@ -70,7 +70,7 @@ public sealed partial class ContrabandTurnInSystem : SharedContrabandTurnInSyste
         if (player == null)
             return;
 
-        UpdatePalletConsoleInterface(uid, component);
+        UpdatePalletConsoleInterface(uid, component, player);
     }
 
     /// <summary>
@@ -88,7 +88,7 @@ public sealed partial class ContrabandTurnInSystem : SharedContrabandTurnInSyste
         if (player == null)
             return;
 
-        UpdatePalletConsoleInterface(uid, component);
+        UpdatePalletConsoleInterface(uid, component, player);
     }
 
     private List<(EntityUid Entity, ContrabandPalletComponent Component)> GetContrabandPallets(EntityUid gridUid)
@@ -110,10 +110,10 @@ public sealed partial class ContrabandTurnInSystem : SharedContrabandTurnInSyste
         return pads;
     }
 
-    private void SellPallets(EntityUid gridUid, ContrabandPalletConsoleComponent component, EntityUid? station, out int amount)
+    private void SellPallets(EntityUid gridUid, ContrabandPalletConsoleComponent component, EntityUid? station, out int amount, EntityUid? actor = null)
     {
         station ??= _station.GetOwningStation(gridUid);
-        GetPalletGoods(gridUid, component, out var toSell, out amount);
+        GetPalletGoods(gridUid, component, out var toSell, out amount, actor);
 
         Log.Debug($"{component.Faction} sold {toSell.Count} contraband items for {amount}");
 
@@ -125,11 +125,13 @@ public sealed partial class ContrabandTurnInSystem : SharedContrabandTurnInSyste
 
         foreach (var ent in toSell)
         {
+            if (HasComp<AspisSpaceVaultCargoComponent>(ent))
+                _organizations.MarkSpaceVaultCargoSold(ent);
             Del(ent);
         }
     }
 
-    private void GetPalletGoods(EntityUid gridUid, ContrabandPalletConsoleComponent console, out HashSet<EntityUid> toSell, out int amount)
+    private void GetPalletGoods(EntityUid gridUid, ContrabandPalletConsoleComponent console, out HashSet<EntityUid> toSell, out int amount, EntityUid? actor = null)
     {
         amount = 0;
         toSell = new HashSet<EntityUid>();
@@ -139,6 +141,18 @@ public sealed partial class ContrabandTurnInSystem : SharedContrabandTurnInSyste
             foreach (var ent in _lookup.GetEntitiesIntersecting(palletUid,
                          LookupFlags.Dynamic | LookupFlags.Sundries | LookupFlags.Approximate))
             {
+                // Strategic cargo is NOT contraband; use the authenticated separate exchange path.
+                if (HasComp<AspisSpaceVaultCargoComponent>(ent))
+                {
+                    if (!toSell.Contains(ent) && _xformQuery.TryGetComponent(ent, out var vaultXform) &&
+                        !vaultXform.Anchored && vaultXform.ParentUid == gridUid &&
+                        _organizations.TryGetSpaceVaultSaleValue(ent, actor, console.RewardType.Id, out var vaultValue))
+                    {
+                        amount += vaultValue;
+                        toSell.Add(ent);
+                    }
+                    continue;
+                }
                 // Dont sell:
                 // - anything already being sold
                 // - anything anchored (e.g. light fixtures)
@@ -212,7 +226,7 @@ public sealed partial class ContrabandTurnInSystem : SharedContrabandTurnInSyste
             return;
         }
 
-        SellPallets(gridUid, component, null, out var price);
+        SellPallets(gridUid, component, null, out var price, player);
 
         // Split the *existing* TDF seizure reward rather than minting extra credits.
         // Only the TDF terminal's payout is taxed; pirates and other factions are unchanged.
@@ -225,6 +239,6 @@ public sealed partial class ContrabandTurnInSystem : SharedContrabandTurnInSyste
             var stackPrototype = _protoMan.Index<StackPrototype>(component.RewardType);
             _stack.Spawn(playerReward, stackPrototype, uid.ToCoordinates());
         }
-        UpdatePalletConsoleInterface(uid, component);
+        UpdatePalletConsoleInterface(uid, component, player);
     }
 }

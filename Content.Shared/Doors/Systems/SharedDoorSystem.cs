@@ -344,11 +344,11 @@ public abstract partial class SharedDoorSystem : EntitySystem
         if (!CanOpen(uid, door, user, quiet))
             return false;
 
-        // Corporate doors are not predicted on the client, so the server must
-        // also send the opening sound to the interacting player.
-        var corporate = HasComp<OrganizationPropertyAccessReaderComponent>(uid) ||
-                        HasComp<OrganizationOutpostDoorComponent>(uid);
-        StartOpening(uid, door, user, predicted && !corporate);
+        // Card-based company readers now have replicated prediction data. Only
+        // legacy outpost membership readers still require a server-only sound.
+        var legacyCorporate = HasComp<OrganizationOutpostDoorComponent>(uid) &&
+                              !HasComp<OrganizationPropertyAccessReaderComponent>(uid);
+        StartOpening(uid, door, user, predicted && !legacyCorporate);
 
         return true;
     }
@@ -366,11 +366,10 @@ public abstract partial class SharedDoorSystem : EntitySystem
         if (ev.Cancelled)
             return false;
 
-        // Corporate permission checks depend on server-only character membership.
-        // Do not predict a denial (red light/sound) or an unauthorized opening.
-        // The server opens the door normally, with no artificial delay.
-        if (_net.IsClient && (HasComp<OrganizationPropertyAccessReaderComponent>(uid) ||
-                              HasComp<OrganizationOutpostDoorComponent>(uid)))
+        // Only the legacy membership reader lacks client prediction data.
+        // Card-based readers use the regular HasAccess / Deny path on both peers.
+        if (_net.IsClient && HasComp<OrganizationOutpostDoorComponent>(uid) &&
+            !HasComp<OrganizationPropertyAccessReaderComponent>(uid))
             return false;
 
         if (!HasAccess(uid, user, door))
@@ -671,7 +670,16 @@ public abstract partial class SharedDoorSystem : EntitySystem
     /// </summary>
     public bool HasAccess(EntityUid uid, EntityUid? user = null, DoorComponent? door = null, AccessReaderComponent? access = null)
     {
-        // TODO network AccessComponent for predicting doors
+        // Corporate card access is a separate namespace, even if the stock
+        // reader has no station tags or the game mode enables station access.
+        // The server answers from the live registry; the client predicts from
+        // replicated reader/card data. A failed check reaches the normal Deny.
+        if (user is { } actor && HasComp<OrganizationPropertyAccessReaderComponent>(uid))
+        {
+            var check = new OrganizationPropertyAccessCheckEvent(actor);
+            RaiseLocalEvent(uid, check);
+            return check.Authorized;
+        }
 
         // if there is no "user" we skip the access checks. Access is also ignored in some game-modes.
         if (user == null || AccessType == AccessTypes.AllowAll)

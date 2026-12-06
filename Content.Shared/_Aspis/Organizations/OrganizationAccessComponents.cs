@@ -5,34 +5,41 @@ using Robust.Shared.GameStates;
 namespace Content.Shared._Aspis.Organizations;
 
 /// <summary>
-/// Reader for organization-owned property (company shuttles, outposts, etc.)
-/// using one of up to five purchased organization-local access slots.
+/// Reader for organization-owned property. Networked fields are used only for
+/// client prediction; the server always checks the live registry and the ID.
 /// </summary>
-[RegisterComponent, NetworkedComponent]
+[RegisterComponent, NetworkedComponent, AutoGenerateComponentState]
 public sealed partial class OrganizationPropertyAccessReaderComponent : Component
 {
-    // Guid is not a supported YAML data field in this build. Persist its canonical text.
-    [DataField("organization")] public string OrganizationKey = string.Empty;
+    [DataField("organization"), AutoNetworkedField] public string OrganizationKey = string.Empty;
     public Guid Organization
     {
         get => Guid.TryParse(OrganizationKey, out var id) ? id : Guid.Empty;
         set => OrganizationKey = value == Guid.Empty ? string.Empty : value.ToString("D");
     }
-    [DataField] public int RequiredSlot = 1;
+    [DataField, AutoNetworkedField] public int RequiredSlot = 1;
+    // Derived from the existing server-side saved access mask. Zero means
+    // legacy single-slot fallback until the first authoritative refresh.
+    [AutoNetworkedField] public int PredictionMask;
 }
 
 /// <summary>
-/// Physical organization-issued card. The engine does not treat these as
-/// global station access tags; they work only with organization property readers.
+/// Physical organization-issued card. Corporate access is independent of stock
+/// station access tags; these replicated fields do not authorize a server action.
 /// </summary>
-[RegisterComponent, NetworkedComponent]
+[RegisterComponent, NetworkedComponent, AutoGenerateComponentState]
 public sealed partial class OrganizationAccessCardComponent : Component
 {
-    public Guid Organization;
-    [DataField] public int AccessMask;
-    [DataField] public int PrimarySlot = 1;
-    [DataField] public string IssuedForRole = string.Empty;
-    [DataField] public string OrganizationName = string.Empty;
+    [AutoNetworkedField] public string OrganizationKey = string.Empty;
+    public Guid Organization
+    {
+        get => Guid.TryParse(OrganizationKey, out var id) ? id : Guid.Empty;
+        set => OrganizationKey = value == Guid.Empty ? string.Empty : value.ToString("D");
+    }
+    [DataField, AutoNetworkedField] public int AccessMask;
+    [DataField, AutoNetworkedField] public int PrimarySlot = 1;
+    [DataField, AutoNetworkedField] public string IssuedForRole = string.Empty;
+    [DataField, AutoNetworkedField] public string OrganizationName = string.Empty;
 }
 
 public sealed class OrganizationPropertyAccessCheckEvent(EntityUid user) : EntityEventArgs

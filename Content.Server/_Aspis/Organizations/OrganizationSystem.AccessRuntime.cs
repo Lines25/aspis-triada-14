@@ -92,19 +92,27 @@ public sealed partial class OrganizationSystem
 
     private int GetCorporateDoorMask(EntityUid uid, OrganizationPropertyAccessReaderComponent reader)
     {
-        if (TryComp<OrganizationDoorAccessMaskComponent>(uid, out var multi))
-            return multi.AllowedMask & 31;
-        return reader.RequiredSlot is >= 1 and <= MaxOrganizationAccessSlots
-            ? 1 << (reader.RequiredSlot - 1) : 0;
+        var mask = TryComp<OrganizationDoorAccessMaskComponent>(uid, out var multi)
+            ? multi.AllowedMask & 31
+            : reader.RequiredSlot is >= 1 and <= MaxOrganizationAccessSlots
+                ? 1 << (reader.RequiredSlot - 1) : 0;
+        if (reader.PredictionMask != mask)
+        {
+            reader.PredictionMask = mask;
+            Dirty(uid, reader);
+        }
+        return mask;
     }
 
     private bool HasAnyMatchingCorporatePermission(EntityUid actor, EntityUid door,
         OrganizationPropertyAccessReaderComponent reader)
     {
         var permitted = GetCorporateDoorMask(door, reader);
+        var vault = Transform(door).GridUid is { } grid && IsActiveSpaceVaultProperty(grid, reader.Organization);
         for (var slot = 1; slot <= MaxOrganizationAccessSlots; slot++)
             if ((permitted & (1 << (slot - 1))) != 0 &&
-                HasMatchingOrganizationAccessCard(actor, reader.Organization, slot))
+                (vault ? HasSpaceVaultAccess(actor, reader.Organization, slot) :
+                    HasMatchingOrganizationAccessCard(actor, reader.Organization, slot)))
                 return true;
         return false;
     }

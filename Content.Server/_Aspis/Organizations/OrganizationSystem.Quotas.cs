@@ -130,11 +130,23 @@ public sealed partial class OrganizationSystem
 
     private SectorQuotaOffer? GetOrCreateQuotaOffer(OrganizationKind kind, int category, int slot)
     {
-        if (slot is < 0 or >= OrganizationQuotaRules.SlotsPerCategory)
+        if (slot < 0 || slot >= QuotaSlotCount(kind, category))
             return null;
         var id = (kind, category, slot);
         if (_sectorQuotaOffers.TryGetValue(id, out var cached))
             return cached;
+        if (IsSecurityVaultSlot(kind, category, slot))
+        {
+            var vault = MakeSpaceVaultOffer(slot);
+            if (vault != null) _sectorQuotaOffers.Add(id, vault);
+            return vault;
+        }
+        if (kind == OrganizationKind.Company && category == (int)OrganizationIndustry.Security)
+        {
+            var defenceOffer = MakeAspisDefenceOffer(slot);
+            if (defenceOffer != null) _sectorQuotaOffers.Add(id, defenceOffer);
+            return defenceOffer;
+        }
 
         // Never publish a contract without an authenticated waybill prototype.
         if ((kind == OrganizationKind.Company || slot == 0) &&
@@ -289,6 +301,8 @@ public sealed partial class OrganizationSystem
         foreach (var pair in _sectorQuotaClaims.ToArray())
         {
             var claim = pair.Value;
+            // Space vaults freeze and settle through their own physical ledger.
+            if (IsSpaceVault(claim)) continue;
             if (claim.SettlementPending && _organizations.TryGetValue(claim.Organization, out var organization) &&
                 organization.InsolvencyState == OrganizationInsolvencyState.Active &&
                 TryPayVerifiedQuota(organization, pair.Key.Slot, pair.Key.Category, claim.Code, claim.Units,
@@ -321,7 +335,7 @@ public sealed partial class OrganizationSystem
         {
             // Grade I builds a planetary relay; grades II-IV are separate
             // survey offers with increasing route and hostile requirements.
-            for (var slot = 0; slot < OrganizationQuotaRules.SlotsPerCategory; slot++)
+            for (var slot = 0; slot < QuotaSlotCount(org.Kind, category); slot++)
             {
                 if (org.Kind == OrganizationKind.Faction && slot == 0 &&
                     !IsFactionAntennaFocus((OrganizationFactionFocus) category))
@@ -361,7 +375,8 @@ public sealed partial class OrganizationSystem
                         FactionWreckWorkflow(mine ? claim!.FactionWreckActivity :
                             FactionWreckActivityFor((OrganizationFactionFocus)category)) :
                         OrganizationQuotaRules.WorkflowName(workflow)), units,
-                    OrganizationQuotaRules.IncomeBonusPercent(slot),
+                    workflow == OrganizationQuotaWorkflow.SpaceVault ? 0 : OrganizationQuotaRules.IncomeBonusPercent(slot),
+                    workflow == OrganizationQuotaWorkflow.SpaceVault ? SpaceVaultTierFor(slot).Influence :
                     offer.Scenario.Id == FrontierScenarioId
                         ? OrganizationFrontierCargoRules.InfluenceBasisPoints(units)
                         : QuotaWorkloadInfluenceBp(workflow, slot), mine, mine && claim!.Completed)
@@ -383,7 +398,7 @@ public sealed partial class OrganizationSystem
                         ? (slot > 0 ? FactionWreckLocation(claim!) : FactionSiteDescription(claim!, viewer))
                         : string.Empty,
                     FactionAuthorityPoints = org.FactionAuthorityPoints,
-                    EstimatedReward = faction ? 0 : EstimateQuotaNetReward(org, slot, units, variant, offer.Scenario),
+                    EstimatedReward = faction ? 0 : workflow == OrganizationQuotaWorkflow.SpaceVault ? SpaceVaultTierFor(slot).RewardPerUnit * units : EstimateQuotaNetReward(org, slot, units, variant, offer.Scenario),
                     SecondsRemaining = mine ? Math.Max(0, (int)(claim!.Deadline - _gameTiming.CurTime).TotalSeconds) :
                         minutes * 60,
                     Delivered = mine ? (faction ? (slot > 0
@@ -410,7 +425,7 @@ public sealed partial class OrganizationSystem
             !_organizations.TryGetValue(organization, out var memberOrg) || memberOrg is null ||
             !memberOrg.Members.ContainsKey(key) ||
             memberOrg.InsolvencyState != OrganizationInsolvencyState.Active || !_store.Available ||
-            slot is < 0 or >= OrganizationQuotaRules.SlotsPerCategory ||
+            (slot < 0 || slot >= QuotaSlotCount(memberOrg.Kind, category)) ||
             !QuotaCategories(memberOrg).Contains(category))
             return false;
         org = memberOrg;
@@ -567,6 +582,18 @@ public sealed partial class OrganizationSystem
             return;
         }
         _sectorQuotaClaims[id] = newClaim;
+        if (IsSpaceVault(newClaim) && !TryDeploySpaceVault(newClaim, org, out var vaultError))
+        {
+            _sectorQuotaClaims.Remove(id);
+            Refresh(uid, args.Actor, vaultError);
+            return;
+        }
+        if (IsDefence(newClaim) && !TryIssueAspisDefenceRoute(args.Actor, newClaim, out var defenceError))
+        {
+            _sectorQuotaClaims.Remove(id);
+            Refresh(uid, args.Actor, defenceError);
+            return;
+        }
             // Q2.5D: only the fifth planetary agro claim receives special gear.
             if (org.Kind == OrganizationKind.Company &&
                 org.Industry == OrganizationIndustry.Agriculture)
@@ -609,11 +636,21 @@ public sealed partial class OrganizationSystem
         if (!_sectorQuotaClaims.TryGetValue(id, out var claim) || claim.Organization != org.Id ||
             claim.Completed)
             return;
+        if (IsSpaceVault(claim))
+        {
+            Refresh(uid, args.Actor, "Розгорнуте вантажне сховище не можна скасувати.");
+            return;
+        }
         // A partially delivered shipment cannot be released and immediately
         // reaccepted for another payout, nor can another member cancel it.
         if (claim.Assignee != character && character != org.Owner)
         {
             Refresh(uid, args.Actor, "Скасувати завдання може виконавець або власник.");
+            return;
+        }
+        if (IsDefence(claim) && _aspisDefence.IsStarted(claim.Code))
+        {
+            Refresh(uid, args.Actor, "Розпочату оборону не можна скасувати.");
             return;
         }
         if (claim.Delivered > 0 || claim.CargoRequestedCrates > 0 ||
@@ -731,6 +768,7 @@ public sealed partial class OrganizationSystem
         OrganizationQuotaWorkflow.IndustrialExport => 220,
         OrganizationQuotaWorkflow.PharmaceuticalExport => 290,
         OrganizationQuotaWorkflow.ConstructionYard => 360,
+        OrganizationQuotaWorkflow.PlanetaryDefence => 320,
         OrganizationQuotaWorkflow.MedicalTreatment => 220,
         _ => 110
     };

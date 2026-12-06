@@ -47,13 +47,13 @@ public sealed partial class OrganizationSystem
                                 pair.Value.PharmaceuticalVariant, pair.Value.PostTargets,
                                 pair.Value.EstimatedWorkMinutes),
                     Assignee = pair.Value.AssigneeName,
-                    Workflow = org.Kind == OrganizationKind.Faction
+                    Workflow = IsSpaceVault(pair.Value) ? "Охорона вантажного сховища" : org.Kind == OrganizationKind.Faction
                         ? (pair.Key.Slot > 0 ? FactionWreckWorkflow(pair.Value.FactionWreckActivity) : "Планетарна експедиція")
                         : org.Industry == OrganizationIndustry.Agriculture && pair.Key.Slot == AspisPlanetaryAgriculturalSlot
                             ? "Планетарна агроекспедиція"
                             : OrganizationQuotaRules.WorkflowName(
                                 OrganizationQuotaRules.WorkflowFor(org.Kind, org.Industry)),
-                    Difficulty = OrganizationQuotaRules.Difficulty(pair.Key.Slot),
+                    Difficulty = IsSpaceVault(pair.Value) ? SpaceVaultDifficulty(pair.Key.Slot) : OrganizationQuotaRules.Difficulty(pair.Key.Slot),
                     Delivered = org.Kind == OrganizationKind.Faction
                         ? BuildFactionTaskSteps(org, pair.Value, pair.Key.Slot,
                             pair.Key.Category).Count(step => step.Completed)

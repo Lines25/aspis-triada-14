@@ -1,0 +1,304 @@
+- type: entity
+  id: AspisDefenceRelay
+  parent: BaseStructure
+  name: ретрансляційна щогла
+  description: Стаціонарна щогла з направленими антенами для передачі радіосигналу на великі відстані.
+  components:
+  - type: Sprite
+    sprite: _Aspis/Structures/Organizations/defence_relay.rsi
+    drawdepth: Mobs
+    noRot: true
+    offset: 0,1
+    layers:
+    - state: "off"
+      map: ["enum.AspisDefenceRelayVisualLayers.Indicator"]
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.AspisDefenceRelayVisuals.Active:
+        enum.AspisDefenceRelayVisualLayers.Indicator:
+          True: { state: "on" }
+          False: { state: "off" }
+  - type: AspisDefenceRelay
+  - type: Damageable
+    damageContainer: StructuralInorganic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 1000
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          AspisDefenceRelayDestroyed:
+            min: 1
+            max: 1
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: StaticPrice
+    price: 0
+
+- type: entity
+  id: AspisDefenceRelayDestroyed
+  parent: BaseStructure
+  name: зруйнована ретрансляційна щогла
+  description: Пошкоджена антена з обірваними кабелями та зруйнованим передавачем.
+  components:
+  - type: Sprite
+    sprite: _Aspis/Structures/Organizations/defence_relay.rsi
+    state: destroyed
+    drawdepth: Mobs
+    noRot: true
+    offset: 0,1
+  - type: Damageable
+    damageContainer: StructuralInorganic
+  - type: Godmode
+  - type: Destructible
+    thresholds: []
+  - type: StaticPrice
+    price: 0
+
+# Dedicated NPC affiliation. Runtime must assign AspisDefenceRaiders ONLY to the
+# current encounter's NPCs; it must never assign it to ordinary players.
+- type: npcFaction
+  id: AspisDefenceSentries
+  hostile:
+  - AspisDefenceRaiders
+  defaultHostileIncluded: false
+
+- type: npcFaction
+  id: AspisDefenceRaiders
+  hostile:
+  - AspisDefenceSentries
+  defaultHostileIncluded: false
+
+- type: entity
+  id: AspisDefenceTurret
+  parent: BaseWeaponBallisticTurret
+  name: периметрова турель
+  description: Автоматична турель з балістичним озброєнням та вбудованим блоком наведення.
+  components:
+  - type: Construction
+    graph: AspisDefenceTurretRepair
+    node: restored
+    deconstructionTarget: null
+  - type: AspisDefenceSentry
+  - type: NpcFactionMember
+    factions:
+    - AspisDefenceSentries
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          AspisDefenceTurretBroken:
+            min: 1
+            max: 1
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: StaticPrice
+    price: 0
+
+- type: entity
+  id: AspisDefenceTurretBroken
+  parent: WeaponTurretSyndicateBroken
+  name: пошкоджена периметрова турель
+  description: Пошкоджений корпус автоматичної турелі. Для відновлення потрібні 5 листів сталі.
+  components:
+  - type: Construction
+    graph: AspisDefenceTurretRepair
+    node: broken
+    deconstructionTarget: null
+  - type: AspisDefenceRepairHint
+    hint: "Встановіть 5 листів сталі."
+  - type: StaticPrice
+    price: 0
+
+- type: entity
+  id: AspisDefenceTurretFrame
+  parent: AspisDefenceTurretBroken
+  name: периметрова турель (корпус)
+  description: Корпус відновлений. Потрібні 2 листи скла для оптичного блока.
+  components:
+  - type: Construction
+    graph: AspisDefenceTurretRepair
+    node: frame
+    deconstructionTarget: null
+  - type: AspisDefenceRepairHint
+    hint: "Встановіть 2 листи скла."
+
+- type: entity
+  id: AspisDefenceTurretOptics
+  parent: AspisDefenceTurretBroken
+  name: периметрова турель (оптика)
+  description: Корпус та оптичний блок встановлені. Необхідно завершити зварювання.
+  components:
+  - type: Construction
+    graph: AspisDefenceTurretRepair
+    node: optics
+    deconstructionTarget: null
+  - type: AspisDefenceRepairHint
+    hint: "Завершіть ремонт зварювальним апаратом."
+
+- type: constructionGraph
+  id: AspisDefenceTurretRepair
+  start: broken
+  graph:
+  - node: broken
+    entity: AspisDefenceTurretBroken
+    edges:
+    - to: frame
+      steps:
+      - material: Steel
+        amount: 5
+        doAfter: 4
+  - node: frame
+    entity: AspisDefenceTurretFrame
+    edges:
+    - to: optics
+      steps:
+      - material: Glass
+        amount: 2
+        doAfter: 3
+  - node: optics
+    entity: AspisDefenceTurretOptics
+    edges:
+    - to: restored
+      steps:
+      - tool: Welding
+        doAfter: 8
+  - node: restored
+    entity: AspisDefenceTurret
+
+# A native short-range radio source for landing notices, independent of local telecom power.
+- type: entity
+  id: AspisPlanetaryLandingTransmitter
+  name: планетарна служба
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: TelecomExempt
+
+# Same acid effects as xeno blood, but without the inherited PryTileReaction.
+# Only the three mission NPC prototypes below use this reagent.
+- type: reagent
+  id: AspisDefenceXenoBlood
+  name: reagent-name-fluorosulfuric-acid
+  group: Toxins
+  desc: reagent-desc-fluorosulfuric-acid
+  physicalDesc: reagent-physical-desc-strong-smelling
+  flavor: acid
+  color: "#5050ff"
+  boilingPoint: 165
+  meltingPoint: -87
+  reactiveEffects:
+    Acidic:
+      methods: [ Touch ]
+      effects:
+      - !type:HealthChange
+        scaleByQuantity: true
+        ignoreResistances: false
+        damage:
+          types:
+            Caustic: 0.3
+      - !type:Emote
+        emote: Scream
+        probability: 0.2
+  metabolisms:
+    Poison:
+      metabolismRate: 3.00
+      effects:
+      - !type:HealthChange
+        ignoreResistances: false
+        damage:
+          types:
+            Caustic: 8
+      - !type:PopupMessage
+        type: Local
+        visualType: Large
+        messages: [ "generic-reagent-effect-burning-insides" ]
+        probability: 0.33
+      - !type:Emote
+        emote: Scream
+        probability: 0.25
+
+# The raid controller exclusively owns these NPCs; no random expedition loadout.
+- type: entity
+  id: AspisDefenceXenoRunner
+  parent: MobXenoRunner
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Bloodstream
+    bloodReagent: AspisDefenceXenoBlood
+  - type: NpcFactionMember
+    factions: [AspisDefenceRaiders]
+  - type: Loadout
+    prototypes: []
+  - type: StaticPrice
+    price: 0
+
+- type: entity
+  id: AspisDefenceXenoDrone
+  parent: MobXenoDrone
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Bloodstream
+    bloodReagent: AspisDefenceXenoBlood
+  - type: NpcFactionMember
+    factions: [AspisDefenceRaiders]
+  - type: Loadout
+    prototypes: []
+  - type: StaticPrice
+    price: 0
+
+- type: entity
+  id: AspisDefenceXenoRavager
+  parent: MobXenoRavager
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Bloodstream
+    bloodReagent: AspisDefenceXenoBlood
+  - type: NpcFactionMember
+    factions: [AspisDefenceRaiders]
+  - type: Loadout
+    prototypes: []
+  - type: StaticPrice
+    price: 0
+
+- type: entity
+  id: AspisDefenceRobotScrap
+  parent: MobRogueSiliconScrap
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: NpcFactionMember
+    factions: [AspisDefenceRaiders]
+  - type: Loadout
+    prototypes: []
+  - type: StaticPrice
+    price: 0
+
+- type: entity
+  id: AspisDefenceRobotThreads
+  parent: MobRogueSiliconScrapThreads
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: NpcFactionMember
+    factions: [AspisDefenceRaiders]
+  - type: Loadout
+    prototypes: []
+  - type: StaticPrice
+    price: 0
+
+- type: entity
+  id: AspisDefenceRobotFlayer
+  parent: MobRogueSiliconScrapFlayer
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: NpcFactionMember
+    factions: [AspisDefenceRaiders]
+  - type: Loadout
+    prototypes: []
+  - type: StaticPrice
+    price: 0
