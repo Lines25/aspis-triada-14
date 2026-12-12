@@ -6724,3 +6724,10 @@ Entries:
   id: 2782
   time: '2026-12-12T15:58:04.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/897
+- author: asterisksoda
+  changes:
+    - type: Fix
+      message: Harpies can chirp now, as intended.
+  id: 2783
+  time: '2026-12-12T18:34:10.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/916
