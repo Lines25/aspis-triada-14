@@ -323,7 +323,7 @@
     variation: 0.125
   sounds:
     Scream:
-      collection: MaleScreams
+      collection: FeroxiScream # Omu
     Laugh:
       collection: MaleLaugh
     Snore:
@@ -333,7 +333,7 @@
     Sigh:
       collection: MaleSigh
     Crying:
-      collection: MaleCry
+      collection: FeroxiCry # Omu
     Whistle:
       collection: Whistles
     Weh:
@@ -352,6 +352,12 @@
       collection: MaleGasp
     DefaultDeathgasp:
       collection: MaleDeathGasp
+    # Omu start
+    Chirp:
+      collection: FeroxiChirps
+    Squeak:
+      collection: FeroxiSqueak
+    # Omu end
 
 - type: emoteSounds
   id: FemaleFeroxi
@@ -359,7 +365,7 @@
     variation: 0.125
   sounds:
     Scream:
-      collection: FemaleScreams
+      collection: FeroxiScream # Omu
     Laugh:
       collection: FemaleLaugh
     Sneeze:
@@ -375,7 +381,7 @@
     Sigh:
       collection: FemaleSigh
     Crying:
-      collection: FemaleCry
+      collection: FeroxiCry # Omu
     Whistle:
       collection: Whistles
     Weh:
@@ -388,3 +394,9 @@
       collection: FemaleGasp
     DefaultDeathgasp:
       collection: FemaleDeathGasp
+    # Omu start
+    Chirp:
+      collection: FeroxiChirps
+    Squeak:
+      collection: FeroxiSqueak
+    # Omu end
