@@ -6731,3 +6731,14 @@ Entries:
   id: 2783
   time: '2026-12-12T18:34:10.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/916
+- author: starsoda743
+  changes:
+    - type: Add
+      message: >-
+        Feroxi now have unique emote sounds for "screams", "cries", "chirps",
+        "squeaks".
+    - type: Add
+      message: Harpies gain the new feroxi emote sounds.
+  id: 2784
+  time: '2026-12-12T18:34:34.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/917
