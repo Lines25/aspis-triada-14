@@ -21,3 +21,8 @@
         pipeDirection: West
   - type: Construction
     node: inline_filter
+  - type: AtmosPipeLayers # Triad : Added prototypes so that the RPD is able to place the different layers.
+    alternativePrototypes:
+      Primary: GasFilterInline
+      Secondary: GasFilterInlineAlt1
+      Tertiary: GasFilterInlineAlt2

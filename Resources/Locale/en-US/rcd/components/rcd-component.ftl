@@ -54,6 +54,9 @@ rcd-component-deconstruct = deconstruct
 rcd-component-floor-steel = steel tile
 rcd-component-plating = hull plate
 rcd-component-plating-diagonal = diagonal hull plate
+# Triad
+rcd-component-lattice = lattice 
+# End Triad
 
 # Extra hull plating shapes — rotatable RCD modes (HardLightSector/HardLight#1237)
 rcd-component-plating-half = center-strip half plating

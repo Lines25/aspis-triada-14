@@ -392,6 +392,7 @@
     - PlatingHalfTiltLowerAlt
     - PlatingHalfTiltUpper
     - PlatingHalfTiltUpperAlt
+    - Lattice # Triad
     - LatticeDiagonal
     - LatticeHalf
     - LatticeWedge
@@ -508,6 +509,7 @@
     - SignalValve
     - CanisterPort
     - FilterGas
+    - GasFilterInline # Triad
     - Alarm
     - Sensor
     - SensorPipe

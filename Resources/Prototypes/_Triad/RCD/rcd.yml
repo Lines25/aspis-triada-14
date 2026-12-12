@@ -1,0 +1,14 @@
+#  Triad: Normal Lattice because why wasn't it in here.
+- type: rcd
+  id: Lattice
+  name: rcd-component-lattice
+  category: WallsAndFlooring
+  sprite: /Textures/Tiles/lattice.png
+  mode: ConstructTile
+  prototype: Lattice
+  cost: 1
+  delay: 1
+  collisionMask: InteractImpassable
+  rules:
+    - CanBuildOnEmptyTile
+  fx: EffectRCDConstruct1
