@@ -6742,3 +6742,10 @@ Entries:
   id: 2784
   time: '2026-12-12T18:34:34.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/917
+- author: Lendg22
+  changes:
+    - type: Add
+      message: Lattice to the RCD and Inline Gas Filter to the RPD.
+  id: 2785
+  time: '2026-12-12T18:44:48.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/913
