@@ -13,8 +13,8 @@
 
 - type: rank
   id: RankSeniorEnforcer
-  name: Senior Enforcer
-  prefix: Sr. Enf.
+  name: Sergeant Enforcer
+  prefix: Srg. Enf.
   paygrade: TDF-3
 
 - type: rank

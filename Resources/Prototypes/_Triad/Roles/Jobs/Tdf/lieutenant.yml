@@ -6,10 +6,10 @@
   requirements:
     - !type:DepartmentTimeRequirement
       department: Security
-      time: 72000 # 20 hours
+      time: 144000 # 40 hours
     - !type:RoleTimeRequirement
       role: JobTdfPatrolTeamLeader
-      time: 7200 # 2 hours
+      time: 72000 # 20 hours
   startingGear: TdfLieutenantGear
   alwaysUseSpawner: true
   icon: JobIconTdfLieutenant
