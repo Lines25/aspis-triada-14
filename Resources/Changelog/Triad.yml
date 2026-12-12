@@ -6711,3 +6711,16 @@ Entries:
   id: 2781
   time: '2026-12-12T04:31:27.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/904
+- author: Nox38
+  changes:
+    - type: Tweak
+      message: Renamed Senior Enforcer to Sergeant Enforcer.
+    - type: Tweak
+      message: Equalized suggested TDF pay to 100k/hour for all roles.
+    - type: Remove
+      message: Removed extra PTL and medic spawns from venmar
+    - type: Tweak
+      message: Adjusted minimum playtime to select combat medic, PTL, and LT.
+  id: 2782
+  time: '2026-12-12T15:58:04.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/897
