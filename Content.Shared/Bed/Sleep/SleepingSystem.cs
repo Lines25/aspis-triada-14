@@ -109,13 +109,10 @@ public sealed partial class SleepingSystem : EntitySystem
             EnsureComp<StunnedComponent>(ent);
             EnsureComp<KnockedDownComponent>(ent);
 
-            if (TryComp<SleepEmitSoundComponent>(ent, out var sleepSound))
+            if (HasComp<SnoringComponent>(ent) && TryComp<SleepEmitSoundComponent>(ent, out var sleepSound)) // Triad: only snorers emit a sleep sound.
             {
                 var emitSound = EnsureComp<SpamEmitSoundComponent>(ent);
-                if (HasComp<SnoringComponent>(ent))
-                {
-                    emitSound.Sound = sleepSound.Snore;
-                }
+                emitSound.Sound = sleepSound.Snore;
                 emitSound.MinInterval = sleepSound.Interval;
                 emitSound.MaxInterval = sleepSound.MaxInterval;
                 emitSound.PopUp = sleepSound.PopUp;
