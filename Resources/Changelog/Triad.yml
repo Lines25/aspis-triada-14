@@ -6756,3 +6756,12 @@ Entries:
   id: 2786
   time: '2026-12-13T12:47:17.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/921
+- author: Lendg22
+  changes:
+    - type: Tweak
+      message: >-
+        The Exosuit PKA is now Full-Auto by default, but you can still put it on
+        semi if you wish before you install it.
+  id: 2787
+  time: '2026-12-13T12:47:40.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/919
