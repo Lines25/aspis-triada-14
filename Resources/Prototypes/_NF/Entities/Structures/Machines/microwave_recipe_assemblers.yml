@@ -198,6 +198,7 @@
           False: { visible: false }
   - type: Sprite
     sprite: _NF/Structures/Machines/assembler.rsi
+    offset: "0,0"
     drawdepth: SmallObjects
     snapCardinals: true
     layers:
