@@ -6749,3 +6749,10 @@ Entries:
   id: 2785
   time: '2026-12-12T18:44:48.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/913
+- author: CFrala
+  changes:
+    - type: Fix
+      message: You now no longer sound like a ketchup bottle when asleep.
+  id: 2786
+  time: '2026-12-13T12:47:17.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/921
