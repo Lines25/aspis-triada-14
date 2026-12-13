@@ -11,10 +11,11 @@
   - type: Gun
     projectileSpeed: 40 # Mono
     fireRate: 1
-    selectedMode: SemiAuto
+    selectedMode: FullAuto # Triad : Used to only be SemiAuto. QoL to lessen need to spam click.
     availableModes:
       - SemiAuto
-    soundGunshot:
+      - FullAuto # Triad
+    soundGunshot:   
       path: /Audio/Weapons/Guns/Gunshots/kinetic_accel.ogg
   - type: ProjectileBatteryAmmoProvider
     proto: BulletKineticExosuit # Mono
