@@ -1,7 +1,7 @@
 - type: entity
   parent: BoxCardboard
   id: BoxBaseSurvivalMono
-  name: Emergency Survival Box
+  name: emergency survival box # Triad - Lowercase.
   description: A dedicated, standard issue survival box for the Triad sector space. Holds utility tools to keep you alive in an emergency.
   suffix: Oxygen
   components:
