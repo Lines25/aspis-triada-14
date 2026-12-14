@@ -1,21 +1,21 @@
 #T0
 - type: loadout
   id: ContractorBoxFolderMedicalDoctor
-  price: 500
+  #price: 500 # Triad removal
   storage:
     back:
     - BoxFolderMedicalDoctor
 
 - type: loadout
   id: ContractorBrbSign
-  price: 500
+  #price: 500 # Triad removal
   storage:
     back:
     - BrbSign
 
 - type: loadout
   id: ContractorHandLabeler
-  price: 500
+  #price: 500 # Triad removal
   storage:
     back:
     - HandLabeler
