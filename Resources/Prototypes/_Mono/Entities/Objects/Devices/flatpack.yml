@@ -158,8 +158,8 @@
 - type: entity
   parent: BaseNFFlatpack
   id: MaterialSiloFlatpack
-  name: Material Silo flatpack
-  description: A flatpack used for constructing a Material Silo.
+  name: material silo flatpack # Triad - Lowercase.
+  description: A flatpack used for constructing a material silo. # Triad - Lowercase.
   components:
   - type: Flatpack
     entity: MachineMaterialSilo
