@@ -1,6 +1,6 @@
 - type: technology
   id: MercArmementHighEnd
-  name: research-technology-merc-armement-high-end #Triad
+  name: research-technology-merc-armament-high-end #Triad
   entityIcon: WeaponShotgunBombadier #Triad
   discipline: Arsenal
   tier: 3
@@ -24,7 +24,7 @@
 
 - type: technology
   id: MercArmementAdvancedEnergy
-  name: research-technology-merc-armement-advanced-high-tech #Triad
+  name: research-technology-merc-armament-advanced-high-tech #Triad
   entityIcon: UllmanWeaponPulsePistol
   discipline: Arsenal
   tier: 2
