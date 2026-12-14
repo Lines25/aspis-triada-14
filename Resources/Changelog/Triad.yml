@@ -6796,3 +6796,14 @@ Entries:
   id: 2790
   time: '2026-12-14T23:12:25.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/935
+- author: Minerva
+  changes:
+    - type: Fix
+      message: >-
+        Several cargo crates for ship gun ammunition have been renamed to be
+        actually correct. The AK570 box is now correctly labeled as 57mm instead
+        of 90mm. The 90mm box is no longer labeled with as being for a specific
+        gun.
+  id: 2791
+  time: '2026-12-14T23:23:59.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/938
