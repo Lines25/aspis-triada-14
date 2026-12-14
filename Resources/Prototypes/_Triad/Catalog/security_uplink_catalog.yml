@@ -323,8 +323,8 @@
 
 - type: listing
   id: UplinkSecurityAmmoBundle23x75mmBeanbag
-  name:  uplink-security-23x75mmbeanbag-box-name-name
-  description: uplink-security-23x75mmbeanbag-box-name-desc
+  name:  uplink-security-23x75mmbeanbag-box-name
+  description: uplink-security-23x75mmbeanbag-box-desc
   productEntity: AmmoBox23x75mmBeanbag
   icon: { sprite: _Mono/Objects/Weapons/Guns/Ammunition/Boxes/4_gauge.rsi, state: beanbag }
   cost:
