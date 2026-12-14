@@ -6774,3 +6774,12 @@ Entries:
   id: 2788
   time: '2026-12-13T12:48:49.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/918
+- author: Malfaltto
+  changes:
+    - type: Tweak
+      message: >-
+        The base midi library has been changed! Now instruments use a more rich
+        sounding soundfont!
+  id: 2789
+  time: '2026-12-14T02:09:43.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/912
