@@ -101,10 +101,10 @@
         Medium
       </Box>
     </ColorBox>
-    <!--Tovek-->
+    <!--Tovek | Triad - Fixed outdated TOVEK name. -->
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        ADMX-23 TOVEK
+        ADMX-250 TOVEK
       </Box>
     </ColorBox>
     <ColorBox Color="#b58818">
