@@ -336,7 +336,7 @@
 
 - type: stack
   id: FloorCarpetBlack
-  name: block carpet tile
+  name: black carpet tile # Triad - "block">"black". Not an issue upstream, but they restructured stuff.
   spawn: FloorCarpetItemBlack
   maxCount: 30
 
