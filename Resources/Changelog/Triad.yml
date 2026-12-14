@@ -6783,3 +6783,16 @@ Entries:
   id: 2789
   time: '2026-12-14T02:09:43.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/912
+- author: Minerva
+  changes:
+    - type: Add
+      message: >-
+        The Bureaucracy loadout has been expanded. The following are now
+        available: Paper boxes, folders, envelope boxes, and a desk bell.
+    - type: Tweak
+      message: A few more items in the Bureaucracy loadout are now free.
+    - type: Tweak
+      message: The max count of the Bureaucracy loadout has been raised from 3 to 6.
+  id: 2790
+  time: '2026-12-14T23:12:25.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/935
