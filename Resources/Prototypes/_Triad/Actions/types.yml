@@ -1,0 +1,13 @@
+# Reference: ActionHarpyPlayMidi in _DV/Entities/Mobs/Species/harpy.yml.
+- type: entity
+  parent: BaseAction
+  id: ActionVoiceMimicry
+  name: Voice mimicry
+  description: Mimic the voice of another species.
+  components:
+  - type: Action
+    checkCanInteract: false
+    icon: _DV/Interface/Actions/harpy_syrinx.png
+  - type: InstantAction
+    event: !type:OpenUiActionEvent
+      key: enum.VoiceMimicryUiKey.Key

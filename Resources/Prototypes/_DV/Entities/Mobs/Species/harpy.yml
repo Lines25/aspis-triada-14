@@ -32,6 +32,25 @@
         type: StrippableBoundUserInterface
       enum.SurgeryUIKey.Key: # Shitmed
         type: SurgeryBui
+      enum.VoiceMimicryUiKey.Key: # Triad
+        type: VoiceMimicryBoundUserInterface
+  - type: VoiceMimicry # Triad : allowed species for harpy to mimic.
+    defaultVoice: Harpy
+    species:
+    - Vulpkanin
+    - Vox
+    - Hydrakin
+    - Avali
+    - Resomi
+    - Moth
+    - Reptilian
+    - Tajaran
+    - Ovinia
+    - IPC
+    - Shadekin
+    - SlimePerson
+    - Human
+    - Feroxi
   - type: Sprite
     scale: 0.9, 0.9
     layers:
@@ -120,7 +139,8 @@
   - type: Speech
     speechSounds: Harpy
     speechVerb: Harpy
-    allowedEmotes: ['Meow', 'Hiss', 'Mew', 'Purr', 'Growl', 'Bark', 'Snarl', 'Whine', 'Howl', 'Awoo', 'Honk', 'HarpyRing', 'HarpyPew', 'HarpyBang', 'Beep', 'HarpyRev', 'HarpyCaw', 'Squish', 'Chitter', 'Squeak', 'Click', 'Belch', 'Squish', Bagawk, 'Chirp'] # Frontier: add Belch, Squish # Triad: add Chirp
+    # allowedEmotes: ['Meow', 'Hiss', 'Mew', 'Purr', 'Growl', 'Bark', 'Snarl', 'Whine', 'Howl', 'Awoo', 'Honk', 'HarpyRing', 'HarpyPew', 'HarpyBang', 'Beep', 'HarpyRev', 'HarpyCaw', 'Squish', 'Chitter', 'Squeak', 'Click', 'Belch', 'Squish', Bagawk] # Frontier: add Belch, Squish
+    allowedEmotes: ['Honk', 'HarpyRing', 'HarpyPew', 'HarpyBang', 'HarpyRev', 'HarpyCaw', 'Click', 'Belch', 'Bagawk', 'Chirp'] # Triad - Non-Harpy emotes now come from VoiceMimicry
   - type: Vocal
     sounds:
       Male: SoundsHarpy

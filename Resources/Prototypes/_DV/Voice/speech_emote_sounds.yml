@@ -56,18 +56,19 @@
       collection: HarpyCaws
     Chirp:
       collection: HarpyChirps
-    Snarl:
-      collection: VulpkaninSnarls
-    Bark:
-      collection: VulpkaninBarks
-    Yip: # Starlight / Monolith - yip & whine [
-      collection: VulpkaninYips
-    Whine:
-      collection: VulpkaninWhines  # Starlight / Monolith - yip & whine ]
-    Howl:
-      collection: VulpkaninHowls
-    Awoo:
-      collection: VulpkaninHowls
+    # Triad removed Vulpkanin sounds now come from VoiceMimicry
+    #Snarl:
+    #  collection: VulpkaninSnarls
+    #Bark:
+    #  collection: VulpkaninBarks
+    #Yip: # Starlight / Monolith - yip & whine [
+    #  collection: VulpkaninYips
+    #Whine:
+    #  collection: VulpkaninWhines  # Starlight / Monolith - yip & whine ]
+    #Howl:
+    #  collection: VulpkaninHowls
+    #Awoo:
+    #  collection: VulpkaninHowls
     Weh:
       collection: Weh
     Hew:

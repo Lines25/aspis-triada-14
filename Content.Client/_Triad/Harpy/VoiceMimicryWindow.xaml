@@ -1,0 +1,9 @@
+<controls:FancyWindow xmlns="https://spacestation14.io"
+                      xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+                      Title="{Loc 'harpy-voice-mimicry-window-title'}"
+                      MinSize="260 90">
+    <BoxContainer Orientation="Vertical" Margin="8">
+        <Label Text="{Loc 'harpy-voice-mimicry-window-label'}" />
+        <OptionButton Name="SpeciesOption" HorizontalExpand="True" Margin="0 4 0 0" />
+    </BoxContainer>
+</controls:FancyWindow>
