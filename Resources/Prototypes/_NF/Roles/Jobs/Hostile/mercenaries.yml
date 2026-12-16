@@ -20,10 +20,10 @@
     head: ClothingHeadHelmetMercenary
     mask: ClothingMaskGasMercenary
     jumpsuit: PirateClothingUniformJumpsuitMilitaryTurtleneckMercenary
-    back: ClothingBackpackDuffelMecranaryTier1Pistol
+    back: ClothingBackpackDuffelMercenaryTier1Pistol
     outerClothing: ClothingOuterVestWebMercenary
     neck: ClothingNeckIFFNeutral
-    belt: ClothingBeltWebbingMecranaryTier1Pistol
+    belt: ClothingBeltWebbingMercenaryTier1Pistol
     shoes: ClothingShoesBootsMercenary
   inhand:
     - NPCHandBlocker
@@ -35,10 +35,10 @@
     head: ClothingHeadHelmetMercenary
     mask: ClothingMaskGasMercenary
     jumpsuit: PirateClothingUniformJumpsuitMilitaryTurtleneckMercenary
-    back: ClothingBackpackDuffelMecranaryTier1Novalite
+    back: ClothingBackpackDuffelMercenaryTier1Novalite
     outerClothing: ClothingOuterVestWebMercenary
     neck: ClothingNeckIFFNeutral
-    belt: ClothingBeltWebbingMecranaryTier1Novalite
+    belt: ClothingBeltWebbingMercenaryTier1Novalite
     shoes: ClothingShoesBootsMercenary
   inhand:
     - NPCHandBlocker
@@ -68,10 +68,10 @@
     mask: ClothingMaskNeckGaiter
     jumpsuit: PirateClothingUniformJumpsuitMilitaryTurtleneckBlueMercenary
     outerClothing: ClothingOuterCoatHoSTrench
-    back: ClothingBackpackDuffelMecranaryTier2Revolver
+    back: ClothingBackpackDuffelMercenaryTier2Revolver
     neck: ClothingNeckIFFNeutral
     eyes: ClothingEyesGlassesSunglasses
-    belt: ClothingBeltWebbingMecranaryTier2Revolver
+    belt: ClothingBeltWebbingMercenaryTier2Revolver
     shoes: ClothingShoesBootsCombat
   inhand:
     - NPCHandBlocker
@@ -82,11 +82,11 @@
     gloves: ClothingHandsGlovesColorMercShotgun
     head: ClothingHeadHelmetMercenaryBlack
     mask: ClothingMaskGas
-    back: ClothingBackpackDuffelMecranaryTier2Shotgun
+    back: ClothingBackpackDuffelMercenaryTier2Shotgun
     jumpsuit: PirateClothingUniformJumpsuitMilitaryTurtleneckBlueMercenary
     outerClothing: ClothingOuterArmorBasicSlim
     neck: ClothingNeckIFFNeutral
-    belt: ClothingBeltWebbingMecranaryTier2Shotgun
+    belt: ClothingBeltWebbingMercenaryTier2Shotgun
     shoes: ClothingShoesBootsCombat
   inhand:
     - NPCHandBlocker
@@ -100,9 +100,9 @@
     mask: ClothingMaskBreathMedicalSecurity
     jumpsuit: PirateClothingUniformJumpsuitMilitaryTurtleneckBlueMercenaryMedic
     outerClothing: ClothingOuterArmorBasicSlim
-    back: ClothingBackpackDuffelMecranaryTier3Medic
+    back: ClothingBackpackDuffelMercenaryTier3Medic
     neck: ClothingNeckIFFNeutral
-    belt: ClothingBeltMecranaryTier3Medic
+    belt: ClothingBeltMercenaryTier3Medic
     shoes: ClothingShoesBootsCombat
   inhand:
     - NPCHandBlocker
@@ -115,9 +115,9 @@
     mask: ClothingMaskGasSecurity
     jumpsuit: PirateClothingUniformJumpsuitMilitaryTurtleneckBlueMercenary
     outerClothing: ClothingOuterArmorBasicSlim
-    back: ClothingBackpackDuffelMecranaryTier3Assault
+    back: ClothingBackpackDuffelMercenaryTier3Assault
     neck: ClothingNeckIFFNeutral
-    belt: ClothingBeltMecranaryTier3Assault
+    belt: ClothingBeltMercenaryTier3Assault
     shoes: ClothingShoesBootsCombat
   inhand:
     - NPCHandBlocker
@@ -131,7 +131,7 @@
     mask: ClothingMaskGasSecurity
     jumpsuit: PirateClothingUniformJumpsuitMilitaryTurtleneckMercenaryCaptain
     outerClothing: ClothingOuterArmorBulletproof
-    back: ClothingBackpackDuffelMecranaryTier4Captain
+    back: ClothingBackpackDuffelMercenaryTier4Captain
     neck: ClothingNeckMantleQM
     belt: ClothingBeltMilitaryWebbing
     shoes: ClothingShoesBootsCombat
