@@ -1,5 +1,5 @@
 - type: entity
-  parent: BaseItem
+  parent: [BaseItem, BaseClass2AShipContrabandSilent] # Triad - save contraband
   id: SpaceCash
   name: credits
   description: Veridian Standard Credits, the lifeblood of the galaxy! Most commonly referred to as "Credits" they are prints sourced from the Veridian Emerald Bank, the largest bank in the galaxy.
