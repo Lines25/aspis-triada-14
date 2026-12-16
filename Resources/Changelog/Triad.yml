@@ -6816,3 +6816,10 @@ Entries:
   id: 2792
   time: '2026-12-16T14:59:56.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/942
+- author: asterisksoda
+  changes:
+    - type: Fix
+      message: The atmos hardsuit helmet now renders correctly when worn by an avali.
+  id: 2793
+  time: '2026-12-16T15:00:53.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/920
