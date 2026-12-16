@@ -6823,3 +6823,17 @@ Entries:
   id: 2793
   time: '2026-12-16T15:00:53.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/920
+- author: DDrakov
+  changes:
+    - type: Add
+      message: >-
+        Harpies now have access to a species mimicry option! They can change
+        their speaking voice, as well as emotes at will through a large portion
+        of species!
+    - type: Remove
+      message: >-
+        Some sounds have been removed from the Harpy's default sound selection,
+        but these can be found with the respective species.
+  id: 2794
+  time: '2026-12-16T15:01:44.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/910
