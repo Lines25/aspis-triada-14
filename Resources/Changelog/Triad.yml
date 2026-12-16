@@ -6837,3 +6837,12 @@ Entries:
   id: 2794
   time: '2026-12-16T15:01:44.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/910
+- author: whaaaaaaaaaaat
+  changes:
+    - type: Tweak
+      message: >-
+        Updated TDF Arrest Procedure, Impounding the prisoner's ship. No longer
+        directed to confiscate shipguns.
+  id: 2795
+  time: '2026-12-16T20:14:35.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/945
