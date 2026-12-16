@@ -6807,3 +6807,12 @@ Entries:
   id: 2791
   time: '2026-12-14T23:23:59.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/938
+- author: Earthspiritio
+  changes:
+    - type: Add
+      message: Nuke music to combat music playlist
+    - type: Tweak
+      message: All of the unused factional combat music from mono can now be played
+  id: 2792
+  time: '2026-12-16T14:59:56.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/942
