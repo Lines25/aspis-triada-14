@@ -6846,3 +6846,15 @@ Entries:
   id: 2795
   time: '2026-12-16T20:14:35.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/945
+- author: Skybailey
+  changes:
+    - type: Tweak
+      message: >-
+        Majorly buffed Meroxzine, the medicine that pauses lizard claw growth.
+        If 15u or more are in your system, it will build up to 20u and maintain
+        itself there, while more slowly accumulating duration. If you take
+        charcoal, die, bleed a lot, or use Phenoxzine, it can get purged from
+        your system!
+  id: 2796
+  time: '2026-12-17T00:16:24.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/907
