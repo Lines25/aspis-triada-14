@@ -1,0 +1,3 @@
+chat-channel-humanized-ooc = OOC
+chat-channel-humanized-admin = АДМІН
+chat-channel-humanized-dead = МЕРТВІ

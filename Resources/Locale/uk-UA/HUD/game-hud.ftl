@@ -1,0 +1,10 @@
+game-hud-open-escape-menu-button-tooltip = Відкрити меню паузи.
+game-hud-open-guide-menu-button-tooltip = Відкрити довідник.
+game-hud-open-character-menu-button-tooltip = Відкрити меню персонажа.
+game-hud-open-emotes-menu-button-tooltip= Відкрити меню емоцій.
+game-hud-open-inventory-menu-button-tooltip = Відкрити меню інвентаря.
+game-hud-open-crafting-menu-button-tooltip = Відкрити меню крафту.
+game-hud-open-actions-menu-button-tooltip = Відкрити меню дій.
+game-hud-open-consent-menu-button-tooltip = Відкрити меню згоди.
+game-hud-open-admin-menu-button-tooltip = Відкрити меню адміна.
+game-hud-open-sandbox-menu-button-tooltip = Відкрити меню пісочниці.
