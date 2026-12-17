@@ -1,5 +1,5 @@
-triad-storage-limit-cant-fit = That doesn't fit in there!
+triad-storage-limit-cant-fit = Це сюди не влазить!
 
-triad-storage-limit-too-many-advanced-backpacks = You can only fit one advanced backpack in here!
+triad-storage-limit-too-many-advanced-backpacks = Сюди можна покласти лише один розширений рюкзак!
 
-triad-storage-limit-too-many-hzdmodsuits = You can only fit one HZD Modsuit in here!
+triad-storage-limit-too-many-hzdmodsuits = Сюди можна покласти лише один модкостюм HZD!

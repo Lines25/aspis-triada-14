@@ -1,2 +1,2 @@
-business-card-template-white = {"                           "} Write your name here
-business-card-template-black = {"                           "} [color=#ffffff]Write your name here[/color]
+business-card-template-white = {"                           "} Напишіть своє ім'я тут
+business-card-template-black = {"                           "} [color=#ffffff]Напишіть своє ім'я тут[/color]

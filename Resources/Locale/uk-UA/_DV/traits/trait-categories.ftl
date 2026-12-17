@@ -1,3 +1,3 @@
-trait-category-medical = Medical
-trait-category-mental = Mental
-trait-category-accents = Accents
+trait-category-medical = Медичні
+trait-category-mental = Психічні
+trait-category-accents = Акценти

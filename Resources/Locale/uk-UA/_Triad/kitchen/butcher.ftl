@@ -1,1 +1,1 @@
-butcher-attempt-faction-fail = There's no way I could possibly butcher this poor animal!
+butcher-attempt-faction-fail = Я аж ніяк не можу зарізати цю бідну тварину!

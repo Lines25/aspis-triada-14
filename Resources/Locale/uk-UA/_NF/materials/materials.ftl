@@ -1,12 +1,12 @@
 # Metals
-materials-scrap = scrap
+materials-scrap = брухт
 
 # Ores
-materials-raw-scrap = unsorted scrap
+materials-raw-scrap = несортований брухт
 
 # Triad: missing keys referenced by _NF/Reagents/Materials/fuelgrade.yml and prizeticket.yml
-materials-fuel-grade-plasma = fuel-grade plasma
-materials-fuel-grade-uranium = fuel-grade uranium
-materials-fuel-grade-bananium = fuel-grade bananium
-materials-prize-ticket = prize ticket
+materials-fuel-grade-plasma = пальне: плазма
+materials-fuel-grade-uranium = пальне: уран
+materials-fuel-grade-bananium = пальне: бананій
+materials-prize-ticket = призовий квиток
 # End Triad

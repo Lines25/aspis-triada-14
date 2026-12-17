@@ -1,1 +1,1 @@
-bluespace-syndicate-crate-event-announcement = We have received reports of crates containing Spinward Syndicate items arriving through bluespace. Please notify the TDF upon finding such a crate.
+bluespace-syndicate-crate-event-announcement = Ми отримали звіти про ящики з предметами синдикату Спінворда, що прибувають через блюспейс. Повідомте TDF, якщо знайдете такий ящик.

@@ -1,7 +1,7 @@
 ## Smite names
 
-admin-smite-become-fuelrod-name = Become Fuel Rod
+admin-smite-become-fuelrod-name = Перетворити на паливний стрижень
 
 ## Smite descriptions
 
-admin-smite-become-fuelrod-description =  They become a fuel rod. Maybe now they'll be useful.
+admin-smite-become-fuelrod-description =  Вони стають паливним стрижнем. Можливо, тепер від них буде користь.

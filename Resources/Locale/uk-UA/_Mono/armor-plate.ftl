@@ -1,34 +1,34 @@
-armor-plate-break = Your {$plateName} has shattered!
-armor-plate-examine-with-plate = Has a [color=yellow]{$plateName}[/color] installed. Durability: [color={$durabilityColor}]{$percent}%[/color]
-armor-plate-examine-with-plate-simple = Has a [color=yellow]{$plateName}[/color] installed.
-armor-plate-examine-no-plate = No armor plate installed.
-armor-plate-examine-no-storage = No storage compartment for armor plates.
+armor-plate-break = Ваша {$plateName} розбилася!
+armor-plate-examine-with-plate = Встановлено [color=yellow]{$plateName}[/color]. Міцність: [color={$durabilityColor}]{$percent}%[/color]
+armor-plate-examine-with-plate-simple = Встановлено [color=yellow]{$plateName}[/color].
+armor-plate-examine-no-plate = Бронеплиту не встановлено.
+armor-plate-examine-no-storage = Немає відсіку для бронеплит.
 
-armor-plate-examinable-verb-text = Plate attributes
-armor-plate-examinable-verb-message = Examine protection and durability characteristics.
+armor-plate-examinable-verb-text = Властивості плити
+armor-plate-examinable-verb-message = Оглянути характеристики захисту та міцності.
 
-armor-plate-attributes-examine = This armor plate:
-armor-plate-initial-durability = Is rated for [color=yellow]{ $durability }[/color] standard units of damage.
+armor-plate-attributes-examine = Ця бронеплита:
+armor-plate-initial-durability = Розрахована на [color=yellow]{ $durability }[/color] стандартних одиниць пошкоджень.
 
-armor-plate-item-durability = Durability: [color={$durabilityColor}]{$percent}%[/color]
+armor-plate-item-durability = Міцність: [color={$durabilityColor}]{$percent}%[/color]
 
-armor-plate-gait-speed = speed
-armor-plate-gait-walk = walking speed
-armor-plate-gait-sprint = running speed
+armor-plate-gait-speed = швидкість
+armor-plate-gait-walk = швидкість ходи
+armor-plate-gait-sprint = швидкість бігу
 
 armor-plate-speed-display =
     { $deltasign ->
-        [-1] Increases your {$gait} by [color=yellow]{$speedPercent}%[/color].
-         [0] Doesn't affect your speed.
-         [1] Decreases your {$gait} by [color=yellow]{$speedPercent}%[/color].
-        *[other] Shouldn't be have this speed value!
+        [-1] Збільшує вашу {$gait} на [color=yellow]{$speedPercent}%[/color].
+         [0] Не впливає на вашу швидкість.
+         [1] Зменшує вашу {$gait} на [color=yellow]{$speedPercent}%[/color].
+        *[other] Не повинно мати такого значення швидкості!
     }
 
 armor-plate-ratios-display =
     { $deltasign ->
-        [-1] [color=cyan]Absorbs[/color] [color=yellow]{$ratioPercent}%[/color] of [color=yellow]{$dmgType}[/color] and takes it as [color=yellow]x{$multiplier}[/color] durability damage.
-         [0] Is unaffected by {$dmgType}
-         [1] [color=fuchsia]Amplifies[/color] [color=yellow]{$dmgType}[/color] by [color=yellow]{$ratioPercent}%[/color] and takes the added damage as [color=yellow]x{$multiplier}[/color] durability damage.
-        *[other] {$dmgType} shouldn't be have this absorption value!
+        [-1] [color=cyan]Поглинає[/color] [color=yellow]{$ratioPercent}%[/color] [color=yellow]{$dmgType}[/color] і отримує це як [color=yellow]x{$multiplier}[/color] шкоди міцності.
+         [0] Не зазнає впливу {$dmgType}
+         [1] [color=fuchsia]Підсилює[/color] [color=yellow]{$dmgType}[/color] на [color=yellow]{$ratioPercent}%[/color] і отримує додану шкоду як [color=yellow]x{$multiplier}[/color] шкоди міцності.
+        *[other] {$dmgType} не повинен мати такого значення поглинання!
     }
-armor-plate-stamina-value = Inflicts [color=yellow]{$multiplier}%[/color] of absorbed damage as stamina damage.
+armor-plate-stamina-value = Завдає [color=yellow]{$multiplier}%[/color] поглинутої шкоди як шкоду витривалості.

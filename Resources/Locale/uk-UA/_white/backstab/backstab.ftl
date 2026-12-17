@@ -1,1 +1,1 @@
-backstab-message = Backstab!
+backstab-message = Удар у спину!

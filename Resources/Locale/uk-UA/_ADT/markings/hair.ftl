@@ -1,2 +1,2 @@
-marking-ADTAllShavedFemale = Organized
-marking-ADTAllhonor = Honor
+marking-ADTAllShavedFemale = Акуратне
+marking-ADTAllhonor = Честь

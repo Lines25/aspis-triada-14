@@ -1,4 +1,4 @@
-ui-options-function-auto-get-up = Automatically get up after falling
-ui-options-log-in-chat = Log actions in the chat
-ui-options-coalesce-identical-messages = Coalesce identical messages in chat
-ui-options-detailed-examine = Show detailed examine text
+ui-options-function-auto-get-up = Автоматично вставати після падіння
+ui-options-log-in-chat = Записувати дії в чат
+ui-options-coalesce-identical-messages = Об'єднувати однакові повідомлення в чаті
+ui-options-detailed-examine = Показувати детальний текст огляду

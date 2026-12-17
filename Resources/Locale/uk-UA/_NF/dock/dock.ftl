@@ -41,8 +41,8 @@ dock-label-trade-seven-a = D7A
 dock-label-trade-seven-b = D7B
 dock-label-trade-seven-c = D7C
 
-dock-label-bus = Bus Dock
-dock-label-janitor = Jani
-dock-label-guard = Guard
+dock-label-bus = Автобусний док
+dock-label-janitor = Прибиральник
+dock-label-guard = Охорона
 dock-label-nfsd = TDF
 dock-label-drive-thru = McDrive Thru

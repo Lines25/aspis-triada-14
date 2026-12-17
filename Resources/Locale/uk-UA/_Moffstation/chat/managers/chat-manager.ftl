@@ -1,3 +1,3 @@
-chat-speech-verb-name-resomi = Resomi
-chat-speech-verb-resomi-1 = squawks
-chat-speech-verb-resomi-2 = chirps
+chat-speech-verb-name-resomi = Резомі
+chat-speech-verb-resomi-1 = скрекоче
+chat-speech-verb-resomi-2 = цвірінькає

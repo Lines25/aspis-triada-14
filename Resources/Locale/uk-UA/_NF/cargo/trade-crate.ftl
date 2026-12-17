@@ -1,4 +1,4 @@
-trade-crate-destination-station = This crate's destination is [color=springgreen]{$destination}[/color].
-trade-crate-priority-time = This crate is due by [color=lightblue]{$time}[/color].
-trade-crate-priority-active = This crate is an [color=yellow]express delivery[/color]. It's [bold]still on time[/bold]!
-trade-crate-priority-inactive = This crate is an [color=#886600]express delivery[/color]. It's [bold]late[/bold].
+trade-crate-destination-station = Призначення цього ящика — [color=springgreen]{$destination}[/color].
+trade-crate-priority-time = Цей ящик має бути доставлено до [color=lightblue]{$time}[/color].
+trade-crate-priority-active = Цей ящик — [color=yellow]експрес-доставка[/color]. Він [bold]ще вчасно[/bold]!
+trade-crate-priority-inactive = Цей ящик — [color=#886600]експрес-доставка[/color]. Він [bold]запізнюється[/bold].

@@ -1,9 +1,9 @@
-silicon-emote-deathgasp = seizes up and falls limp, {POSS-ADJ($entity)} lights sputtering into darkness...
-chat-emote-msg-deathgasp-silicon = suddenly goes silent, with a hiss of grinding servos and a screech of dying myomers.
+silicon-emote-deathgasp = замирає і падає безсило, {POSS-ADJ($entity)} вогні тьмяніють у темряві...
+chat-emote-msg-deathgasp-silicon = раптово замовкає з шипінням сервоприводів і скреготом вмираючих міомерів.
 
 # Triad: Whirr/Boop emote names + messages (were literal English in YAML)
-chat-emote-name-whirr = Whirr
-chat-emote-msg-whirr = whirrs.
-chat-emote-name-boop = Boop
-chat-emote-msg-boop = boops.
+chat-emote-name-whirr = Дзижчання
+chat-emote-msg-whirr = дзижчить.
+chat-emote-name-boop = Буп
+chat-emote-msg-boop = бупає.
 # End Triad

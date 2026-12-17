@@ -1,2 +1,2 @@
 ### Stash names
-secret-stash-pillow = pillow
+secret-stash-pillow = подушка

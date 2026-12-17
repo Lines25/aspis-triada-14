@@ -1,12 +1,12 @@
 ## Modes
 
-pen-mode-write = Write
-pen-mode-sign = Sign
+pen-mode-write = Писати
+pen-mode-sign = Підписувати
 
 ## Popups
-pen-mode-state = The pen ready to {$mode}
+pen-mode-state = Ручка готова {$mode}
 
 ## Examine
 
-pen-examine-write = The pen ready to [color=darkgreen]write[/color].
-pen-examine-sign = The pen ready to [color=darkred]sign[/color].
+pen-examine-write = Ручка готова [color=darkgreen]писати[/color].
+pen-examine-sign = Ручка готова [color=darkred]підписувати[/color].

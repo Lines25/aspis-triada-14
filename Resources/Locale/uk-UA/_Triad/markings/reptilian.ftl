@@ -1,14 +1,13 @@
+marking-LizardChestUnderbellyFeminine-body_underbelly = Груди ящіра (черево, жіночі)
+marking-LizardChestUnderbellyFeminine = Груди ящіра (черево, жіночі)
 
-marking-LizardChestUnderbellyFeminine-body_underbelly = Lizard Chest (Underbelly, Feminine)
-marking-LizardChestUnderbellyFeminine = Lizard Chest (Underbelly, Feminine)
+marking-LizardChestFemaleAlternate = Жіночі груди ящіра (альтернативні)
+marking-LizardChestFemaleAlternate-chest = Груди
+marking-LizardChestFemaleAlternate-chest_secondary = Черево
+marking-LizardChestFemaleAlternate-nipples = Соски
 
-marking-LizardChestFemaleAlternate = Female Lizard Chest (Alternate)
-marking-LizardChestFemaleAlternate-chest = Chest
-marking-LizardChestFemaleAlternate-chest_secondary = Underbelly
-marking-LizardChestFemaleAlternate-nipples = Nipples
+marking-LizardTongueFlick-tongue_flick = Рух язиком
+marking-LizardTongueFlick = Рух язиком
 
-marking-LizardTongueFlick-tongue_flick = Tongue Flick
-marking-LizardTongueFlick = Tongue Flick
-
-marking-LizardTongueWeh-tongue_weh = Tongue Weh
-marking-LizardTongueWeh = Tongue Weh
+marking-LizardTongueWeh-tongue_weh = Язик «ве»
+marking-LizardTongueWeh = Язик «ве»

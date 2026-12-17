@@ -1,2 +1,2 @@
-food-sequence-content-hairball = hair
-food-sequence-content-pear = pear
+food-sequence-content-hairball = шерсть
+food-sequence-content-pear = груша

@@ -1,20 +1,20 @@
-cmd-ghostrolewhitelist-ghostrole-does-not-exist = Ghost role {$ghostRole} does not exist.
-cmd-ghostrolewhitelist-player-not-found = Player {$player} not found.
-cmd-ghostrolewhitelist-hint-player = [player]
-cmd-ghostrolewhitelist-hint-ghostrole = [ghostrole]
+cmd-ghostrolewhitelist-ghostrole-does-not-exist = Ролі привида {$ghostRole} не існує.
+cmd-ghostrolewhitelist-player-not-found = Гравця {$player} не знайдено.
+cmd-ghostrolewhitelist-hint-player = [гравець]
+cmd-ghostrolewhitelist-hint-ghostrole = [роль привида]
 
-cmd-ghostrolewhitelistadd-desc = Lets a player play a whitelisted ghost role.
-cmd-ghostrolewhitelistadd-help = Usage: ghostrolewhitelistadd <username> <ghostrole>
-cmd-ghostrolewhitelistadd-already-whitelisted = {$player} is already whitelisted to play as {$ghostRole} .({$ghostRoleName}).
-cmd-ghostrolewhitelistadd-added = Added {$player} to the {$ghostRoleId} ({$ghostRoleName}) whitelist.
+cmd-ghostrolewhitelistadd-desc = Дозволяє гравцю грати за роль привида з білого списку.
+cmd-ghostrolewhitelistadd-help = Використання: ghostrolewhitelistadd <ім'я користувача> <роль привида>
+cmd-ghostrolewhitelistadd-already-whitelisted = {$player} уже має дозвіл грати за {$ghostRole} .({$ghostRoleName}).
+cmd-ghostrolewhitelistadd-added = {$player} додано до білого списку {$ghostRoleId} ({$ghostRoleName}).
 
-cmd-ghostrolewhitelistget-desc = Gets all the jobs ghost roles that a player has been whitelisted for.
-cmd-ghostrolewhitelistget-help = Usage: ghostrolewhitelistget <username>
-cmd-ghostrolewhitelistget-whitelisted-none = Player {$player} is not whitelisted for any roles.
-cmd-ghostrolewhitelistget-whitelisted-for = "Player {$player} is whitelisted for:
+cmd-ghostrolewhitelistget-desc = Показує всі ролі привидів, на які гравець має дозвіл.
+cmd-ghostrolewhitelistget-help = Використання: ghostrolewhitelistget <ім'я користувача>
+cmd-ghostrolewhitelistget-whitelisted-none = Гравець {$player} не має дозволу на жодну роль.
+cmd-ghostrolewhitelistget-whitelisted-for = "Гравець {$player} має дозвіл на:
 {$ghostRoles}"
 
-cmd-ghostrolewhitelistremove-desc = Removes a player's ability to play a whitelisted ghost role.
-cmd-ghostrolewhitelistremove-help = Usage: ghostrolewhitelistremove <username> <ghostrole>
-cmd-ghostrolewhitelistremove-was-not-whitelisted = {$player} was not whitelisted to play as {$ghostRoleId} ({$ghostRoleName}).
-cmd-ghostrolewhitelistremove-removed = Removed {$player} from the whitelist for {$ghostRoleId} ({$ghostRoleName}).
+cmd-ghostrolewhitelistremove-desc = Забирає в гравця можливість грати за роль привида з білого списку.
+cmd-ghostrolewhitelistremove-help = Використання: ghostrolewhitelistremove <ім'я користувача> <роль привида>
+cmd-ghostrolewhitelistremove-was-not-whitelisted = {$player} не мав дозволу грати за {$ghostRoleId} ({$ghostRoleName}).
+cmd-ghostrolewhitelistremove-removed = {$player} видалено з білого списку {$ghostRoleId} ({$ghostRoleName}).

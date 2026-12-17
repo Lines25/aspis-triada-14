@@ -1,189 +1,179 @@
-store-category-sechardsuits = EVA Suits
-store-category-secweapons = Weapons
-store-category-secutility = Utility
-store-category-secammo = Ammunition
-store-category-secexplosives = Explosives
-store-category-secbundles = Bundles
-store-category-secvouchers = Vouchers
+store-category-sechardsuits = Скафандри EVA
+store-category-secweapons = Зброя
+store-category-secutility = Інструменти
+store-category-secammo = Боєприпаси
+store-category-secexplosives = Вибухівка
+store-category-secbundles = Набори
+store-category-secvouchers = Ваучери
 
-uplink-security-stun-bundle-name = Stuns Bundle
-uplink-security-stun-bundle-desc = Contains a disabler pistol, stun baton, and handcuffs for non-lethal incapacitation.
-uplink-security-emitter-name = EMP Emitter
-uplink-security-emitter-desc = A high-energy pulse emitter tuned to disrupt electronics and power systems. Harmless to living things. Projectiles pass through glass. Has an internal battery, but requires using a charging dock.
+uplink-security-stun-bundle-name = Набір для приголомшення
+uplink-security-stun-bundle-desc = Містить пістолет-дезінтегратор, електрошокову палицю й наручники для неефективного знешкодження.
+uplink-security-emitter-name = Випромінювач ЕМІ
+uplink-security-emitter-desc = Високоенергетичний імпульсний випромінювач, налаштований на порушення електроніки й енергосистем. Безпечний для живих істот. Снаряди проходять крізь скло. Має внутрішню батарею, але потребує зарядної станції.
 uplink-security-enforcer-name = Enforcer
-uplink-security-enforcer-desc = A upgraded semi-automatic shotgun, boasting a 7-shell internal magazine. Uses 12 gauge shotgun shells.
-
-uplink-security-lasercarbine-name = Laser Rifle
-uplink-security-lasercarbine-desc = Standard issue laser carbine. Has an internal battery, but requires using a security charging dock. Fires through glass.
-
-uplink-security-disablersmg-name = Disabler SMG
-uplink-security-disablersmg-desc = Fully automatic, rapid fire disabler. Tuned to the same frequency as standard disablers, the ultimate less-lethal instrument. Has an internal battery, but requires using a security charging dock.
-
-uplink-security-energysword-name = Energy Sword
-uplink-security-energysword-desc = Reverse-engineered, NT designed energy sword. A excellent melee weapon and breaching tool.
-
-uplink-security-empgrenade-name = EMP Grenade
-uplink-security-empgrenade-desc = A handheld grenade that emits a high energy pulse that disrupts electronics and power systems in a moderately large radius.
-
-uplink-security-forcefield-name = Tactical Forcefield Projector
-uplink-security-forcefield-desc = A battery powered forcefield projector offering an advanced forcefield that blocks movement and bullets while allowing lasers to pass through.
-
-uplink-security-holo-name = Holobarrier
-uplink-security-holo-desc = A battery powered holoprojecter that places temporary barriers to bar movement.
-
-uplink-security-magboots-name = Security Magboots
-uplink-security-magboots-desc = Light weight magboots designed to keep the wearer grounded in low and no gravity environments.
-
+uplink-security-enforcer-desc = Удосконалений напівавтоматичний дробовик із внутрішнім магазином на 7 набоїв. Використовує набої 12 калібру.
+uplink-security-lasercarbine-name = Лазерна гвинтівка
+uplink-security-lasercarbine-desc = Стандартний лазерний карабін. Має внутрішню батарею, але потребує зарядної станції охорони. Стріляє крізь скло.
+uplink-security-disablersmg-name = Дезінтегратор-ПП
+uplink-security-disablersmg-desc = Повністю автоматичний, швидкострільний дезінтегратор. Налаштований на ту саму частоту, що й стандартні дезінтегратори, — найкращий неефективний інструмент. Має внутрішню батарею, але потребує зарядної станції охорони.
+uplink-security-energysword-name = Енергетичний меч
+uplink-security-energysword-desc = Реверс-інжиніринговий енергетичний меч розробки NT. Відмінна зброя ближнього бою й інструмент для злому.
+uplink-security-empgrenade-name = ЕМІ-граната
+uplink-security-empgrenade-desc = Ручна граната, що випромінює високоенергетичний імпульс, який порушує електроніку й енергосистеми в досить великому радіусі.
+uplink-security-forcefield-name = Проєктор тактичного силового поля
+uplink-security-forcefield-desc = Проєктор силового поля на батареї, що створює передове силове поле, яке блокує рух і кулі, але пропускає лазери.
+uplink-security-holo-name = Голобар'єр
+uplink-security-holo-desc = Голопроєктор на батареї, що ставить тимчасові бар'єри для перекриття руху.
+uplink-security-magboots-name = Магнітні чоботи охорони
+uplink-security-magboots-desc = Легкі магнітні чоботи, що утримують власника на землі в умовах низької й нульової гравітації.
 uplink-security-techfab-name = TDF Techfab
-uplink-security-techfab-desc = A circuit board for a TDF Techfab. Allows the production of ammunition, magazines, weapons, and numerous other utilities. Uses raw resources. Can be upgraded.
+uplink-security-techfab-desc = Плата для TDF Techfab. Дозволяє виробляти боєприпаси, магазини, зброю й багато інших речей. Використовує сировину. Можна вдосконалити.
+uplink-security-key-name = Ключі шифрування TDF
+uplink-security-key-desc = Коробка з 4 ключами шифрування для доступу до радіоканалу TDF.
+uplink-security-4-6x30mm-box-name = Коробка набоїв 4.6x30мм FMJ
+uplink-security-4-6x30mm-box-desc = Коробка з 240 набоями 4.6x30мм FMJ.
+uplink-security-45ACP-box-name = Коробка набоїв .45 ACP FMJ
+uplink-security-45ACP-box-desc = Коробка з 240 набоями .45 ACP FMJ.
+uplink-security-6-8x52mm-box-name = Коробка набоїв 6.8x52мм FMJ
+uplink-security-6-8x52mm-box-desc = Коробка з 240 безгільзовими набоями 6.8x52 FMJ. Можна заряджати прямо в кулемет Riot.
+uplink-security-8x65mm-skr-box-name = Коробка набоїв 8x65мм SKR
+uplink-security-8x65mm-skr-box-desc = Коробка зі 100 набоями 8x65мм SKR FMJ.
 
-uplink-security-key-name = TDF Encryption Keys
-uplink-security-key-desc = A box of 4 encryption keys that give access to the TDF radio channel.
+uplink-security-185x76mm-ammo-bundle-name = Набір набоїв 18.5x76мм
+uplink-security-185x76mm-ammo-bundle-desc = Дорогою, повна різних магазинів і коробок набоїв 18.5x76мм.
 
-uplink-security-4-6x30mm-box-name = 4.6x30mm FMJ Ammo Box
-uplink-security-4-6x30mm-box-desc = A box containing 240 rounds of 4.6x30mm FMJ.
-uplink-security-45ACP-box-name = 45 ACP FMJ Ammo Box
-uplink-security-45ACP-box-desc = A box containing 240 rounds of 45 ACP FMJ.
-uplink-security-6-8x52mm-box-name = 6.8x52mm FMJ Ammo Box
-uplink-security-6-8x52mm-box-desc = A box containing 240 rounds of 6.8x52 caseless FMJ. Can be loaded directly into the Riot MMG.
-uplink-security-8x65mm-skr-box-name = 8x65mm SKR Ammo Box
-uplink-security-8x65mm-skr-box-desc = A box containing 100 rounds of 8x65mm SKR FMJ.
+uplink-security-Magazine45ACPPistolFMJ-name = Магазини до пістолета .45 ACP
+uplink-security-Magazine45ACPPistolFMJ-desc = Коробка з 4 зарядженими магазинами .45 ACP.
+uplink-security-Magazine45ACPPistolFMJ-rubber-name = Гумові магазини до пістолета .45 ACP
+uplink-security-Magazine45ACPPistolFMJ-rubber-desc = Коробка з 4 зарядженими магазинами .45 ACP (гумові).
+uplink-security-Magazine45ACPPistolFMJ-smg-name = Магазини ПП .45 ACP
+uplink-security-Magazine45ACPPistolFMJ-smg-desc = Коробка з 4 зарядженими магазинами ПП .45 ACP.
+uplink-security-Magazine45ACPPistolFMJ-smg-rubber-name = Гумові магазини ПП .45 ACP
+uplink-security-Magazine45ACPPistolFMJ-smg-rubber-desc = Коробка з 4 зарядженими магазинами ПП .45 ACP (гумові).
+uplink-security-6-8x52mmMagazine-name = Магазини STANAG 6.8x52мм
+uplink-security-6-8x52mmMagazine-desc = Коробка з 4 зарядженими безгільзовими магазинами 6.8x52мм.
+uplink-security-6-8x52mmMagazine-rubber-name = Гумові магазини STANAG 6.8x52мм
+uplink-security-6-8x52mmMagazine-rubber-desc = Коробка з 4 зарядженими безгільзовими магазинами 6.8x52мм (гумові).
+uplink-security-8x65mm-skr-magazine-name = Магазини 8x65мм SKR FMJ
+uplink-security-8x65mm-skr-magazine-desc = Коробка з 4 магазинами 8x65мм SKR FMJ.
+uplink-security-23x75mmbeanbag-box-name = Коробка набоїв-мішків 4 калібру
+uplink-security-23x75mmbeanbag-box-desc = Коробка з 24 набоями-мішками 4 калібру.
+uplink-security-185x76mm-magazine-EMP-name = ЕМІ-магазини 18.5x76мм
+uplink-security-185x76mm-magazine-EMP-desc = Коробка з 4 ЕМІ-магазинами 18.5x76мм для «Bombadier».
 
-uplink-security-185x76mm-ammo-bundle-name = 18.5x76mm Ammo Bundle
-uplink-security-185x76mm-ammo-bundle-desc = A duffle crammed full of various 18.5x76mm magazines and ammo boxes.
+uplink-security-hypo-name = Гіпоспрей
+uplink-security-hypo-desc = Стерильний медичний ін'єктор для миттєвої доставки ліків.
+uplink-security-ambuzol-name = Шприц з амбусолом
+uplink-security-ambuzol-desc = 15u противірусних ліків, щоб зупинити розвиток надзвичайно заразного вірусу зомбі.
+uplink-security-medkit-name = Бойова аптечка
+uplink-security-medkit-desc = Аптечка з передовими медичними припасами для використання в полі.
+uplink-security-truncheon-name = Палиця
+uplink-security-truncheon-desc = Стандартний тупий предмет. Відмінно підходить для тріскання вікон і черепів.
+uplink-security-hammer-name = Молот для злому
+uplink-security-hammer-desc = Великий двоножний молот, ідеальний для вибивання дверей або пробиття обшивки.
+uplink-security-teleshield-name = Телескопічний щит
+uplink-security-teleshield-desc = Розкладний ручний щит з відмінним захистом.
+uplink-security-energyshield-name = Енергетичний щит
+uplink-security-energyshield-desc = Екзотичний енергетичний щит, що блокує більшість вхідної шкоди.
+uplink-security-shotlethal-name = Смертельні набої для дробовика
+uplink-security-shotlethal-desc = Коробка смертельної картечі 12 калібру.
+uplink-security-shotbeanbag-name = Набої-мішки для дробовика
+uplink-security-shotbeanbag-desc = Коробка неефективних набоїв-мішків 12 калібру.
+uplink-security-shotslug-name = Смертельні набої-кулі для дробовика
+uplink-security-shotslug-desc = Коробка смертельних набоїв-куль 12 калібру.
+uplink-security-empgrenade-box-name = Коробка ЕМІ-гранат
+uplink-security-empgrenade-box-desc = Коробка з 4 ручними ЕМІ-гранатами.
+uplink-security-explosivegrenade-box-name = Коробка вибухових гранат
+uplink-security-explosivegrenade-box-desc = Коробка з 4 вибуховими гранатами.
+uplink-security-incendiarygrenade-box-name = Коробка запалювальних гранат
+uplink-security-incendiarygrenade-box-desc = Коробка з 4 запалювальними гранатами.
+uplink-security-shrapnelgrenade-box-name = Коробка осколкових гранат
+uplink-security-shrapnelgrenade-box-desc = Коробка з 4 осколковими гранатами.
+uplink-security-smokegrenade-box-name = Коробка димових гранат
+uplink-security-smokegrenade-box-desc = Коробка з 4 димовими гранатами.
+uplink-security-teargasgrenade-box-name = Коробка гранат зі сльозогінним газом
+uplink-security-teargasgrenade-box-desc = Коробка з 4 гранатами зі сльозогінним газом.
+uplink-security-flashbanggrenade-box-name = Коробка світлошумових гранат
+uplink-security-flashbanggrenade-box-desc = Коробка з 4 світлошумовими гранатами.
+uplink-security-stingergrenade-box-name = Коробка шокових гранат
+uplink-security-stingergrenade-box-desc = Коробка з 4 шоковими гранатами.
+uplink-security-breachingcharge-box-name = Коробка пробивних зарядів
+uplink-security-breachingcharge-box-desc = Коробка з 4 пробивними зарядами.
+uplink-security-hoverbike-name = Розпакований ховербайк TDF
+uplink-security-hoverbike-desc = Розпакування з турбіною видачі TDF і кермом байка. Ключі вже в замку запалювання. Дуже безпечно.
+uplink-security-trackingdart-bundle-name = Набір дротиків-маячків
+uplink-security-trackingdart-bundle-desc = Набір із пусковою установкою Lake, 3 дротиками-маячками й 3 пеленгаторами.
+uplink-security-emp-ammo-name = 40мм ЕМІ-гранати для гранатомета
+uplink-security-emp-ammo-desc = Магазин із 5 гранатами 40мм ЕМІ для гранатомета.
+uplink-security-thermobaric-ammo-name = 40мм термобаричні гранати
+uplink-security-thermobaric-ammo-desc = Магазин із 5 термобаричними гранатами 40мм для гранатомета.
+uplink-security-frag-ammo-name = 40мм осколкові гранати
+uplink-security-frag-ammo-desc = Магазин із 5 осколковими гранатами 40мм для гранатомета.
+uplink-security-trackingdart-ammo-name = Дротики-маячки
+uplink-security-trackingdart-ammo-desc = Коробка з 3 дротиками-маячками й 3 пеленгаторами. Можна стріляти з гранатомета «Ведмежа лапа».
 
-uplink-security-Magazine45ACPPistolFMJ-name = .45 ACP Pistol Magazines
-uplink-security-Magazine45ACPPistolFMJ-desc = A box containing 4 filled .45 ACP magazines.
-uplink-security-Magazine45ACPPistolFMJ-rubber-name = .45 ACP Pistol Rubber Magazines
-uplink-security-Magazine45ACPPistolFMJ-rubber-desc = A box containing 4 filled .45 ACP (rubber) magazines.
-uplink-security-Magazine45ACPPistolFMJ-smg-name = .45 ACP SMG Magazines
-uplink-security-Magazine45ACPPistolFMJ-smg-desc = A box containing 4 filled .45 ACP SMG magazines.
-uplink-security-Magazine45ACPPistolFMJ-smg-rubber-name = .45 ACP SMG Rubber Magazines
-uplink-security-Magazine45ACPPistolFMJ-smg-rubber-desc = A box containing 4 filled .45 ACP (rubber) SMG magazines.
-uplink-security-6-8x52mmMagazine-name = 6.8x52mm STANAG Magazines
-uplink-security-6-8x52mmMagazine-desc = A box containing 4 filled 6.8x52mm caseless magazines.
-uplink-security-6-8x52mmMagazine-rubber-name = 6.8x52mm STANAG Rubber Magazines
-uplink-security-6-8x52mmMagazine-rubber-desc = A box containing 4 filled 6.8x52mm caseless (rubber) magazines.
-uplink-security-8x65mm-skr-magazine-name = 8x65mm SKR FMJ Magazines
-uplink-security-8x65mm-skr-magazine-desc = A box containing 4 8x65mm SKR FMJ magazines.
-uplink-security-23x75mmbeanbag-box-name = 4 Gauge Shotgun Beanbag Shell Box
-uplink-security-23x75mmbeanbag-box-desc = A box containing 24 4 gauge beanbag shells.
-uplink-security-185x76mm-magazine-EMP-name = 18.5x76mm EMP Magazines
-uplink-security-185x76mm-magazine-EMP-desc = A box containing 4 18.5x76mm EMP magazines for the Bombadier.
+uplink-security-spaceblade-sec-name = SpaceBlade охорони
+uplink-security-spaceblade-sec-desc = Новітня технологія приголомшення.
 
-uplink-security-hypo-name = Hypospray
-uplink-security-hypo-desc = A sterile medical injector for instant delivery of medications.
-uplink-security-ambuzol-name = Ambuzol Syringe
-uplink-security-ambuzol-desc = 15u of anti-viral medication to halt the progress of the highly contagious zombie virus.
-uplink-security-medkit-name = Combat Medkit
-uplink-security-medkit-desc = A kit containing advanced medical supplies suitable for use in the field.
-uplink-security-truncheon-name = Truncheon
-uplink-security-truncheon-desc = Standard issue blunt object. Excellent for cracking windows and skulls alike.
-uplink-security-hammer-name = Breaching Hammer
-uplink-security-hammer-desc = A large, two-handed hammer that is perfect for breaking down doors, or breaching through hull plating.
-uplink-security-teleshield-name = Telescopic Shield
-uplink-security-teleshield-desc = An expandable handheld shield offering excellent protection.
-uplink-security-energyshield-name = Energy Shield
-uplink-security-energyshield-desc = An exotic energy shield that blocks most incoming damage.
-uplink-security-shotlethal-name = Lethal Shotgun Shells
-uplink-security-shotlethal-desc = A box of lethal 12 gauge buckshot shotgun shells.
-uplink-security-shotbeanbag-name = Beanbag Shotgun Shells
-uplink-security-shotbeanbag-desc = A box of non-lethal 12 gauge beanbag shotgun shells.
-uplink-security-shotslug-name = Lethal Shotgun Slug Shells
-uplink-security-shotslug-desc = A box of lethal 12 gauge slug shotgun shells.
-uplink-security-empgrenade-box-name = EMP Grenade Box
-uplink-security-empgrenade-box-desc = A box containing 4 EMP hand grenades.
-uplink-security-explosivegrenade-box-name = Explosive Grenade Box
-uplink-security-explosivegrenade-box-desc = A box containing 4 explosive grenades.
-uplink-security-incendiarygrenade-box-name = Incendiary Grenade Box
-uplink-security-incendiarygrenade-box-desc = A box containing 4 incendiary grenades.
-uplink-security-shrapnelgrenade-box-name = Shrapnel Grenade Box
-uplink-security-shrapnelgrenade-box-desc = A box containing 4 shrapnel grenades.
-uplink-security-smokegrenade-box-name = Smoke Grenade Box
-uplink-security-smokegrenade-box-desc = A box containing 4 smoke grenades.
-uplink-security-teargasgrenade-box-name = Tear Gas Grenade Box
-uplink-security-teargasgrenade-box-desc = A box containing 4 tear gas grenades.
-uplink-security-flashbanggrenade-box-name = Flashbang Grenade Box
-uplink-security-flashbanggrenade-box-desc = A box containing 4 flasbang grenades.
-uplink-security-stingergrenade-box-name = Stinger Grenade Box
-uplink-security-stingergrenade-box-desc = A box containing 4 stinger grenades.
-uplink-security-breachingcharge-box-name = Breaching Charge Box
-uplink-security-breachingcharge-box-desc = A box containing 4 breaching charges.
-uplink-security-hoverbike-name = TDF Hoverbike Flatpack
-uplink-security-hoverbike-desc = Flatpack containing TDF issued turbine with bike handles. Keys already slotted in the ignition. Very safe.
-uplink-security-trackingdart-bundle-name = Tracking Dart Bundle
-uplink-security-trackingdart-bundle-desc = A bundle containing a Lake type launcher, 3 tracking darts and 3 pinpointers.
-uplink-security-emp-ammo-name = 40mm EMP Launcher Grenades
-uplink-security-emp-ammo-desc = A magazine containing 5 40mm EMP launcher grenades.
-uplink-security-thermobaric-ammo-name = 40mm Thermobaric Launcher Grenades
-uplink-security-thermobaric-ammo-desc = A magazine containing 5 40mm thermobaric launcher grenades.
-uplink-security-frag-ammo-name = 40mm Fragmentation Launcher Grenades
-uplink-security-frag-ammo-desc = A magazine containing 5 40mm fragmentation launcher grenades.
-uplink-security-trackingdart-ammo-name = Tracking Darts
-uplink-security-trackingdart-ammo-desc = A box containing 3 tracking darts and 3 pinpointers. Can be fired from the Bear's Leg grenade launcher.
+uplink-security-contraband-forensics-module-name = Модуль криміналістики контрабанди
+uplink-security-contraband-forensics-module-desc = Програма для сканування й звітування про схованки й капсули контрабанди за винагороду. Вставляється в криміналістичний сканер.
 
-uplink-security-spaceblade-sec-name = Security SpaceBlade
-uplink-security-spaceblade-sec-desc = The latest in stun tech.
+uplink-security-mechpulserifle-name = Імпульсний випромінювач CL-94
+uplink-security-mechpulserifle-desc = Імпульсна гвинтівка, встановлена на меха.
 
-uplink-security-contraband-forensics-module-name = Contraband Forenics Module
-uplink-security-contraband-forensics-module-desc = A program for scanning and reporting contraband dead drops and pods for bounties. Slots into a forensic scanner.
+uplink-security-hardsuit-tdf-name = Набір жорсткого скафандра TA-21
+uplink-security-hardsuit-tdf-desc = Легкий жорсткий скафандр з гідним захистом від більшості форм атак. Іде в наборі з повнорозмірним реактивним ранцем і балонами повітря.
 
-uplink-security-mechpulserifle-name = CL-94 Pulse Emitter
-uplink-security-mechpulserifle-desc = A mech-mounted Pulse Rifle.
+uplink-security-hardsuit-tdf-medic-name = Медичний жорсткий скафандр TA-21
+uplink-security-hardsuit-tdf-medic-desc = Варіант TA-21 для NBC-захисту, зазвичай використовується бойовими медиками. Іде в наборі з повнорозмірним реактивним ранцем і балонами повітря.
 
-uplink-security-hardsuit-tdf-name = TA-21 Hardsuit Bundle
-uplink-security-hardsuit-tdf-desc = A lightweight hardsuit, with decent protection from most forms of attack. Comes bundled with a full-sized jetpack and air tanks.
+uplink-security-hardsuit-ta-29-name = Жорсткий скафандр TA-29
+uplink-security-hardsuit-ta-29-desc = Покращений варіант TA-21. Іде з таким самим набором реактивного ранця й балонів повітря.
 
-uplink-security-hardsuit-tdf-medic-name = TA-21 Medic Hardsuit
-uplink-security-hardsuit-tdf-medic-desc = A variant of the TA-21 for NBC protection, usually utilized by combat medics. Comes bundled with a full-sized jetpack and air tanks.
+uplink-security-tier-0-voucher-name = Ідентифікатор судна рівня 0
+uplink-security-tier-0-voucher-desc = Одноразовий DSID TDF для будь-якого судна рівня 0.
 
-uplink-security-hardsuit-ta-29-name = TA-29 Hardsuit
-uplink-security-hardsuit-ta-29-desc = An upgraded TA-21 variant. Comes with the same bundled jetpack and air tanks.
+uplink-security-tier-1-voucher-name = Ідентифікатор судна рівня 1
+uplink-security-tier-1-voucher-desc = Одноразовий DSID TDF для будь-якого судна рівня 1.
 
-uplink-security-tier-0-voucher-name = Tier 0 Dedicated Ship ID
-uplink-security-tier-0-voucher-desc = A single use TDF DSID for any tier 0 vessel.
+uplink-security-tier-2-voucher-name = Ідентифікатор судна рівня 2
+uplink-security-tier-2-voucher-desc = Одноразовий DSID TDF для будь-якого судна рівня 2.
 
-uplink-security-tier-1-voucher-name = Tier 1 Dedicated Ship ID
-uplink-security-tier-1-voucher-desc = A single use TDF DSID for any tier 1 vessel.
+uplink-security-tools-name = Аварійний ремонтний набір
+uplink-security-tools-desc = Дорога, повна інструментів для ремонту й обслуговування.
 
-uplink-security-tier-2-voucher-name = Tier 2 Dedicated Ship ID
-uplink-security-tier-2-voucher-desc = A single use TDF DSID for any tier 2 vessel.
+uplink-security-components-name = Коробка суперкомпонентів
+uplink-security-components-desc = 5 маніпуляторів, 5 комірок матерії й 20 конденсаторів для вдосконалення машин.
 
-uplink-security-tools-name = Emergency Repair Bundle
-uplink-security-tools-desc = A duffel bag loaded with tools for repair and maintenance.
+uplink-security-gun-mk58-name = Набір MA Mk-58
+uplink-security-gun-mk58-desc = Кейс зі стандартним пістолетом і запасними боєприпасами.
 
-uplink-security-components-name = Super Components box
-uplink-security-components-desc = 5 manipulators, 5 matter bins, and 20 capacitors for upgrading machines.
+uplink-security-gun-vigil-name = Набір MT-7 Vigil
+uplink-security-gun-vigil-desc = Кейс зі стандартною штурмовою гвинтівкою й запасними боєприпасами.
 
-uplink-security-gun-mk58-name = MA Mk-58 Bundle
-uplink-security-gun-mk58-desc = Case containing a standard-issue pistol and reserve ammunition.
+uplink-security-gun-drozd-name = Набір TCA M-5 «Дрозд»
+uplink-security-gun-drozd-desc = Кейс з великокаліберним пістолетом-кулеметом і запасними боєприпасами.
 
-uplink-security-gun-vigil-name = MT-7 Vigil Bundle
-uplink-security-gun-vigil-desc = Case containing a standard-issue assault rifle and reserve ammunition.
+uplink-security-gun-wt550-name = Набір WT550
+uplink-security-gun-wt550-desc = Кейс з одноручним пістолетом-кулеметом і запасними боєприпасами.
 
-uplink-security-gun-drozd-name = TCA M-5 "Drozd" Bundle
-uplink-security-gun-drozd-desc = Case containing a high-caliber submachine gun and reserve ammunition.
+uplink-security-gun-bears-leg-name = Набір M-8 «Ведмежа лапа»
+uplink-security-gun-bears-leg-desc = Кейс з однозарядним 40мм гранатометом і запасними боєприпасами.
 
-uplink-security-gun-wt550-name = WT550 Bundle
-uplink-security-gun-wt550-desc = Case containing a one-handed submachine gun and reserve ammunition.
+uplink-security-gun-enforcer-name = Набір Enforcer
+uplink-security-gun-enforcer-desc = Кейс з напівавтоматичним дробовиком і запасними боєприпасами.
 
-uplink-security-gun-bears-leg-name = M-8 Bear's Leg Bundle
-uplink-security-gun-bears-leg-desc = Case containing a single shot 40mm grenade launcher and reserve ammunition.
+uplink-security-gun-bastion-name = Набір дробовика «Bastion»
+uplink-security-gun-bastion-desc = Кейс з великокаліберним дробовиком і запасними боєприпасами.
 
-uplink-security-gun-enforcer-name = Enforcer Bundle
-uplink-security-gun-enforcer-desc = Case containing a semi-automatic shotgun and reserve ammunition.
+uplink-security-gun-bishop-name = Набір MT-8 Bishop
+uplink-security-gun-bishop-desc = Кейс із сучасною снайперською гвинтівкою TDF і запасними боєприпасами.
 
-uplink-security-gun-bastion-name = "Bastion" Shotgun Bundle
-uplink-security-gun-bastion-desc = Case containing a high-caliber shotgun and reserve ammunition.
+uplink-security-gun-riot-name = Набір MMG-38 «Riot»
+uplink-security-gun-riot-desc = Кейс із великомістким середнім кулеметом і запасними боєприпасами.
 
-uplink-security-gun-bishop-name = MT-8 Bishop Bundle
-uplink-security-gun-bishop-desc = Case containing a modern TDF marskman rifle and reserve ammunition.
+uplink-security-gun-bombadier-name = Набір HZD «Bombadier»
+uplink-security-gun-bombadier-desc = Кейс із гібридом 18.5мм гранатомета й дробовика і запасними боєприпасами.
 
-uplink-security-gun-riot-name = MMG-38 "Riot" Bundle
-uplink-security-gun-riot-desc = Case containing a high-capacity medium machine gun and reserve ammunition.
-
-uplink-security-gun-bombadier-name = HZD "Bombadier" Bundle
-uplink-security-gun-bombadier-desc = Case containing a 18.5mm grenade launcher/shotgun hybrid and reserve ammunition.
-
-uplink-security-gun-squire-name = HZD Squire Bundle
-uplink-security-gun-squire-desc = Case containing a small-caliber submachine gun and reserve ammunition. The SMG comes with a foldable stock for easier carry.
+uplink-security-gun-squire-name = Набір HZD Squire
+uplink-security-gun-squire-desc = Кейс з дрібнокаліберним пістолетом-кулеметом і запасними боєприпасами. ПП має складний приклад для зручності носіння.

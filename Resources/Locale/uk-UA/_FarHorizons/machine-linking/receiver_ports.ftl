@@ -1,17 +1,17 @@
-signal-port-name-nuclear-reactor-data-receiver = Reactor Monitor
-signal-port-description-nuclear-reactor-data-receiver = Receiving info about a nuclear reactor.
+signal-port-name-nuclear-reactor-data-receiver = Монітор реактора
+signal-port-description-nuclear-reactor-data-receiver = Отримує інформацію про ядерний реактор.
 
-signal-port-name-nuclear-reactor-receiver-insert = Control Rods In
-signal-port-description-nuclear-reactor-receiver-insert = Increases the insertion level of the control rods.
+signal-port-name-nuclear-reactor-receiver-insert = Керувальні стрижні всередину
+signal-port-description-nuclear-reactor-receiver-insert = Збільшує рівень занурення керувальних стрижнів.
 
-signal-port-name-nuclear-reactor-receiver-retract = Control Rods Out
-signal-port-description-nuclear-reactor-receiver-retract = Decreases the insertion level of the control rods.
+signal-port-name-nuclear-reactor-receiver-retract = Керувальні стрижні назовні
+signal-port-description-nuclear-reactor-receiver-retract = Зменшує рівень занурення керувальних стрижнів.
 
-signal-port-name-gas-turbine-receiver-increase = Increase Load
-signal-port-description-gas-turbine-receiver-increase = Increases the stator load of the turbine.
+signal-port-name-gas-turbine-receiver-increase = Збільшити навантаження
+signal-port-description-gas-turbine-receiver-increase = Збільшує навантаження статора турбіни.
 
-signal-port-name-gas-turbine-receiver-decrease = Decrease Load
-signal-port-description-gas-turbine-receiver-decrease = Decreases the stator load of the turbine.
+signal-port-name-gas-turbine-receiver-decrease = Зменшити навантаження
+signal-port-description-gas-turbine-receiver-decrease = Зменшує навантаження статора турбіни.
 
-signal-port-name-gas-turbine-data-receiver = Turbine Monitor
-signal-port-description-gas-turbine-data-receiver = Receiving info about a gas turbine.
+signal-port-name-gas-turbine-data-receiver = Монітор турбіни
+signal-port-description-gas-turbine-data-receiver = Отримує інформацію про газову турбіну.

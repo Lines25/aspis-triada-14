@@ -1,2 +1,2 @@
-station-event-solar-flare-nf-start-announcement = Attention. A solar flare has been detected in the sector. Some communication channels may not function.
-station-event-solar-flare-nf-end-announcement = The solar flare has ended. Communication channels are no longer affected.
+station-event-solar-flare-nf-start-announcement = Увага. У секторі виявлено сонячний спалах. Деякі канали зв'язку можуть не працювати.
+station-event-solar-flare-nf-end-announcement = Сонячний спалах завершився. Канали зв'язку більше не уражені.

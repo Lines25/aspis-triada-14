@@ -1,5 +1,5 @@
 ## Components
 
-suit-sensor-location-unknown = Unidentified Location
-suit-sensor-location-space = In Space
-suit-sensor-location-expedition = On Expedition
+suit-sensor-location-unknown = Невідоме місце
+suit-sensor-location-space = У космосі
+suit-sensor-location-expedition = В експедиції

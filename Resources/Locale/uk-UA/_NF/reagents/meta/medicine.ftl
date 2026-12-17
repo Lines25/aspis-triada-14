@@ -1,8 +1,8 @@
-reagent-name-traumoxadone = traumoxadone
-reagent-desc-traumoxadone = A cryogenics chemical. Used to treat severe trauma via regeneration of the damaged tissue. Works regardless of the patient being alive or dead.
+reagent-name-traumoxadone = траумоксадон
+reagent-desc-traumoxadone = Кріогенний хімікат. Використовується для лікування важкої травми шляхом регенерації пошкоджених тканин. Діє незалежно від того, живий пацієнт чи мертвий.
 
-reagent-name-stelloxadone = stelloxadone
-reagent-desc-stelloxadone = A cryogenics chemical. Used to aggressively dissolve toxins from the body. Works regardless of the patient being alive or dead.
+reagent-name-stelloxadone = стелоксадон
+reagent-desc-stelloxadone = Кріогенний хімікат. Використовується для агресивного розчинення токсинів в організмі. Діє незалежно від того, живий пацієнт чи мертвий.
 
-reagent-name-caramexinin = caramexinin
-reagent-desc-caramexinin = An artificial sweetener that treats and prevents Theobromine poisoning in animals.
+reagent-name-caramexinin = карамексинін
+reagent-desc-caramexinin = Штучний підсолоджувач, що лікує та запобігає отруєнню теоброміном у тварин.

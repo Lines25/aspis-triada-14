@@ -1,19 +1,19 @@
-job-name-overall = Overall
-job-name-futureagent = Future Agent
+job-name-overall = Загалом
+job-name-futureagent = Майбутній агент
 
 # Navy Stuff
 # All of those changed from Goob
-job-name-navyofficer = Winter Solstice Officer
-job-name-navy-officer-undercover = Winter Solstice Operative
-job-name-navycaptain = Winter Solstice HiCom
-job-name-diplomat = TSF Diplomat
-job-name-exec = Executive Access
-job-name-governmentman = The G-Man
+job-name-navyofficer = Офіцер «Зимового сонцестояння»
+job-name-navy-officer-undercover = Оперативник «Зимового сонцестояння»
+job-name-navycaptain = Вище командування «Зимового сонцестояння»
+job-name-diplomat = Дипломат TSF
+job-name-exec = Виконавчий доступ
+job-name-governmentman = Людина в чорному
 
 # Role timers - Make these alphabetical or I cut you (dont listen to upstream, i copied and pasted this, make it very un-alphabetical :godo:)
 
-JobNavyOfficer = Winter Solstice Officer
-JobNavyOfficerUndercover = Winter Solstice Operative
-JobNavyCaptain = Winter Solstice HiCom
-JobDiplomat = TSF Diplomat
-JobGovernmentMan = The G-Man
+JobNavyOfficer = Офіцер «Зимового сонцестояння»
+JobNavyOfficerUndercover = Оперативник «Зимового сонцестояння»
+JobNavyCaptain = Вище командування «Зимового сонцестояння»
+JobDiplomat = Дипломат TSF
+JobGovernmentMan = Людина в чорному

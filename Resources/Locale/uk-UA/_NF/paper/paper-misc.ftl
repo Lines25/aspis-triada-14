@@ -1,6 +1,6 @@
-book-text-pirate-scribbles = Clarpy was drinking all the soda again, don't forget to refill the machine.
-power-fork-certification = {"              "}[head=2]Power Fork Certification[/head]
+book-text-pirate-scribbles = Кларпі знову пив усю газованку, не забудьте поповнити автомат.
+power-fork-certification = {"              "}[head=2]Сертифікація на електронавантажувач[/head]
     {"                                                        "}[color=#999999]NT-LOGI-17024.13.4-B[/color]
-    This certifies that the signer below is fully qualified to operate a power fork, and has demonstrated competence in the use of heavy machinery.
+    Цим засвідчується, що підписант нижче повністю кваліфікований керувати електронавантажувачем і продемонстрував компетентність у використанні важкої техніки.
     {""}
-    {"["}bold]PLEASE SIGN BELOW.[/bold]
+    {"["}bold]БУДЬ ЛАСКА, ПІДПИШІТЬСЯ НИЖЧЕ.[/bold]

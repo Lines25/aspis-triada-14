@@ -1,23 +1,23 @@
-reagent-name-lemon-lime-bitters = lemon lime bitters
-reagent-desc-lemon-lime-bitters = Western Australians love this shit.
+reagent-name-lemon-lime-bitters = лимонно-лаймові біттери
+reagent-desc-lemon-lime-bitters = Західні австралійці це обожнюють.
 
-reagent-name-healthviolation = health code violation
-reagent-desc-healthviolation = Allegedly it's a cocktail. The warning cone motif seems apt.
+reagent-name-healthviolation = порушення санітарних норм
+reagent-desc-healthviolation = Нібито це коктейль. Мотив попереджувального конуса цілком доречний.
 
-reagent-name-gunmetal = gunmetal
-reagent-desc-gunmetal = A controversial drink first mixed by Solus Cream, renowned as the first bartender to serve welding fuel in a cocktail - without losing their liquor license.
+reagent-name-gunmetal = ґанметал
+reagent-desc-gunmetal = Суперечливий напій, який вперше змішав Солус Крім, відомий як перший бармен, що подав зварювальне паливо в коктейлі — і не втратив ліцензію на алкоголь.
 
-reagent-name-lemondrop = lemon drop
-reagent-desc-lemondrop = A simple, tangy, and tasty drink consisting of lemon, vodka, and simple syrup. Refreshing!
+reagent-name-lemondrop = лимонна крапля
+reagent-desc-lemondrop = Простий, терпкий і смачний напій із лимона, горілки та цукрового сиропу. Освіжає!
 
-reagent-name-greengrass = green grass
-reagent-desc-greengrass = Green grass, or grüne wiese, is a peculiar green cocktail hailing from the now dissolved GDR. Popular amongst the disillusioned and disingenuous alike.
+reagent-name-greengrass = зелена трава
+reagent-desc-greengrass = Зелена трава, або grüne wiese, — своєрідний зелений коктейль із тепер уже неіснуючої НДР. Популярний серед розчарованих і нещирих.
 
-reagent-name-arsonistsbrew = arsonist's brew
-reagent-desc-arsonistsbrew = Take a sip and laugh, while you watch your world burn.
+reagent-name-arsonistsbrew = відвар палія
+reagent-desc-arsonistsbrew = Зробіть ковток і засмійтеся, дивлячись, як горить ваш світ.
 
-reagent-name-mothamphetamine = mothamphetamine
-reagent-desc-mothamphetamine = A strangely... fuzzy drink. It has a chaotic aura.
+reagent-name-mothamphetamine = мофтамін
+reagent-desc-mothamphetamine = Дивно... пухнастий напій. Він має хаотичну ауру.
 
-reagent-name-double-ice-cream = Double Ice Cream
-reagent-desc-double-ice-cream = Ice cream, but now with even more ice cream on top. It doesn't get any sweeter than this!
+reagent-name-double-ice-cream = подвійне морозиво
+reagent-desc-double-ice-cream = Морозиво, але тепер ще й з морозивом зверху. Солодшим уже не буває!

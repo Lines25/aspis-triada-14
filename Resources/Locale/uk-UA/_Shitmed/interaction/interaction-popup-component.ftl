@@ -1,2 +1,2 @@
-petting-success-spider-egg = You pet {THE($target)} gently... It moved?
-petting-failure-spider-egg = You pet {THE($target)} gently... Nothing happened.
+petting-success-spider-egg = Ви ніжно гладите {THE($target)}... Воно ворухнулося?
+petting-failure-spider-egg = Ви ніжно гладите {THE($target)}... Нічого не сталося.

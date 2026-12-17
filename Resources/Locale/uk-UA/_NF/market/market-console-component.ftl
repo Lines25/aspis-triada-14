@@ -1,17 +1,17 @@
-﻿# Market console computer
-market-console-menu-title = Market access terminal
-market-item-title = Item
-market-all = All
-market-purchase = Purchase
-market-quantity-title = Quantity
-market-quantity-available = $1 available
-market-purchase-cart-button = Purchase Cart: $
-market-price = Price
-market-bank-balance = Account Balance:
-market-cart-balance = ${$cost} (+${$cratecost} transaction costs)
-market-cart-prefix = Cart:
-market-no-bank-found = No bank account.
-market-return-button = Remove
-market-search = Search for items:
-market-no-crate-machine-available = No available crate machines
-market-insufficient-funds = Insufficient funds
+# Market console computer
+market-console-menu-title = Термінал доступу до ринку
+market-item-title = Предмет
+market-all = Усе
+market-purchase = Купити
+market-quantity-title = Кількість
+market-quantity-available = Доступно: $1
+market-purchase-cart-button = Кошик покупки: $
+market-price = Ціна
+market-bank-balance = Баланс рахунку:
+market-cart-balance = ${$cost} (+${$cratecost} витрати на транзакцію)
+market-cart-prefix = Кошик:
+market-no-bank-found = Немає банківського рахунку.
+market-return-button = Видалити
+market-search = Пошук предметів:
+market-no-crate-machine-available = Немає доступних машин для ящиків
+market-insufficient-funds = Недостатньо коштів

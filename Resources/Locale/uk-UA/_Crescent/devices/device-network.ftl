@@ -1,7 +1,7 @@
 ## camera frequencies
-device-frequency-prototype-name-surveillance-camera-imperial = Imperial Survey Cameras
-device-frequency-prototype-name-surveillance-camera-communard = Worker's League Survey Cameras
-device-frequency-prototype-name-surveillance-camera-interdyne = Interdyne Survey Cameras
+device-frequency-prototype-name-surveillance-camera-imperial = Імперські оглядові камери
+device-frequency-prototype-name-surveillance-camera-communard = Оглядові камери Робітничої ліги
+device-frequency-prototype-name-surveillance-camera-interdyne = Оглядові камери Інтердайн
 
 ## drone control
-device-frequency-prototype-name-drone-control = Drone Control
+device-frequency-prototype-name-drone-control = Керування дронами

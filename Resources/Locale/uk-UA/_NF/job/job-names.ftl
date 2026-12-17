@@ -1,46 +1,46 @@
 # Frontier
-job-name-bailiff = TSFMC Captain
-job-name-brigmedic = TSFMC Corpsman
-job-name-cadet-nf = TSFMC Private
-job-name-deputy = TSFMC Marine
-job-name-nf-detective = Detective
-job-name-ertmailcarrier = ERT Mail Carrier
-job-name-mercenary = Mercenary
-job-name-pilot = Pilot
-job-name-pdv-infiltrator = PDV Spasaka
-job-name-pirate = PDV Rahkshan
-job-name-pirate-captain = PDV Grand Vizier
-job-name-pirate-first-mate = PDV Asvaran
-job-name-pdv-denasvar = PDV Denasvar
-job-name-security-guard = Station Guard
-job-name-sheriff = Chief Enforcer
-job-name-stc = Station Traffic Controller
-job-name-sr = Overseer
-job-name-pal = Public Affairs Liaison
-job-name-doc = Director of Care
+job-name-bailiff = Капітан TSFMC
+job-name-brigmedic = Санітар TSFMC
+job-name-cadet-nf = Рядовий TSFMC
+job-name-deputy = Морський піхотинець TSFMC
+job-name-nf-detective = Детектив
+job-name-ertmailcarrier = Листоноша ERT
+job-name-mercenary = Найманець
+job-name-pilot = Пілот
+job-name-pdv-infiltrator = PDV Спасака
+job-name-pirate = PDV Рахшан
+job-name-pirate-captain = PDV Великий візир
+job-name-pirate-first-mate = PDV Асваран
+job-name-pdv-denasvar = PDV Денасвар
+job-name-security-guard = Охоронець станції
+job-name-sheriff = Головний офіцер
+job-name-stc = Диспетчер комічного руху
+job-name-sr = Директор Venmar Station
+job-name-pal = Офіцер зв'язків з громадськістю
+job-name-doc = Директор Медичної Служби
 
 # Job titles
-job-title-ert-mail-carrier = ERT Mail Carrier
+job-title-ert-mail-carrier = Листоноша ERT
 
 # Role timers - Make these alphabetical or I cut you
-JobERTMailCarrier = ERT Mail Carrier
-JobMercenary = Mercenary
-JobPilot = Pilot
-JobPDVInfiltrator = PDV Spasaka
-JobPirate = PDV Rakhshan
-JobPirateCaptain = PDV Grand Vizier
-JobPirateFirstMate = PDV Asvaran
-JobPirateBoatswain = PDV Denasvar
-JobSecurityGuard = Station Guard
-JobSTC = Station Traffic Controller
+JobERTMailCarrier = Листоноша ERT
+JobMercenary = Найманець
+JobPilot = Пілот
+JobPDVInfiltrator = PDV Спасака
+JobPirate = PDV Рахшан
+JobPirateCaptain = PDV Великий візир
+JobPirateFirstMate = PDV Асваран
+JobPirateBoatswain = PDV Денасвар
+JobSecurityGuard = Охоронець станції
+JobSTC = Диспетчер комічного руху
 
 # Upstream Removed
-job-name-senior-engineer = Senior Engineer
-job-name-senior-researcher = Senior Researcher
-job-name-senior-physician = Senior Physician
-job-name-senior-officer = TSFMC Fireteam Leader
+job-name-senior-engineer = Головний інженер
+job-name-senior-researcher = Головний дослідник
+job-name-senior-physician = Головний лікар
+job-name-senior-officer = Командир вогневої групи TSFMC
 
-JobSeniorEngineer = Senior Engineer
-JobSeniorOfficer = TSFMC Fireteam Leader
-JobSeniorPhysician = Senior Physician
-JobSeniorResearcher = Senior Researcher
+JobSeniorEngineer = Головний інженер
+JobSeniorOfficer = Командир вогневої групи TSFMC
+JobSeniorPhysician = Головний лікар
+JobSeniorResearcher = Головний дослідник

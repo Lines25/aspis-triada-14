@@ -1,1 +1,1 @@
-rmc-wield-use-delay = You need to wait {$seconds} seconds before wielding {THE($wieldable)}!
+rmc-wield-use-delay = Вам треба зачекати {$seconds} секунд, перш ніж тримати {THE($wieldable)} напоготові!

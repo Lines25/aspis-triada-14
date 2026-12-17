@@ -1,8 +1,8 @@
 # Frontier
 reagent-dispenser-component-impure-auto-label = {$reagent} ({$purity}%)
-reagent-dispenser-component-set-auto-label-on-verb = Turn on auto-labeler
-reagent-dispenser-component-set-auto-label-off-verb = Turn off auto-labeler
-reagent-dispenser-component-examine-auto-label-on = The auto-labeler is turned [color=darkgreen]on[/color].
-reagent-dispenser-component-examine-auto-label-off = The auto-labeler is turned [color=red]off[/color].
+reagent-dispenser-component-set-auto-label-on-verb = Увімкнути автопозначення
+reagent-dispenser-component-set-auto-label-off-verb = Вимкнути автопозначення
+reagent-dispenser-component-examine-auto-label-on = Автопозначення [color=darkgreen]увімкнено[/color].
+reagent-dispenser-component-examine-auto-label-off = Автопозначення [color=red]вимкнено[/color].
 
-reagent-dispenser-component-examine-extra-slots = Number of jug slots
+reagent-dispenser-component-examine-extra-slots = Кількість слотів для глечиків

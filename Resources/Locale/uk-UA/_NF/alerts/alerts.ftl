@@ -1,5 +1,5 @@
-alerts-pacified-zone-name = [color=royalblue]Pacified Zone[/color]
-alerts-pacified-zone-desc = You're in a pacified zone, you need to leave before harming living things.
+alerts-pacified-zone-name = [color=royalblue]Зона умиротворення[/color]
+alerts-pacified-zone-desc = Ви в зоні умиротворення; перш ніж шкодити живим істотам, вам потрібно її покинути.
 
-alerts-moon-boots-name = Moon Boots
-alerts-moon-boots-desc = Gravity? What's that?
+alerts-moon-boots-name = Місячні чоботи
+alerts-moon-boots-desc = Гравітація? Що це таке?

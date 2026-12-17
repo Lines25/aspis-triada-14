@@ -1,2 +1,2 @@
-guntoggleablebonus-component-examine = This weapon has improved accuracy when unfolded.
-guntoggleablebonus-component-requires-unfolded = { CAPITALIZE(THE($item))} must be unfolded!
+guntoggleablebonus-component-examine = Ця зброя має кращу точність, коли розкладена.
+guntoggleablebonus-component-requires-unfolded = { CAPITALIZE(THE($item))} має бути розкладена!

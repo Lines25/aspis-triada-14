@@ -1,3 +1,3 @@
 chat-radio-tdf = TDF
-chat-radio-sd = Solarian Directive
+chat-radio-sd = Соляріанська директива
 chat-radio-tic = ICT TACCOMM

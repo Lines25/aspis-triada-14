@@ -1,1 +1,1 @@
-markings-category-TailExtras = Tail Extras
+markings-category-TailExtras = Додатки хвоста

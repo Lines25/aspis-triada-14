@@ -1,4 +1,4 @@
-﻿## Species Names
+## Species Names
 
-species-name-protogen = Protogen
-species-name-asakim = Asakim
+species-name-protogen = Протоген
+species-name-asakim = Асакім

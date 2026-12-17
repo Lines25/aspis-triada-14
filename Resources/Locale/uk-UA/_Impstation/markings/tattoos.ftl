@@ -1,26 +1,26 @@
-marking-ArmDollJointsTattooLeft-l_arm_doll = Doll Joints Arm Tattoo (Left)
-marking-ArmDollJointsTattooLeft = Doll Joints Arm Tattoo (Left)
+marking-ArmDollJointsTattooLeft-l_arm_doll = Тартуювання «Сустав ляльки» (рука, ліва)
+marking-ArmDollJointsTattooLeft = Тартуювання «Сустав ляльки» (рука, ліва)
 
-marking-ArmDollJointsTattooRight-r_arm_doll = Doll Joints Arm Tattoo (Right)
-marking-ArmDollJointsTattooRight = Doll Joints Arm Tattoo (Right)
+marking-ArmDollJointsTattooRight-r_arm_doll = Тартуювання «Сустав ляльки» (рука, права)
+marking-ArmDollJointsTattooRight = Тартуювання «Сустав ляльки» (рука, права)
 
-marking-HandDollJointsTattooLeft-l_hand_doll = Doll Joints Hand Tattoo (Left)
-marking-HandDollJointsTattooLeft = Doll Joints Hand Tattoo (Left)
+marking-HandDollJointsTattooLeft-l_hand_doll = Тартуювання «Сустав ляльки» (кисть, ліва)
+marking-HandDollJointsTattooLeft = Тартуювання «Сустав ляльки» (кисть, ліва)
 
-marking-HandDollJointsTattooRight-r_hand_doll = Doll Joints Hand Tattoo (Right)
-marking-HandDollJointsTattooRight = Doll Joints Hand Tattoo (Right)
+marking-HandDollJointsTattooRight-r_hand_doll = Тартуювання «Сустав ляльки» (кисть, права)
+marking-HandDollJointsTattooRight = Тартуювання «Сустав ляльки» (кисть, права)
 
-marking-LegDollJointsTattooLeft-l_leg_doll = Doll Joints Leg Tattoo (Left)
-marking-LegDollJointsTattooLeft = Doll Joints Leg Tattoo (Left)
+marking-LegDollJointsTattooLeft-l_leg_doll = Тартуювання «Сустав ляльки» (нога, ліва)
+marking-LegDollJointsTattooLeft = Тартуювання «Сустав ляльки» (нога, ліва)
 
-marking-LegDollJointsTattooRight-r_leg_doll = Doll Joints Leg Tattoo (Right)
-marking-LegDollJointsTattooRight = Doll Joints Leg Tattoo (Right)
+marking-LegDollJointsTattooRight-r_leg_doll = Тартуювання «Сустав ляльки» (нога, права)
+marking-LegDollJointsTattooRight = Тартуювання «Сустав ляльки» (нога, права)
 
-marking-FootDollJointsTattooLeft-l_foot_doll = Doll Joints Foot Tattoo (Left)
-marking-FootDollJointsTattooLeft = Doll Joints Foot Tattoo (Left)
+marking-FootDollJointsTattooLeft-l_foot_doll = Тартуювання «Сустав ляльки» (стопа, ліва)
+marking-FootDollJointsTattooLeft = Тартуювання «Сустав ляльки» (стопа, ліва)
 
-marking-FootDollJointsTattooRight-r_foot_doll = Doll Joints Foot Tattoo (Right)
-marking-FootDollJointsTattooRight = Doll Joints Foot Tattoo (Right)
+marking-FootDollJointsTattooRight-r_foot_doll = Тартуювання «Сустав ляльки» (стопа, права)
+marking-FootDollJointsTattooRight = Тартуювання «Сустав ляльки» (стопа, права)
 
-marking-ChestCutHere-chest_cuthere = 'Cut Here' Tattoo
-marking-ChestCutHere = 'Cut Here' Tattoo
+marking-ChestCutHere-chest_cuthere = Тартуювання «Різати тут»
+marking-ChestCutHere = Тартуювання «Різати тут»

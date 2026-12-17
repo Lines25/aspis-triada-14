@@ -1,1 +1,1 @@
-construction-graph-tag-hotdog = hotdog
+construction-graph-tag-hotdog = хот-дог

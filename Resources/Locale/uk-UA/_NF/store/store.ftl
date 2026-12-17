@@ -1,2 +1,2 @@
-store-preset-name-pirate-uplink = PDV Uplink
-store-preset-name-nfsd-uplink = TDF Uplink
+store-preset-name-pirate-uplink = Аплінк PDV
+store-preset-name-nfsd-uplink = Аплінк TDF

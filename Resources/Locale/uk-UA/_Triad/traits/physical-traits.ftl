@@ -1,4 +1,4 @@
-trait-physical-linguist-name = Linguist
-trait-physical-linguist-desc = [italic]Through study, growing up around multiple languages, or another reason, you can speak another language.[/italic]
+trait-physical-linguist-name = Мовознавець
+trait-physical-linguist-desc = [italic]Через навчання, зростання серед кількох мов або з іншої причини ви можете говорити іншою мовою.[/italic]
 
-    • Adds an extra language trait slot.
+    • Додає додатковий слот риси мови.

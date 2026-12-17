@@ -1,11 +1,11 @@
 # Gas sale console
-gas-sale-console-menu-title = Gas sale console
-gas-sale-menu-appraisal-label = Estimated Value:{" "}
-gas-sale-menu-no-value = N/A
-gas-sale-menu-mixture-title = Stored Mixture:
-gas-sale-menu-no-gases = No gas
+gas-sale-console-menu-title = Консоль продажу газу
+gas-sale-menu-appraisal-label = Орієнтовна вартість:{" "}
+gas-sale-menu-no-value = Н/Д
+gas-sale-menu-mixture-title = Збережена суміш:
+gas-sale-menu-no-gases = Немає газу
 gas-sale-menu-quantity = {GASQUANTITY($value)}
 gas-sale-menu-temperature = {$value} K
 
-gas-sale-refresh-button = Appraise
-gas-sale-sell-button = Sell
+gas-sale-refresh-button = Оцінити
+gas-sale-sell-button = Продати

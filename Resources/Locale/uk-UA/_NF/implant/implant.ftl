@@ -1,5 +1,5 @@
-implanter-label-bike-horn = bike horn
-implanter-label-light = light
-implanter-label-medical-tracking = medical tracker
-implanter-label-sad-trombone = sad trombone
-implanter-label-storage = storage
+implanter-label-bike-horn = велосипедний гудок
+implanter-label-light = світло
+implanter-label-medical-tracking = медичний трекер
+implanter-label-sad-trombone = сумний тромбон
+implanter-label-storage = сховище

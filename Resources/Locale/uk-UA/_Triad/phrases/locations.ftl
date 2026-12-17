@@ -1,5 +1,5 @@
-phrase-location-venmar = Venmar Station
-phrase-location-tdf-outpost = Auric Outpost
-phrase-location-power-plant = Edison Power Plant
-phrase-location-drillsite = Derelict Drillsite
+phrase-location-venmar = Станція Venmar
+phrase-location-tdf-outpost = Ауричний форпост
+phrase-location-power-plant = Електростанція Едісон
+phrase-location-drillsite = Покинутий буровий майданчик
 phrase-location-doc = DOC

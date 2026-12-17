@@ -1,7 +1,7 @@
-chat-emote-name-yip = Yip
-chat-emote-name-whine = Whine
+chat-emote-name-yip = Тявкання
+chat-emote-name-whine = Скиглення
 
 # Triad: chatMessage keys (were literal English in YAML)
-chat-emote-msg-yip = yips.
-chat-emote-msg-whine = whines.
+chat-emote-msg-yip = тяфкає.
+chat-emote-msg-whine = скиглить.
 # End Triad

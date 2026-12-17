@@ -1,32 +1,32 @@
-marking-BurqaSolid = Burqa
-marking-BurqaSolidThaven = Burqa
-marking-BurqaSolidLizard = Burqa
-marking-BurqaSolidLizard-burqasolidlizard = Burqa
+marking-BurqaSolid = Бурка
+marking-BurqaSolidThaven = Бурка
+marking-BurqaSolidLizard = Бурка
+marking-BurqaSolidLizard-burqasolidlizard = Бурка
 
-marking-HijabFashionable = Hijab (Fashionable)
-marking-HijabFashionableLizard = Hijab (Fashionable)
-marking-HijabFashionableLizard-hijabchiclizard = Hijab (Fashionable)
-marking-HijabFashionableVox = Hijab (Fashionable)
-marking-HijabFashionableVox-hijabchicvox = Hijab (Fashionable)
+marking-HijabFashionable = Хіджаб (модний)
+marking-HijabFashionableLizard = Хіджаб (модний)
+marking-HijabFashionableLizard-hijabchiclizard = Хіджаб (модний)
+marking-HijabFashionableVox = Хіджаб (модний)
+marking-HijabFashionableVox-hijabchicvox = Хіджаб (модний)
 
-marking-HijabSimple = Hijab (Simple)
-marking-HijabSimpleLizard = Hijab (Simple)
-marking-HijabSimpleLizard-hijabsimplelizard = Hijab (Simple)
-marking-HijabSimpleVox = Hijab (Simple)
-marking-HijabSimpleVox-hijabsimplevox = Hijab (Simple)
+marking-HijabSimple = Хіджаб (простий)
+marking-HijabSimpleLizard = Хіджаб (простий)
+marking-HijabSimpleLizard-hijabsimplelizard = Хіджаб (простий)
+marking-HijabSimpleVox = Хіджаб (простий)
+marking-HijabSimpleVox-hijabsimplevox = Хіджаб (простий)
 
-marking-Niqab = Niqab
-marking-NiqabLizard = Niqab
-marking-NiqabLizard-niqablizard = Niqab
+marking-Niqab = Нікаб
+marking-NiqabLizard = Нікаб
+marking-NiqabLizard-niqablizard = Нікаб
 
-marking-TichelFashionable = Tichel (Fashionable)
-marking-TichelFashionableLizard = Tichel (Fashionable)
-marking-TichelFashionableLizard-tichelfashionablelizard = Tichel (Fashionable)
-marking-TichelFashionableVox = Tichel (Fashionable)
-marking-TichelFashionableVox-tichelfashionablevox = Tichel (Fashionable)
+marking-TichelFashionable = Тіхель (модний)
+marking-TichelFashionableLizard = Тіхель (модний)
+marking-TichelFashionableLizard-tichelfashionablelizard = Тіхель (модний)
+marking-TichelFashionableVox = Тіхель (модний)
+marking-TichelFashionableVox-tichelfashionablevox = Тіхель (модний)
 
-marking-TichelSimple = Tichel (Simple)
-marking-TichelSimpleLizard = Tichel (Simple)
-marking-TichelSimpleLizard-tichelsimplelizard = Tichel (Simple)
-marking-TichelSimpleVox = Tichel (Simple)
-marking-TichelSimpleVox-tichelsimplevox = Tichel (Simple)
+marking-TichelSimple = Тіхель (простий)
+marking-TichelSimpleLizard = Тіхель (простий)
+marking-TichelSimpleLizard-tichelsimplelizard = Тіхель (простий)
+marking-TichelSimpleVox = Тіхель (простий)
+marking-TichelSimpleVox-tichelsimplevox = Тіхель (простий)

@@ -1,2 +1,2 @@
-reagent-name-salicylicacid = salicylic acid
-reagent-desc-salicylicacid = A powdery substance used for dermatological treatments.
+reagent-name-salicylicacid = саліцилова кислота
+reagent-desc-salicylicacid = Порошкоподібна речовина для дерматологічного лікування.

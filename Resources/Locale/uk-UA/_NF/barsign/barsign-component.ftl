@@ -1,23 +1,23 @@
 ## Little Treats
-barsign-prototype-name-little-treats = Little Treats Tea Room
-barsign-prototype-description-little-treats = A delightfully relaxing tearoom for all the fancy lads in the cosmos.
+barsign-prototype-name-little-treats = Чайна кімната «Смаколики»
+barsign-prototype-description-little-treats = Чудово затишна чайна для всіх вишуканих парубків космосу.
 
 ## Maltroach
-barsign-prototype-name-nf-maltroach = Maltroach
-barsign-prototype-description-nf-maltroach = Mothroaches politely greet you into the bar, or are they greeting each other?
+barsign-prototype-name-nf-maltroach = Мальтарган
+barsign-prototype-description-nf-maltroach = Молетаргани ввічливо вітають вас у барі, чи вони вітають один одного?
 
 ## Neon Flamingos
-barsign-prototype-name-neon-flamingos = Neon Flamingos
-barsign-prototype-description-neon-flamingos = You doubt you'll be able to stand on one leg after you're done here.
+barsign-prototype-name-neon-flamingos = Неонові фламінго
+barsign-prototype-description-neon-flamingos = Сумніваєтеся, що зможете стояти на одній нозі після візиту сюди.
 
 ## The Rune
-barsign-prototype-name-the-rune = The Rune
-barsign-prototype-description-the-rune = Reality-shifting drinks.
+barsign-prototype-name-the-rune = Руна
+barsign-prototype-description-the-rune = Напої, що змінюють реальність.
 
 ## Whiskey Echoes
-barsign-prototype-name-whiskey-echoes = Whiskey Echoes
-barsign-prototype-description-whiskey-echoes = Wew lad! Sit down and have a drink! No matter your affiliation, the slogan here is 'Death to sobriety!'
+barsign-prototype-name-whiskey-echoes = Віскі-відлуння
+barsign-prototype-description-whiskey-echoes = Оце так! Сідайте та випийте! Незалежно від вашої приналежності, гасло тут — «Смерть тверезості!»
 
 ## Wyvern Shipyards
-barsign-prototype-name-wyvern-shipyards = Wyvern Shipyards
-barsign-prototype-description-wyvern-shipyards = Have a seat, relax and don't worry, the future can't come any faster!
+barsign-prototype-name-wyvern-shipyards = Корабельні «Віверн»
+barsign-prototype-description-wyvern-shipyards = Сідайте, розслабтеся і не хвилюйтеся, майбутнє не прийде швидше!

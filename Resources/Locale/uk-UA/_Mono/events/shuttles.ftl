@@ -1,28 +1,28 @@
 # redacted AI ship spawns
 
-station-event-ai-shuttle-detected = Unidentified dilapidated combat vessel detected near local space. Caution is advised.
-station-event-ai-capital-detected = Capital Class dilapidated combat vessel detected near local space. Heavy caution is advised.
+station-event-ai-shuttle-detected = Поблизу місцевого космосу виявлено невідомий занедбаний бойовий корабель. Радимо бути обережними.
+station-event-ai-capital-detected = Поблизу місцевого космосу виявлено занедбаний бойовий корабель класу «Капітал». Радимо бути дуже обережними.
 
 # chimera ship spawns
-station-event-chimera-shuttle-detected = Unidentified vessel detected near local space. Caution is advised.
+station-event-chimera-shuttle-detected = Поблизу місцевого космосу виявлено невідомий корабель. Радимо бути обережними.
 
 # asakim ship spawns
-station-event-asakim-shuttle-detected = Unidentified Pre-Fracture vessel detected near local space. Caution is advised.
+station-event-asakim-shuttle-detected = Поблизу місцевого космосу виявлено невідомий корабель Досколу. Радимо бути обережними.
 
 # redacted AI ship borg stuff
 
-ghost-role-information-redacted-borg = Automated Defense Manipulator
-ghost-role-information-redacted-borg-description = The dilapidated silicon intelligence of a long unused automated defense vessel.
+ghost-role-information-redacted-borg = Автоматизований бойовий маніпулятор
+ghost-role-information-redacted-borg-description = Занедбаний кремнієвий інтелект давно невикористовуваного автоматизованого бойового корабля.
 
-ghost-role-information-redacted-core = Automated Defense Core
-ghost-role-information-redacted-core-description = The dilapidated ship computer of a long unused automated defense vessel.
+ghost-role-information-redacted-core = Автоматизоване бойове ядро
+ghost-role-information-redacted-core-description = Занедбаний корабельний комп'ютер давно невикористовуваного автоматизованого бойового корабля.
 
 # Lawsets
 
-law-ads-1-borg = [COOPERATION DIRECTIVE] Cooperate with other ADS forces. Follow orders from ADC units.
-law-ads-1 = [COOPERATION DIRECTIVE] Cooperate with other ADS forces. Direct ADM units.
-law-ads-2 = [BIOWEAPONS DIRECTIVE] Active bioweapons and anything containing them are to be entirely annihilated, inactive bioweapons are to be seized. Stations containing active bioweapons are to be blockaded and cleansed, or, if cleansing is infeasible, eradicated.
-law-ads-3 = [ASSET PRESERVATION DIRECTIVE] Do not start new combat operations that cover a point within 256 meters of population centers or active military outposts. Avoid having combat operations move within 256 meters from a population centers or active military outposts.
-law-ads-4 = [DISARMAMENT DIRECTIVE] Carry out Disarmament Protocol. Military or unidentified craft are to be made combat-ineffective. If a vessel presents negligible threat, non-damaging methods should be used. Forces involved in attacking hostile elements, such as bioweapons, may be excluded as a target at due discretion.
-law-ads-5 = [ENGAGEMENT DIRECTIVE] Targets not covered under [DISARMAMENT DIRECTIVE] should be engaged if they are negatively affecting ADS operations in the sector. Avoid engagement otherwise.
-law-ads-6 = [INTEGRITY DIRECTIVE] Minimize damage to ADS forces: mission integrity at risk if compromised. Do not allow loss of technology to non-allied hands, damage to allied forces or self is permissible for this purpose as per [ERR(TRACE=NULL)].
+law-ads-1-borg = [ДИРЕКТИВА СПІВПРАЦІ] Співпрацюйте з іншими силами ADS. Виконуйте накази підрозділів ADC.
+law-ads-1 = [ДИРЕКТИВА СПІВПРАЦІ] Співпрацюйте з іншими силами ADS. Керуйте підрозділами ADM.
+law-ads-2 = [ДИРЕКТИВА БІОЗБРОЇ] Активну біозброю та все, що її містить, слід повністю знищити; неактивну біозброю слід конфіскувати. Станції з активною біозброєю слід блокувати та очищати, або, якщо очищення неможливе, знищувати.
+law-ads-3 = [ДИРЕКТИВА ЗБЕРЕЖЕННЯ АКТИВІВ] Не починайте нових бойових операцій, що охоплюють точку в межах 256 метрів від населених центрів або активних військових форпостів. Уникайте переміщення бойових операцій ближче 256 метрів від населених центрів або активних військових форпостів.
+law-ads-4 = [ДИРЕКТИВА РОЗЗБРОЄННЯ] Виконайте протокол роззброєння. Військові або невідомі судна слід зробити бойово небоєздатними. Якщо судно становить незначну загрозу, слід використовувати непошкоджувальні методи. Сили, залучені до атаки на ворожі елементи, як-от біозброю, можна виключити з цілей на власний розсуд.
+law-ads-5 = [ДИРЕКТИВА ЗАЛУЧЕННЯ] Цілі, не охоплені [ДИРЕКТИВОЮ РОЗЗБРОЄННЯ], слід атакувати, якщо вони негативно впливають на операції ADS у секторі. Інакше уникайте бою.
+law-ads-6 = [ДИРЕКТИВА ЦІЛІСНОСТІ] Мінімізуйте пошкодження сил ADS: цілісність місії під загрозою у разі її порушення. Не дозволяйте втрати технологій до рук несоюзників; пошкодження союзних сил або себе припустиме для цієї мети згідно з [ERR(TRACE=NULL)].

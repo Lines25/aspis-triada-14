@@ -1,1 +1,1 @@
-﻿station-event-vent-creatures-nf-start-announcement = Attention. A large influx of unknown life forms have been detected residing within shuttle ventilation systems. Please be rid of these creatures before it begins to affect productivity.
+station-event-vent-creatures-nf-start-announcement = Увага. У вентиляційних системах шатлів виявлено великий наплив невідомих форм життя. Будь ласка, позбудьтеся цих істот, перш ніж це почне впливати на продуктивність.

@@ -1,29 +1,28 @@
-
 ## Infest Messages
-cortical-borer-has-host = You already have a host.
-cortical-borer-host-already-infested = {THE($target)} is already infested.
-cortical-borer-invalid-host = {THE($target)} is not a valid host.
-cortical-borer-face-covered = {THE($target)}'s face is covered.
-cortical-borer-headless = {THE($target)} does not have a head!
-cortical-borer-start-infest = You begin to crawl into {THE($target)}.
+cortical-borer-has-host = У вас уже є носій.
+cortical-borer-host-already-infested = {THE($target)} уже заражений.
+cortical-borer-invalid-host = {THE($target)} не є придатним носієм.
+cortical-borer-face-covered = Обличчя {THE($target)} закрите.
+cortical-borer-headless = {THE($target)} не має голови!
+cortical-borer-start-infest = Ви починаєте заповзати в {THE($target)}.
 
 ## Generic messages
-cortical-borer-no-host = You do not have a host.
-cortical-borer-dead-host = Your host is dead.
-cortical-borer-not-enough-chem = You do not have enough chemicals.
-cortical-borer-not-enough-chem-storage = You cannot hold enough chemicals.
-cortical-borer-sugar-block = You taste something sweet.
+cortical-borer-no-host = У вас немає носія.
+cortical-borer-dead-host = Ваш носій мертвий.
+cortical-borer-not-enough-chem = У вас недостатньо хімікатів.
+cortical-borer-not-enough-chem-storage = Ви не можете вмістити достатньо хімікатів.
+cortical-borer-sugar-block = Ви відчуваєте щось солодке.
 
 ## Control messages
-cortical-borer-already-control = You are already controlling your host.
-cortical-borer-vomit = {$name} vomits out a {$egg}!
+cortical-borer-already-control = Ви вже керуєте своїм носієм.
+cortical-borer-vomit = {$name} виблює {$egg}!
 
 ## UI
-cortical-borer-dispenser-window-cost = {$cost} chemicals
-cortical-borer-ghostrole-name = Cortical Borer
-cortical-borer-ghostrole-desc = A space worm with the sole purpose in life to enter peoples heads and lay its eggs.
-cortical-borer-ghostrole-rules = Lay your eggs and spread your hive, but killing is not top priority. If you kill for no reason, expect retaliation from above. In addition to this, you may [head=3][color=#04bf5e]INFECT[/color][/head] in [color=#e8d905]Colonial Outpost[/color] or [color=#2093b0]Medical Dispatch[/color] but killing in these locations is [head=3][color=#e00d26]FORBIDDEN[/color][/head] (RDM will result in a [color=#e00d26]1 day server ban[/color], often wordlessly, so if you kill someone, there better be a good reason.)
+cortical-borer-dispenser-window-cost = {$cost} хімікатів
+cortical-borer-ghostrole-name = Кортикальний бурильник
+cortical-borer-ghostrole-desc = Космічний черв'як, єдина мета якого — влазити людям у голови та відкладати яйця.
+cortical-borer-ghostrole-rules = Відкладайте яйця та поширюйте свій вулик, але вбивство не є головним пріоритетом. Якщо вбиваєте без причини, чекайте на відплату згори. Крім того, ви можете [head=3][color=#04bf5e]ЗАРАЖАТИ[/color][/head] у [color=#e8d905]Колоніальному форпості[/color] або [color=#2093b0]Медичній диспетчерській[/color], але вбивство в цих місцях [head=3][color=#e00d26]ЗАБОРОНЕНО[/color][/head] (RDM призведе до [color=#e00d26]1-денного бану на сервері[/color], часто без попередження, тож якщо когось вбиваєте, то на це має бути поважна причина.)
 
 ## Examine Text
-infested-control-examined = You have [color=#d842fc]{$timeremaining}[/color] seconds left controlling this body.
-cortical-borer-self-examine = You have [color=#d842fc]{$chempoints}[/color] chemicals.
+infested-control-examined = У вас залишилося [color=#d842fc]{$timeremaining}[/color] секунд контролю над цим тілом.
+cortical-borer-self-examine = У вас [color=#d842fc]{$chempoints}[/color] хімікатів.

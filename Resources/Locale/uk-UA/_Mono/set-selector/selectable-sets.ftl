@@ -1,24 +1,23 @@
-selectable-set-rd-hardsuit-name = RD Hardsuit
+selectable-set-rd-hardsuit-name = Скафандр наукового керівника
 selectable-set-rd-hardsuit-desc =
-    A hardsuit for heavy research. Uses NVGs instead of a headlamp. Fits in your bag too.
+    Скафандр для важких досліджень. Використовує прилади нічного бачення замість налобного ліхтаря. Вміщується і в сумку.
 
-selectable-set-rd-modsuit-name = Minerva Modsuit
+selectable-set-rd-modsuit-name = Модсьют «Мінерва»
 selectable-set-rd-modsuit-desc =
-    A MODsuit for heavy research. Quite resistant.
+    Модсьют для важких досліджень. Досить міцний.
 
-selectable-set-cap-hardsuit-name = Captain's armored spacesuit
+selectable-set-cap-hardsuit-name = Броньований скафандр капітана
 selectable-set-cap-hardsuit-desc =
-    A spacesuit for shuttle owners. Features light bulletproof plates.
+    Скафандр для власників шатлів. Оснащений легкими куленепробивними пластинами.
 
-selectable-set-cap-modsuit-name = Magnate Modsuit
+selectable-set-cap-modsuit-name = Модсьют «Магнат»
 selectable-set-cap-modsuit-desc =
-    A MODsuit intended for shuttle owners. It has some luxurious gems
-    surrounding it.
+    Модсьют, призначений для власників шатлів. Оточений розкішними самоцвітами.
 
-selectable-set-pdvinfiltrator-sabotage-kit-name = Sabotage expert kit
+selectable-set-pdvinfiltrator-sabotage-kit-name = Набір саботажника
 selectable-set-pdvinfiltrator-sabotage-kit-desc =
-    A kit with experimental tools and gear specifically designed to infiltrate an destroy high value targets without being noticed.
+    Набір з експериментальними інструментами та спорядженням, розроблений для проникнення і знищення цінних цілей непомітно.
 
-selectable-set-pdvinfiltrator-chameleon-kit-name = Infiltration expert kit
+selectable-set-pdvinfiltrator-chameleon-kit-name = Набір інфільтратора
 selectable-set-pdvinfiltrator-chameleon-kit-desc =
-    A full set of chameleon gear and espionage tools that are perfect for any imperial spy operating outside the Vanguard's ranks.
+    Повний набір хамелеонського спорядження та шпигунських інструментів, ідеальний для будь-якого імперського шпигуна, що діє поза лавами Авангарду.

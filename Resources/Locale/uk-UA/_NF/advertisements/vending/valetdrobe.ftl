@@ -1,10 +1,10 @@
-advertisement-valetdrobe-1 = Be right back? We've got a sign for that!
-advertisement-valetdrobe-2 = Wear the hat! It's corporate policy!
-advertisement-valetdrobe-3 = Dress in red, they'll see you coming!
-advertisement-valetdrobe-4 = Good shift so far? Brighten up someone else's!
-advertisement-valetdrobe-5 = Got a spare pair of white gloves?
+advertisement-valetdrobe-1 = Скоро повернуся? У нас є табличка для цього!
+advertisement-valetdrobe-2 = Носіть капелюх! Це корпоративна політика!
+advertisement-valetdrobe-3 = Одягніться в червоне, вас побачать здалеку!
+advertisement-valetdrobe-4 = Зміна добре йде? Зробіть яскравішою чиюсь іншу!
+advertisement-valetdrobe-5 = Є запасна пара білих рукавичок?
 
-goodbye-valetdrobe-1 = Be sure and do your best out there.
-goodbye-valetdrobe-2 = Remember to check in with the boss!
-goodbye-valetdrobe-3 = Make 'em smile!
-goodbye-valetdrobe-4 = Remember, be attentive!
+goodbye-valetdrobe-1 = Неодмінно робіть усе якнайкраще там.
+goodbye-valetdrobe-2 = Не забудьте відзвітувати босові!
+goodbye-valetdrobe-3 = Змусіть їх усміхнутися!
+goodbye-valetdrobe-4 = Пам'ятайте, будьте уважні!

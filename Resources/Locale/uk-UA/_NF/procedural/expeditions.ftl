@@ -1,38 +1,38 @@
-salvage-expedition-window-finish = Finish expedition
-salvage-expedition-announcement-early-finish = The expedition was completed ahead of schedule. Shuttle will depart in {$departTime} seconds.
-salvage-expedition-abort-wipe = [color=Red]No life signs detected[/color]. Expedition aborted. Commencing personnel recovery. Shuttle departure in {$departTime} seconds.
+salvage-expedition-window-finish = Завершити експедицію
+salvage-expedition-announcement-early-finish = Експедицію завершено достроково. Шатл вирушить через {$departTime} секунд.
+salvage-expedition-abort-wipe = [color=Red]Ознак життя не виявлено[/color]. Експедицію перервано. Починаємо евакуацію персоналу. Відправлення шатла через {$departTime} секунд.
 
-salvage-expedition-shuttle-not-found = Cannot locate shuttle.
-salvage-expedition-not-everyone-aboard = Not all crew aboard! {CAPITALIZE(THE($target))} is still out there!
-salvage-expedition-ftl-cooldown = The FTL drive is still spooling down from the jump in. Wait for it to cool down before returning.
+salvage-expedition-shuttle-not-found = Неможливо знайти шатл.
+salvage-expedition-not-everyone-aboard = Не весь екіпаж на борту! {CAPITALIZE(THE($target))} все ще там!
+salvage-expedition-ftl-cooldown = FTL-двигун усе ще розкручується після стрибка. Зачекайте на охолодження перед поверненням.
 
 # Salvage mods
-salvage-time-mod-standard-time = Normal Duration
-salvage-time-mod-rush = Rush
+salvage-time-mod-standard-time = Звичайна тривалість
+salvage-time-mod-rush = Поспіх
 
-salvage-weather-mod-heavy-snowfall = Heavy Snowfall
-salvage-weather-mod-medium-snowfall = Medium Snowfall
-salvage-weather-mod-light-snowfall = Light Snowfall
-salvage-weather-mod-heavy-ashfall = Heavy Ashfall
-salvage-weather-mod-medium-ashfall = Medium Ashfall
-salvage-weather-mod-light-ashfall = Light Ashfall
-salvage-weather-mod-fallout = Fallout
-salvage-weather-mod-heavy-sandstorm = Heavy Sandstorm
-salvage-weather-mod-sandstorm = Sandstorm
-salvage-weather-mod-hail = Hail
-salvage-weather-mod-rain-light = Light Rain
-salvage-weather-mod-rain = Rain
-salvage-weather-mod-storm = Storm
-salvage-weather-mod-none = Clear Weather
+salvage-weather-mod-heavy-snowfall = Сильний снігопад
+salvage-weather-mod-medium-snowfall = Помірний снігопад
+salvage-weather-mod-light-snowfall = Легкий снігопад
+salvage-weather-mod-heavy-ashfall = Сильний попіл
+salvage-weather-mod-medium-ashfall = Помірний попіл
+salvage-weather-mod-light-ashfall = Легкий попіл
+salvage-weather-mod-fallout = Радіоактивні опади
+salvage-weather-mod-heavy-sandstorm = Сильна піщана буря
+salvage-weather-mod-sandstorm = Піщана буря
+salvage-weather-mod-hail = Град
+salvage-weather-mod-rain-light = Легкий дощ
+salvage-weather-mod-rain = Дощ
+salvage-weather-mod-storm = Шторм
+salvage-weather-mod-none = Ясно
 
-salvage-biome-mod-shadow = Shadow
+salvage-biome-mod-shadow = Тінь
 
-salvage-dungeon-mod-cave-factory = Cave Factory
-salvage-dungeon-mod-med-sci = Medical Science Base
-salvage-dungeon-mod-factory-dorms = Factory Dorms
-salvage-dungeon-mod-lava-mercenary = Lava Mercenary Base
-salvage-dungeon-mod-virology-lab = Virology Lab
-salvage-dungeon-mod-salvage-outpost = Salvage Outpost
+salvage-dungeon-mod-cave-factory = Печерна фабрика
+salvage-dungeon-mod-med-sci = Медично-наукова база
+salvage-dungeon-mod-factory-dorms = Фабричні гуртожитки
+salvage-dungeon-mod-lava-mercenary = Лавова база найманців
+salvage-dungeon-mod-virology-lab = Вірусологічна лабораторія
+salvage-dungeon-mod-salvage-outpost = Форпост утилізаторів
 
 salvage-air-mod-1 = 82 N2, 21 O2
 salvage-air-mod-2 = 72 N2, 21 O2, 10 N2O
@@ -52,8 +52,8 @@ salvage-air-mod-15 = 103 CO2
 salvage-air-mod-16 = 34 CO2, 34 NH3, 34 N2O
 salvage-air-mod-17 = 34 H2O, 34 NH3, 34 N2O
 salvage-air-mod-18 = 34 H2O, 34 N2O, 17 NH3, 17 CO2
-salvage-air-mod-unknown = Unknown atmosphere
+salvage-air-mod-unknown = Невідома атмосфера
 
-salvage-expedition-difficulty-NFModerate = Moderate
-salvage-expedition-difficulty-NFHazardous = Hazardous
-salvage-expedition-difficulty-NFExtreme = Extreme
+salvage-expedition-difficulty-NFModerate = Помірна
+salvage-expedition-difficulty-NFHazardous = Небезпечна
+salvage-expedition-difficulty-NFExtreme = Екстремальна

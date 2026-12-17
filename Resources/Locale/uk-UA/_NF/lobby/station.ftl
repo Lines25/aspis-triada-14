@@ -1,2 +1,2 @@
-﻿station-frontier-outpost = Colonial Outpost
-station-nsfd = Auric Outpost
+station-frontier-outpost = Колоніальний форпост
+station-nsfd = Ауричний форпост

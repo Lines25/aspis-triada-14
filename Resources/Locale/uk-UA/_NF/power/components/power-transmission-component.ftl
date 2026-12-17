@@ -1,2 +1,2 @@
-power-transmission-examine = The machine is transmitting [color=lightblue]{POWERWATTS($actual)}[/color]/[color=lightblue]{POWERWATTS($requested)}[/color] of power.
-power-transmission-estimated-value = Estimated value: [color=yellow]{$value}/s[/color]
+power-transmission-examine = Машина передає [color=lightblue]{POWERWATTS($actual)}[/color]/[color=lightblue]{POWERWATTS($requested)}[/color] потужності.
+power-transmission-estimated-value = Орієнтовна вартість: [color=yellow]{$value}/с[/color]

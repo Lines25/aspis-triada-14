@@ -1,15 +1,15 @@
-atmos-alerts-window-tab-gaslocks = Gaslocks
+atmos-alerts-window-tab-gaslocks = Газові шлюзи
 
-atmos-alerts-window-direction-label = Direction
-atmos-alerts-window-direction-outwards = Out
-atmos-alerts-window-direction-inwards = In
+atmos-alerts-window-direction-label = Напрямок
+atmos-alerts-window-direction-outwards = Назовні
+atmos-alerts-window-direction-inwards = Всередину
 
-atmos-alerts-window-enabled-label = Status
-atmos-alerts-window-enabled-on = Running
-atmos-alerts-window-enabled-off = Off
+atmos-alerts-window-enabled-label = Стан
+atmos-alerts-window-enabled-on = Працює
+atmos-alerts-window-enabled-off = Вимкнено
 
-atmos-alerts-window-docked-label = Docked?
-atmos-alerts-window-docked-on = Undock
-atmos-alerts-window-docked-off = No
+atmos-alerts-window-docked-label = Пристиковано?
+atmos-alerts-window-docked-on = Відстикувати
+atmos-alerts-window-docked-off = Ні
 
-atmos-alerts-window-gaslock-gases-label = Interior gases
+atmos-alerts-window-gaslock-gases-label = Гази всередині

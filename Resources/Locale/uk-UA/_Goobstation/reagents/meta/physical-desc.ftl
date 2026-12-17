@@ -1,1 +1,1 @@
-reagent-physical-desc-stasizium = static
+reagent-physical-desc-stasizium = статичний

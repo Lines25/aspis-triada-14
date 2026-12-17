@@ -1,10 +1,10 @@
-gunnery-window-title = Gunnery Control
-gunnery-window-disconnected = DISCONNECTED
-gunnery-window-connected = CONNECTED
-gunnery-select-all = Select All
-gunnery-unselect-all = Unselect All
-gunnery-guns = Guns
+gunnery-window-title = Керування вогнем
+gunnery-window-disconnected = ВІД'ЄДНАНО
+gunnery-window-connected = ПІД'ЄДНАНО
+gunnery-select-all = Вибрати все
+gunnery-unselect-all = Зняти все
+gunnery-guns = Гармати
 gunnery-gun-select = {$name}
 gunnery-gun-select-ammo = {$name}: {$ammo}
 
-gunnery-server-examine-detail = The server is using [color={$valueColor}]{$usedProcessingPower}/{$processingPower}[/color] of its processing power.
+gunnery-server-examine-detail = Сервер використовує [color={$valueColor}]{$usedProcessingPower}/{$processingPower}[/color] своєї обчислювальної потужності.

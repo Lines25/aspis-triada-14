@@ -1,23 +1,23 @@
-sealable-clothing-equipment-not-toggled = Deploy all parts first!
-sealable-clothing-equipment-seal-failed = Sealing failed!
-sealable-clothing-seal-verb = Toggle Seals
+sealable-clothing-equipment-not-toggled = Спершу розгорніть усі частини!
+sealable-clothing-equipment-seal-failed = Герметизація не вдалася!
+sealable-clothing-seal-verb = Перемкнути герметизацію
 
-sealable-clothing-seal-up = The {$partName} is sealing
-sealable-clothing-seal-up-helmet =  The {$partName} hisses as it closes
-sealable-clothing-seal-up-gauntlets = The {$partName} tightens around your fingers and wrists
-sealable-clothing-seal-up-chestplate = The {$partName} clenches tightly around your chest
-sealable-clothing-seal-up-boots = The {$partName} seals around your feet
+sealable-clothing-seal-up = {$partName} герметизується
+sealable-clothing-seal-up-helmet =  {$partName} шипить, закриваючись
+sealable-clothing-seal-up-gauntlets = {$partName} затягуються навколо ваших пальців і зап'ясть
+sealable-clothing-seal-up-chestplate = {$partName} щільно стискається навколо ваших грудей
+sealable-clothing-seal-up-boots = {$partName} герметизуються навколо ваших стоп
 
-sealable-clothing-seal-down = The {$partName} is unsealing
-sealable-clothing-seal-down-helmet = The {$partName} hisses open
-sealable-clothing-seal-down-gauntlets = The {$partName} become loose around your fingers
-sealable-clothing-seal-down-chestplate = The {$partName} releases your chest
-sealable-clothing-seal-down-boots= The {$partName} relaxs its grip on your legs
+sealable-clothing-seal-down = {$partName} розгерметизовується
+sealable-clothing-seal-down-helmet = {$partName} шипить, відкриваючись
+sealable-clothing-seal-down-gauntlets = {$partName} слабшають навколо ваших пальців
+sealable-clothing-seal-down-chestplate = {$partName} відпускає ваші груди
+sealable-clothing-seal-down-boots= {$partName} послаблюють хват на ваших ногах
 
-sealable-clothing-sealed-process-toggle-fail = Suit is already shutting down!
-sealable-clothing-unsealed-process-toggle-fail = Suit is already starting up!
-sealable-clothing-sealed-toggle-fail = Deactivate the suit first!
+sealable-clothing-sealed-process-toggle-fail = Костюм уже вимикається!
+sealable-clothing-unsealed-process-toggle-fail = Костюм уже вмикається!
+sealable-clothing-sealed-toggle-fail = Спершу деактивуйте костюм!
 
-sealable-clothing-not-powered = Suit is not powered!
-sealable-clothing-open-sealed-panel-fail = Wiring panel is too tightly sealed!
-sealable-clothing-close-panel-first = Close wiring panel first!
+sealable-clothing-not-powered = Костюм не має живлення!
+sealable-clothing-open-sealed-panel-fail = Панель проводки загерметизована надто щільно!
+sealable-clothing-close-panel-first = Спершу закрийте панель проводки!

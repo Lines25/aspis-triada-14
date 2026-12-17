@@ -1,1 +1,1 @@
-trait-condition-free-accent-slot = Requires the Accentless trait (your species already speaks a strong native accent)
+trait-condition-free-accent-slot = Потрібна риса «Без акценту» (ваш вид уже має сильний рідний акцент)

@@ -1,1 +1,1 @@
-phrase-hazard-contraband = contraband
+phrase-hazard-contraband = контрабанда

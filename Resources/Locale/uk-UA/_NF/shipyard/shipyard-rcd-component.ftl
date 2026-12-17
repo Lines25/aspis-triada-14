@@ -1,8 +1,8 @@
-﻿## UI
-rcd-component-missing-id-deed = No ship registered to this ID
-rcd-component-can-only-build-authorized-ship = Can only build on authorized ships!
-rcd-component-no-id-swiped = Swipe id card on RCD to authorize.
-rcd-component-use-blocked = The RCD whirrs, but nothing happens.
-rcd-component-id-card-accepted = You swipe the id card and the RCD makes a accepting noise.
-rcd-component-id-card-removed = The RCD powers down, unauthorizing it.
-rcd-component-wrong-ammo-type = Wrong type of RCD ammo.
+## UI
+rcd-component-missing-id-deed = Жодне судно не зареєстроване за цим ID
+rcd-component-can-only-build-authorized-ship = Можна будувати лише на авторизованих суднах!
+rcd-component-no-id-swiped = Прикладіть картку ID до RCD для авторизації.
+rcd-component-use-blocked = RCD дзижчить, але нічого не відбувається.
+rcd-component-id-card-accepted = Ви прикладаєте картку ID, і RCD видає звук прийняття.
+rcd-component-id-card-removed = RCD вимикається, скасовуючи авторизацію.
+rcd-component-wrong-ammo-type = Неправильний тип боєприпасів RCD.

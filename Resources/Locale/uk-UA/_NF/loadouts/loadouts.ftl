@@ -1,2 +1,2 @@
-frontier-loadout-cost = Total Loadout Cost: {$cost}
-frontier-loadout-balance = Available Balance: {$balance}
+frontier-loadout-cost = Загальна вартість спорядження: {$cost}
+frontier-loadout-balance = Доступний баланс: {$balance}

@@ -1,3 +1,2 @@
-
-reagent-name-goblin-blood = goblin blood
-reagent-desc-goblin-blood = Liquid as thick as clotting syrup that clings to the edges of a jam jar. The smell is a pungent cocktail of metal and decay. Why would it make you think about jam?
+reagent-name-goblin-blood = кров гобліна
+reagent-desc-goblin-blood = Рідина густа, як сироп, що зсідається, і прилипає до країв банки з джемом. Запах — їдкий коктейль з металу й гниття. Чому це наводить на думку про джем?

@@ -1,8 +1,8 @@
-reagent-name-rock-dust = rock dust
-reagent-desc-rock-dust = A blend of finely pulverized rock minerals suspended in water, presents a murky, earth-toned liquid.
+reagent-name-rock-dust = кам'яний пил
+reagent-desc-rock-dust = Суміш дрібно розтертих мінералів, завислих у воді, — каламутна рідина землистого відтінку.
 
-reagent-name-shroom-mix = shroom mix
-reagent-desc-shroom-mix = A blend of cut, chewed and ground partially dried shrooms, suspended in mopwata.
+reagent-name-shroom-mix = грибна суміш
+reagent-desc-shroom-mix = Суміш нарізаних, жованих і меленого частково висушених грибів, завислих у шваброводі.
 
 # Missing upstream definition
-reagent-name-hyperzine = hyperzine
+reagent-name-hyperzine = гіперзин

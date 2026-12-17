@@ -4,17 +4,17 @@
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later AND MIT
 
-signal-port-name-supermatter-inactive = Inactive
-signal-port-description-supermatter-inactive = This port is invoked when the supermatter is inactive.
-signal-port-name-supermatter-normal = Normal
-signal-port-description-supermatter-normal = This port is invoked when the supermatter is powered and at high integrity.
-signal-port-name-supermatter-caution = Caution
-signal-port-description-supermatter-caution = This port is invoked when the supermatter is at high integrity, but reaching dangerous temperatures.
-signal-port-name-supermatter-warning = Warning
-signal-port-description-supermatter-warning = This port is invoked when the supermatter has lost a small amount of integrity.
-signal-port-name-supermatter-danger = Danger
-signal-port-description-supermatter-danger = This port is invoked when the supermatter has lost a fair amount of integrity.
-signal-port-name-supermatter-emergency = Emergency
-signal-port-description-supermatter-emergency = This port is invoked when the supermatter has lost a great deal of integrity.
-signal-port-name-supermatter-delaminating = Delaminating
-signal-port-description-supermatter-delaminating = This port is invoked when the supermatter has reached the delamination countdown.
+signal-port-name-supermatter-inactive = Неактивна
+signal-port-description-supermatter-inactive = Цей порт активується, коли суперматерія неактивна.
+signal-port-name-supermatter-normal = Норма
+signal-port-description-supermatter-normal = Цей порт активується, коли суперматерія живиться і має високу цілісність.
+signal-port-name-supermatter-caution = Обережно
+signal-port-description-supermatter-caution = Цей порт активується, коли суперматерія має високу цілісність, але досягає небезпечних температур.
+signal-port-name-supermatter-warning = Попередження
+signal-port-description-supermatter-warning = Цей порт активується, коли суперматерія втратила невелику частину цілісності.
+signal-port-name-supermatter-danger = Небезпека
+signal-port-description-supermatter-danger = Цей порт активується, коли суперматерія втратила значну частину цілісності.
+signal-port-name-supermatter-emergency = Надзвичайна ситуація
+signal-port-description-supermatter-emergency = Цей порт активується, коли суперматерія втратила дуже велику частину цілісності.
+signal-port-name-supermatter-delaminating = Розшарування
+signal-port-description-supermatter-delaminating = Цей порт активується, коли суперматерія досягла відліку розшарування.

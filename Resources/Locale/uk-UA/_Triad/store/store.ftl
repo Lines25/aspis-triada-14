@@ -1,1 +1,1 @@
-store-preset-name-tdf-uplink = TDF Uplink
+store-preset-name-tdf-uplink = Аплінк TDF

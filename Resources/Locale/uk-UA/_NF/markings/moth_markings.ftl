@@ -1,1 +1,1 @@
-marking-MothAntennasNone = None
+marking-MothAntennasNone = Немає

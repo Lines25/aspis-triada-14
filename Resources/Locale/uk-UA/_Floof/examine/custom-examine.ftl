@@ -1,24 +1,24 @@
-custom-exam-guidelines-heading = Guidelines
+custom-exam-guidelines-heading = Правила
 custom-exam-guidelines =
-    {"["}color=yellow]1.[/color] Be [color=#8020ff]concise[/color]. Not everyone will have time to read long paragraphs. Try not to put static character descriptions here.
-        {"["}color=yellow]2.[/color] When including [color=red]ERP/NSFW content[/color], enable the [color=8020ff]NSFW toggle[/color]. Only people consenting to it will see it.
-        {"["}color=yellow]3.[/color] Stay [color=8020ff]in-character[/color]. Include things other character would [color=8020ff]see[/color] or otherwise [color=8020ff]perceive[/color] about your character. Don't include subjective info, for example "they look good".
-        {"["}color=yellow]4.[/color] If necessary, you can use same markup tags in your text as on paper (for example, "\[color=red\]red text\[color\]" to create [color=red]red text[/color]). However, you cannot use headings (because they increase font size drastically). Markup tags won't count towards the character limit.
-custom-exam-part-title-nsfw = NSFW (require consent)
-custom-exam-title-distance = Visible at distance:
-custom-exam-title-expiration = Clear after (minutes):
+    {"["}color=yellow]1.[/color] Будьте [color=#8020ff]стислими[/color]. Не в усіх буде час читати довгі абзаци. Намагайтеся не вставляти сюди статичні описи персонажа.
+        {"["}color=yellow]2.[/color] Якщо додаєте [color=red]ERP/NSFW вміст[/color], увімкніть [color=8020ff]перемикач NSFW[/color]. Його побачать лише ті, хто дав згоду.
+        {"["}color=yellow]3.[/color] Залишайтеся [color=8020ff]в образі[/color]. Вказуйте те, що інший персонаж міг би [color=8020ff]побачити[/color] або іншим чином [color=8020ff]сприйняти[/color] у вашому персонажі. Не додавайте суб'єктивну інформацію, наприклад «вони гарно виглядають».
+        {"["}color=yellow]4.[/color] За потреби ви можете використовувати у своєму тексті ті самі теги розмітки, що й на папері (наприклад, "\[color=red\]червоний текст\[color\]", щоб створити [color=red]червоний текст[/color]). Однак заголовки використовувати не можна (бо вони сильно збільшують шрифт). Теги розмітки не зараховуються до ліміту символів.
+custom-exam-part-title-nsfw = NSFW (потрібна згода)
+custom-exam-title-distance = Видиме на відстані:
+custom-exam-title-expiration = Очистити через (хвилин):
 
-custom-exam-title = Custom examination settings
-custom-exam-public-title = Public examine
-custom-exam-subtle-title = Subtle examine
-custom-exam-reset = Reset
-custom-exam-save = Save changes
+custom-exam-title = Налаштування власного огляду
+custom-exam-public-title = Публічний огляд
+custom-exam-subtle-title = Тихий огляд
+custom-exam-reset = Скинути
+custom-exam-save = Зберегти зміни
 
-custom-exam-part-content-tooltip = What other people will see when examining your character. Example: "They look tired of their job."
-custom-exam-part-distance-tooltip = From how far away (in meters) will this tooltip category will be visible.
-custom-exam-part-expiration-tooltip = How long (in minutes) until this tooltip expires. The last saved description will expire in {$minutes} minutes (unless you hit save).
+custom-exam-part-content-tooltip = Що побачать інші люди, оглядаючи вашого персонажа. Приклад: «Вони виглядають втомленими від роботи.»
+custom-exam-part-distance-tooltip = З якої відстані (в метрах) буде видно цю категорію підказки.
+custom-exam-part-expiration-tooltip = Через скільки хвилин спливає ця підказка. Останній збережений опис спливе через {$minutes} хвилин (якщо ви не натиснете «Зберегти»).
 
-custom-examine-too-long = (too long, may lose data)
+custom-examine-too-long = (надто довго, можна втратити дані)
 
-custom-examine-verb = Custom Examine
-custom-examine-nsfw-hidden = [color=#9999a9]<More is hidden due to consent prefs>[/color]
+custom-examine-verb = Власний огляд
+custom-examine-nsfw-hidden = [color=#9999a9]<Більше приховано через вподобання згоди>[/color]

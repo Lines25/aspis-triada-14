@@ -1,8 +1,8 @@
-ghost-role-information-chimera-name = Chimera
-ghost-role-information-chimera-description = The result of some disgusting Letoferol outbreak far away.
-ghost-role-information-chimera-rules = Your only allies are [color=#ebba34][bold]other chimeras[/bold][/color].
-                                             You're goal is to [color=#ebba34][bold]spread the Letoferol infection[/bold][/color].
-                                             Reading the guidebook [color=red][bold]is expected for this role[/bold][/color].
-                                             You don't remember any of your previous life, and you don't remember anything you learned as a ghost.
-                                             You are allowed to remember knowledge about the game in general, such as how to cook, how to use objects, etc.
-                                             You are absolutely [color=red]NOT[/color] allowed to remember the name, appearance, etc. of your previous character.
+ghost-role-information-chimera-name = Химера
+ghost-role-information-chimera-description = Результат якогось огидного спалаху летоферолу десь далеко.
+ghost-role-information-chimera-rules = Ваші єдині союзники — [color=#ebba34][bold]інші химери[/bold][/color].
+                                             Ваша мета — [color=#ebba34][bold]поширювати інфекцію летоферолу[/bold][/color].
+                                             Читання довідника [color=red][bold]очікується для цієї ролі[/bold][/color].
+                                             Ви не пам'ятаєте нічого зі свого попереднього життя і не пам'ятаєте нічого, що дізналися як привид.
+                                             Вам дозволено пам'ятати загальні знання про гру, наприклад, як готувати, як користуватися предметами тощо.
+                                             Вам абсолютно [color=red]НЕ[/color] дозволено пам'ятати ім'я, зовнішність тощо вашого попереднього персонажа.

@@ -1,5 +1,5 @@
 chat-manager-entity-subtle-wrap-message = [italic][color=#d3d3ff]{ PROPER($entity) ->
-    *[false] The [Name]{$entityName}[/Name] {$message}
+    *[false] [Name]{$entityName}[/Name] {$message}
      [true] [Name]{$entityName}[/Name] {$message}
 }[/color][/italic]
 

@@ -1,1 +1,1 @@
-collapsible-item-component-hint = Use a tool with [color=yellow]{$tool}[/color] quality to collapse it.
+collapsible-item-component-hint = Використайте інструмент із якістю [color=yellow]{$tool}[/color], щоб скласти його.

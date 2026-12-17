@@ -1,1 +1,1 @@
-silicon-law-error = ERR@
+silicon-law-error = ПОМ@

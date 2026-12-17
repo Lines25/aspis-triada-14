@@ -1,1 +1,1 @@
-silicon-radiation-warning = WARNING: Radiation damage to components detected!
+silicon-radiation-warning = УВАГА: виявлено радіаційне пошкодження компонентів!

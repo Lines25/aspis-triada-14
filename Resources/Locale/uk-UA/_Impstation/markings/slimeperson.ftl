@@ -1,47 +1,47 @@
-marking-SlimeNose-nose = Nose (Profile)
-marking-SlimeNose = Nose (Profile)
+marking-SlimeNose-nose = Ніс (профіль)
+marking-SlimeNose = Ніс (профіль)
 
-marking-SlimeMouth-mouth = Mouth
-marking-SlimeMouth = Mouth
+marking-SlimeMouth-mouth = Рот
+marking-SlimeMouth = Рот
 
-marking-SlimeBrain-brain = Brain
-marking-SlimeBrain = Brain
+marking-SlimeBrain-brain = Мозок
+marking-SlimeBrain = Мозок
 
-marking-SlimeEyeglow-eyeglow = Eye Glow
-marking-SlimeEyeglow = Eye Glow
+marking-SlimeEyeglow-eyeglow = Сяйво очей
+marking-SlimeEyeglow = Сяйво очей
 
-marking-SlimeCore-core = Core
-marking-SlimeCore = Core
+marking-SlimeCore-core = Ядро
+marking-SlimeCore = Ядро
 
-marking-SlimeLungs-lungs = Lungs
-marking-SlimeLungs = Lungs
+marking-SlimeLungs-lungs = Легені
+marking-SlimeLungs = Легені
 
-marking-SlimeBonehead-bonehead = Floating Skull
-marking-SlimeBonehead = Floating Skull
+marking-SlimeBonehead-bonehead = Ширяючий череп
+marking-SlimeBonehead = Ширяючий череп
 
-marking-SlimeBonechest-bonechest = Floating Ribcage
-marking-SlimeBonechest = Floating Ribcage
+marking-SlimeBonechest-bonechest = Ширяюча грудна клітка
+marking-SlimeBonechest = Ширяюча грудна клітка
 
-marking-SlimeBonearmleft-bonearmleft = Floating Bones (Left Arm)
-marking-SlimeBonearmleft = Floating Bones (Left Arm)
+marking-SlimeBonearmleft-bonearmleft = Ширяючі кістки (ліва рука)
+marking-SlimeBonearmleft = Ширяючі кістки (ліва рука)
 
-marking-SlimeBonearmright-bonearmright = Floating Bones (Right Arm)
-marking-SlimeBonearmright = Floating Bones (Right Arm)
+marking-SlimeBonearmright-bonearmright = Ширяючі кістки (права рука)
+marking-SlimeBonearmright = Ширяючі кістки (права рука)
 
-marking-SlimeBonefootleft-bonefootleft = Floating Bones (Left Foot)
-marking-SlimeBonefootleft = Floating Bones (Left Foot)
+marking-SlimeBonefootleft-bonefootleft = Ширяючі кістки (ліва стопа)
+marking-SlimeBonefootleft = Ширяючі кістки (ліва стопа)
 
-marking-SlimeBonefootright-bonefootright = Floating Bones (Right Foot)
-marking-SlimeBonefootright = Floating Bones (Right Foot)
+marking-SlimeBonefootright-bonefootright = Ширяючі кістки (права стопа)
+marking-SlimeBonefootright = Ширяючі кістки (права стопа)
 
-marking-SlimeBonehandleft-bonehandleft = Floating Bones (Left Hand)
-marking-SlimeBonehandleft = Floating Bones (Left Hand)
+marking-SlimeBonehandleft-bonehandleft = Ширяючі кістки (ліва кисть)
+marking-SlimeBonehandleft = Ширяючі кістки (ліва кисть)
 
-marking-SlimeBonehandright-bonehandright = Floating Bones (Right Hand)
-marking-SlimeBonehandright = Floating Bones (Right Hand)
+marking-SlimeBonehandright-bonehandright = Ширяючі кістки (права кисть)
+marking-SlimeBonehandright = Ширяючі кістки (права кисть)
 
-marking-SlimeBonelegleft-bonelegleft = Floating Bones (Left Leg)
-marking-SlimeBonelegleft = Floating Bones (Left Leg)
+marking-SlimeBonelegleft-bonelegleft = Ширяючі кістки (ліва нога)
+marking-SlimeBonelegleft = Ширяючі кістки (ліва нога)
 
-marking-SlimeBonelegright-bonelegright = Floating Bones (Right Leg)
-marking-SlimeBonelegright = Floating Bones (Right Leg)
+marking-SlimeBonelegright-bonelegright = Ширяючі кістки (права нога)
+marking-SlimeBonelegright = Ширяючі кістки (права нога)

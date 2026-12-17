@@ -1,6 +1,6 @@
-mail-large-item-name-unaddressed = package
-mail-large-item-name-addressed = package ({$recipient})
-mail-large-desc-far = A large package.
-mail-large-desc-close = A large package addressed to {CAPITALIZE($name)}, {$job}. Last known location: {$station}.
+mail-large-item-name-unaddressed = посилка
+mail-large-item-name-addressed = посилка ({$recipient})
+mail-large-desc-far = Велика посилка.
+mail-large-desc-close = Велика посилка, адресована {CAPITALIZE($name)}, {$job}. Останнє відоме місце: {$station}.
 
-command-mailto-no-mailservice = Unable to get mail service.
+command-mailto-no-mailservice = Неможливо отримати поштову службу.

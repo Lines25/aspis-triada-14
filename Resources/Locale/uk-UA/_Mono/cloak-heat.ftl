@@ -1,9 +1,9 @@
 ## Cloak Heat System
 
-cloak-heat-overheated = Cloaking offline ({$minutes}m {$seconds}s)
-cloak-heat-status = Heat: {$status} ({$percent}%)
-cloak-heat-cool = Cloaking ready
-cloak-heat-low = [color=green]Low[/color]
-cloak-heat-moderate = [color=yellow]Medium[/color]
-cloak-heat-high = [color=orange]High[/color]
-cloak-heat-critical = [color=red]Critical[/color]
+cloak-heat-overheated = Невидимість вимкнено ({$minutes}хв {$seconds}с)
+cloak-heat-status = Нагрів: {$status} ({$percent}%)
+cloak-heat-cool = Невидимість готова
+cloak-heat-low = [color=green]Низький[/color]
+cloak-heat-moderate = [color=yellow]Середній[/color]
+cloak-heat-high = [color=orange]Високий[/color]
+cloak-heat-critical = [color=red]Критичний[/color]

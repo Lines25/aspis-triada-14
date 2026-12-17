@@ -1,76 +1,76 @@
 # Head
 
-marking-FizzGlowing = Fizz (Glowing)
-marking-FizzGlowing-fizz = Fizz
+marking-FizzGlowing = Шипіння (сяйне)
+marking-FizzGlowing-fizz = Шипіння
 
-marking-FadingStarsNonglowing = Fading Starlight
-marking-FadingStarsNonglowing-fadingstars1 = Brightest
-marking-FadingStarsNonglowing-fadingstars2 = Middling
-marking-FadingStarsNonglowing-fadingstars3 = Darkest
+marking-FadingStarsNonglowing = Згасаюче сяйво зірок
+marking-FadingStarsNonglowing-fadingstars1 = Найяскравіші
+marking-FadingStarsNonglowing-fadingstars2 = Середні
+marking-FadingStarsNonglowing-fadingstars3 = Найтемніші
 
 # Eyes
 
-marking-SlimeEyesCyclopsPulsing = Cyclops Eye (Glowing, Pulsing)
-marking-SlimeEyesCyclopsPulsing-cyclopspulseeye = Cyclops Eye
-marking-SlimeEyesCyclopsPulsing-cyclopspulsering = Pulse
+marking-SlimeEyesCyclopsPulsing = Око циклопа (сяйне, пульсує)
+marking-SlimeEyesCyclopsPulsing-cyclopspulseeye = Око циклопа
+marking-SlimeEyesCyclopsPulsing-cyclopspulsering = Пульс
 
 # Chest
 
-marking-BubbleGlowing = Bubbles (Glowing)
-marking-BubbleGlowing-bubble = Bubbles
+marking-BubbleGlowing = Бульбашки (сяйні)
+marking-BubbleGlowing-bubble = Бульбашки
 
-marking-FishbowlGlowing = Fishbowl (Glowing)
-marking-FishbowlGlowing-fishbowl1 = Fish
-marking-FishbowlGlowing-fishbowl2 = Fish Bubbles
+marking-FishbowlGlowing = Акваріум (сяйний)
+marking-FishbowlGlowing-fishbowl1 = Рибка
+marking-FishbowlGlowing-fishbowl2 = Бульбашки рибки
 
 # Triad Start - Port anatomical slime markings from The Den
 
-marking-AnatomicalSkull = Anatomical Skull
-marking-AnatomicalSkull-skull = Skull
+marking-AnatomicalSkull = Анатомічний череп
+marking-AnatomicalSkull-skull = Череп
 
-marking-AnatomicalBrain = Anatomical Brain
-marking-AnatomicalBrain-brain = Brain
+marking-AnatomicalBrain = Анатомічний мозок
+marking-AnatomicalBrain-brain = Мозок
 
-marking-AnatomicalPelvis = Anatomical Pelvis
-marking-AnatomicalPelvis-pelvis = Pelvis
+marking-AnatomicalPelvis = Анатомічний таз
+marking-AnatomicalPelvis-pelvis = Таз
 
-marking-AnatomicalRibs = Anatomical Ribs
-marking-AnatomicalRibs-floating_ribs = Ribs
+marking-AnatomicalRibs = Анатомічні ребра
+marking-AnatomicalRibs-floating_ribs = Ребра
 
-marking-AnatomicalLungs = Anatomical Lungs
-marking-AnatomicalLungs-lungs = Lungs
+marking-AnatomicalLungs = Анатомічні легені
+marking-AnatomicalLungs-lungs = Легені
 
-marking-AnatomicalHeart = Anatomical Heart
-marking-AnatomicalHeart-heart = Heart
+marking-AnatomicalHeart = Анатомічне серце
+marking-AnatomicalHeart-heart = Серце
 
-marking-AnatomicalHeartandLungs = Anatomical Heart and Lungs
-marking-AnatomicalHeartandLungs-organbones-heart = Heart
-marking-AnatomicalHeartandLungs-lungs = Lungs
+marking-AnatomicalHeartandLungs = Анатомічні серце та легені
+marking-AnatomicalHeartandLungs-organbones-heart = Серце
+marking-AnatomicalHeartandLungs-lungs = Легені
 
-marking-AnatomicalOrgans = Anatomical Organs
-marking-AnatomicalOrgans-organbones-heart = Heart
-marking-AnatomicalOrgans-lungs = Lungs
-marking-AnatomicalOrgans-organ-pharynx = Pharynx (Throat)
-marking-AnatomicalOrgans-organ-stomach = Stomach
-marking-AnatomicalOrgans-organ-liver = Liver
-marking-AnatomicalOrgans-organ-large_intestine = Large Intestine
-marking-AnatomicalOrgans-organ-small_intestine = Small Intestines
-marking-AnatomicalOrgans-organ-bladder = Bladder
+marking-AnatomicalOrgans = Анатомічні органи
+marking-AnatomicalOrgans-organbones-heart = Серце
+marking-AnatomicalOrgans-lungs = Легені
+marking-AnatomicalOrgans-organ-pharynx = Глотка (горло)
+marking-AnatomicalOrgans-organ-stomach = Шлунок
+marking-AnatomicalOrgans-organ-liver = Печінка
+marking-AnatomicalOrgans-organ-large_intestine = Товста кишка
+marking-AnatomicalOrgans-organ-small_intestine = Тонка кишка
+marking-AnatomicalOrgans-organ-bladder = Сечовий міхур
 
-marking-AnatomicalOrganBones = Anatomical Organs and Bones
-marking-AnatomicalOrganBones-organbones-heart = Heart
-marking-AnatomicalOrganBones-organbones-lungs = Lungs
-marking-AnatomicalOrganBones-organbones-pharynx = Pharynx (Throat)
-marking-AnatomicalOrganBones-organbones-liver = Liver
-marking-AnatomicalOrganBones-organbones-stomach = Stomach
-marking-AnatomicalOrganBones-organbones-large_intestine = Large Intestine
-marking-AnatomicalOrganBones-organbones-small_intestine = Small Intestine
-marking-AnatomicalOrganBones-organbones-bladder = Bladder
-marking-AnatomicalOrganBones-organbones-bones = Bones
+marking-AnatomicalOrganBones = Анатомічні органи та кістки
+marking-AnatomicalOrganBones-organbones-heart = Серце
+marking-AnatomicalOrganBones-organbones-lungs = Легені
+marking-AnatomicalOrganBones-organbones-pharynx = Глотка (горло)
+marking-AnatomicalOrganBones-organbones-liver = Печінка
+marking-AnatomicalOrganBones-organbones-stomach = Шлунок
+marking-AnatomicalOrganBones-organbones-large_intestine = Товста кишка
+marking-AnatomicalOrganBones-organbones-small_intestine = Тонка кишка
+marking-AnatomicalOrganBones-organbones-bladder = Сечовий міхур
+marking-AnatomicalOrganBones-organbones-bones = Кістки
 
-marking-AnatomicalFloatingTorso = Anatomical Floating Torso
-marking-AnatomicalFloatingTorso-organbones-heart = Heart
-marking-AnatomicalFloatingTorso-organbones-lungs = Lungs
-marking-AnatomicalFloatingTorso-floating_ribs = Ribs
+marking-AnatomicalFloatingTorso = Анатомічний ширяючий тулуб
+marking-AnatomicalFloatingTorso-organbones-heart = Серце
+marking-AnatomicalFloatingTorso-organbones-lungs = Легені
+marking-AnatomicalFloatingTorso-floating_ribs = Ребра
 
 # End Triad

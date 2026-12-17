@@ -1,23 +1,23 @@
-medical-bounty-redemption-fail-no-items = Nothing detected in container.
-medical-bounty-redemption-fail-no-bounty = No bounty found on items in container.
-medical-bounty-redemption-fail-too-much-damage = Recovered body too damaged to redeem bounty.
-medical-bounty-redemption-fail-not-alive = Body must be revived before redeeming bounty.
-medical-bounty-redemption-success = Bounty redeemed! Payment dispensed.
+medical-bounty-redemption-fail-no-items = У контейнері нічого не виявлено.
+medical-bounty-redemption-fail-no-bounty = Для предметів у контейнері винагороди не знайдено.
+medical-bounty-redemption-fail-too-much-damage = Відновлене тіло надто пошкоджене для отримання винагороди.
+medical-bounty-redemption-fail-not-alive = Тіло треба оживити перед отриманням винагороди.
+medical-bounty-redemption-success = Винагороду отримано! Оплату видано.
 
-medical-bounty-redemption-ui-title = Body Retrieval Unit
+medical-bounty-redemption-ui-title = Підрозділ повернення тіл
 
-medical-bounty-redemption-body-label-init = Systems booting.
-medical-bounty-redemption-body-label-no-items = No body detected.
-medical-bounty-redemption-body-label-body-present = Body present.
-medical-bounty-redemption-body-label-valid-bounty = Redeemable bounty found.
+medical-bounty-redemption-body-label-init = Системи завантажуються.
+medical-bounty-redemption-body-label-no-items = Тіло не виявлено.
+medical-bounty-redemption-body-label-body-present = Тіло присутнє.
+medical-bounty-redemption-body-label-valid-bounty = Знайдено придатну винагороду.
 
-medical-bounty-redemption-redeem-label-init = Loading NT BIOS v72.1...
-medical-bounty-redemption-redeem-label-no-items = Insert redeemable body into container.
-medical-bounty-redemption-redeem-label-no-bounty = No bounty detected.
-medical-bounty-redemption-redeem-label-too-much-damage = Body too damaged to redeem bounty.
-medical-bounty-redemption-redeem-label-not-alive = Must revive body before redeeming bounty.
-medical-bounty-redemption-redeem-label-valid-bounty = Value: {$amount}.
+medical-bounty-redemption-redeem-label-init = Завантаження NT BIOS v72.1...
+medical-bounty-redemption-redeem-label-no-items = Помістіть придатне тіло в контейнер.
+medical-bounty-redemption-redeem-label-no-bounty = Винагороду не виявлено.
+medical-bounty-redemption-redeem-label-too-much-damage = Тіло надто пошкоджене для отримання винагороди.
+medical-bounty-redemption-redeem-label-not-alive = Треба оживити тіло перед отриманням винагороди.
+medical-bounty-redemption-redeem-label-valid-bounty = Вартість: {$amount}.
 
-medical-bounty-redemption-ui-sell-button = Redeem
-medical-bounty-console-flavor-left = Treat all bodies as though they're family.
+medical-bounty-redemption-ui-sell-button = Отримати
+medical-bounty-console-flavor-left = Ставтеся до всіх тіл, ніби це ваша родина.
 medical-bounty-console-flavor-right = v3.1

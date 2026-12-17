@@ -1,3 +1,3 @@
-verb-categories-power-bodycam = Power
+verb-categories-power-bodycam = Живлення
 
-verb-categories-pen = Pen
+verb-categories-pen = Ручка

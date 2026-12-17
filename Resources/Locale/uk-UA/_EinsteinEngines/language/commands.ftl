@@ -1,34 +1,34 @@
-command-list-langs-desc = List languages your current entity can speak at the current moment.
-command-list-langs-help = Usage: {$command}
+command-list-langs-desc = Показати мови, якими ваша поточна сутність може говорити зараз.
+command-list-langs-help = Використання: {$command}
 
-command-saylang-desc = Send a message in a specific language. To choose a language, you can use either the name of the language, or its position in the list of languages.
-command-saylang-help = Usage: {$command} <language id> <message>. Example: {$command} TauCetiBasic "Hello World!". Example: {$command} 1 "Hello World!"
+command-saylang-desc = Надіслати повідомлення певною мовою. Щоб вибрати мову, вкажіть її назву або позицію в списку мов.
+command-saylang-help = Використання: {$command} <id мови> <повідомлення>. Приклад: {$command} TauCetiBasic "Привіт світ!". Приклад: {$command} 1 "Привіт світ!"
 
-command-language-select-desc = Select the currently spoken language of your entity. You can use either the name of the language, or its position in the list of languages.
-command-language-select-help = Usage: {$command} <language id>. Example: {$command} 1. Example: {$command} TauCetiBasic
+command-language-select-desc = Вибрати поточну розмовну мову вашої сутності. Можна вказати назву мови або її позицію в списку мов.
+command-language-select-help = Використання: {$command} <id мови>. Приклад: {$command} 1. Приклад: {$command} TauCetiBasic
 
-command-language-spoken = Spoken:
-command-language-understood = Understood:
-command-language-current-entry = {$id}. {$language} - {$name} (current)
+command-language-spoken = Розмовна:
+command-language-understood = Зрозуміла:
+command-language-current-entry = {$id}. {$language} - {$name} (поточна)
 command-language-entry = {$id}. {$language} - {$name}
 
-command-language-invalid-number = The language number must be between 0 and {$total}. Alternatively, use the language name.
-command-language-invalid-language = The language {$id} does not exist or you cannot speak it.
+command-language-invalid-number = Номер мови має бути від 0 до {$total}. Або вкажіть назву мови.
+command-language-invalid-language = Мови {$id} не існує, або ви не можете нею говорити.
 
 # Toolshed
 
-command-description-language-add = Adds a new language to the piped entity. The two last arguments indicate whether it should be spoken/understood. Example: 'self language:add "Canilunzt" true true'
-command-description-language-rm = Removes a language from the piped entity. Works similarly to language:add. Example: 'self language:rm "TauCetiBasic" true true'.
-command-description-language-lsspoken = Lists all languages the entity can speak. Example: 'self language:lsspoken'
-command-description-language-lsunderstood = Lists all languages the entity can understand. Example: 'self language:lssunderstood'
+command-description-language-add = Додає нову мову до вказаної сутності. Два останні аргументи вказують, чи має вона бути розмовною/зрозумілою. Приклад: 'self language:add "Canilunzt" true true'
+command-description-language-rm = Видаляє мову з указаної сутності. Працює так само, як language:add. Приклад: 'self language:rm "TauCetiBasic" true true'.
+command-description-language-lsspoken = Показує всі мови, якими сутність може говорити. Приклад: 'self language:lsspoken'
+command-description-language-lsunderstood = Показує всі мови, які сутність розуміє. Приклад: 'self language:lssunderstood'
 
-command-description-translator-addlang = Adds a new target language to the piped translator entity. See language:add for details.
-command-description-translator-rmlang = Removes a target language from the piped translator entity. See language:rm for details.
-command-description-translator-addrequired = Adds a new required language to the piped translator entity. Example: 'ent 1234 translator:addrequired "TauCetiBasic"'
-command-description-translator-rmrequired = Removes a required language from the piped translator entity. Example: 'ent 1234 translator:rmrequired "TauCetiBasic"'
-command-description-translator-lsspoken = Lists all spoken languages for the piped translator entity. Example: 'ent 1234 translator:lsspoken'
-command-description-translator-lsunderstood = Lists all understood languages for the piped translator entity. Example: 'ent 1234 translator:lssunderstood'
-command-description-translator-lsrequired = Lists all required languages for the piped translator entity. Example: 'ent 1234 translator:lsrequired'
+command-description-translator-addlang = Додає нову цільову мову до вказаного перекладача. Деталі див. у language:add.
+command-description-translator-rmlang = Видаляє цільову мову з указаного перекладача. Деталі див. у language:rm.
+command-description-translator-addrequired = Додає нову обов'язкову мову до вказаного перекладача. Приклад: 'ent 1234 translator:addrequired "TauCetiBasic"'
+command-description-translator-rmrequired = Видаляє обов'язкову мову з указаного перекладача. Приклад: 'ent 1234 translator:rmrequired "TauCetiBasic"'
+command-description-translator-lsspoken = Показує всі розмовні мови вказаного перекладача. Приклад: 'ent 1234 translator:lsspoken'
+command-description-translator-lsunderstood = Показує всі зрозумілі мови вказаного перекладача. Приклад: 'ent 1234 translator:lsunderstood'
+command-description-translator-lsrequired = Показує всі обов'язкові мови вказаного перекладача. Приклад: 'ent 1234 translator:lsrequired'
 
-command-language-error-this-will-not-work = This will not work.
-command-language-error-not-a-translator = Entity {$entity} is not a translator.
+command-language-error-this-will-not-work = Це не спрацює.
+command-language-error-not-a-translator = Сутність {$entity} не є перекладачем.

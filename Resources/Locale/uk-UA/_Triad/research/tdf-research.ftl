@@ -1,20 +1,20 @@
-research-discipline-tdf-weaponry = TDF Arsenal
-research-discipline-tdf-gear = TDF Gear
-research-discipline-tdf-equipment = TDF Equipment
-research-discipline-tdf-shipyard = TDF Heavy Industry
+research-discipline-tdf-weaponry = Арсенал TDF
+research-discipline-tdf-gear = Спорядження TDF
+research-discipline-tdf-equipment = Екіпірування TDF
+research-discipline-tdf-shipyard = Важка промисловість TDF
 
 # T1 TDF
-research-technology-tdf-guns = Standard Ballistics Production
-research-discipline-tdf-shipyard-tier1 = Early Shipyard Production
-research-technology-tdf-basic-equipment = Standard Protective Equipment
-research-technology-tdf-ammunition-light-grenade = Exotic Ammunition
+research-technology-tdf-guns = Стандартне виробництво балістики
+research-discipline-tdf-shipyard-tier1 = Раннє корабельне виробництво
+research-technology-tdf-basic-equipment = Стандартне захисне екіпірування
+research-technology-tdf-ammunition-light-grenade = Екзотичні боєприпаси
 
 # T2 TDF
-research-technology-tdf-eshield = Energy Shield Manufacturing
-research-discipline-tdf-shipyard-tier2 = Intermediate Shipyard Production
-research-technology-tdf-guns-advance = Advanced Ballistics Production
-research-technology-Tdf-advanced-equipment = Advanced Protective Equipment
+research-technology-tdf-eshield = Виробництво енергетичних щитів
+research-discipline-tdf-shipyard-tier2 = Середнє корабельне виробництво
+research-technology-tdf-guns-advance = Передове виробництво балістики
+research-technology-Tdf-advanced-equipment = Передове захисне екіпірування
 
 # T3 TDF
-research-discipline-tdf-shipyard-tier3 = Advanced Shipyard Production
-research-technology-tdf-specops-equipment = Spec-Ops Equipment
+research-discipline-tdf-shipyard-tier3 = Передове корабельне виробництво
+research-technology-tdf-specops-equipment = Екіпірування спецпризначенців

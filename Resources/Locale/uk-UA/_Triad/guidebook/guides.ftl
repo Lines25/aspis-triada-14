@@ -1,28 +1,28 @@
-guide-entry-shipyard-gondola = Gondola
-guide-entry-shipyard-behir = Behir
+guide-entry-shipyard-gondola = Гондола
+guide-entry-shipyard-behir = Бехір
 
-guide-entry-section1 = Out of Character Interactions
-guide-entry-section2 = In Character Interactions
-guide-entry-section3 = Roleplay Standards
-guide-entry-section4 = Escalation Guidelines
-guide-entry-section5 = Job Roles
-guide-entry-section6 = Mechanical Interactions
-guide-entry-section7 = Extreme/Erotic Interactions
+guide-entry-section1 = Позаігрова взаємодія
+guide-entry-section2 = Внутрішньоігрова взаємодія
+guide-entry-section3 = Стандарти рольової гри
+guide-entry-section4 = Настанови щодо ескалації
+guide-entry-section5 = Робочі ролі
+guide-entry-section6 = Механічна взаємодія
+guide-entry-section7 = Екстремальна/еротична взаємодія
 
-guide-entry-sector-law = Sector Law
-guide-entry-sector-law-contraband-list = Contraband List
-guide-entry-sector-law-citizen-rights = Citizen Rights
-guide-entry-sector-law-definitions = Definitions
+guide-entry-sector-law = Закон сектору
+guide-entry-sector-law-contraband-list = Список контрабанди
+guide-entry-sector-law-citizen-rights = Права громадян
+guide-entry-sector-law-definitions = Визначення
 
-guide-entry-sl-crime-list-100-series = 100 Series
-guide-entry-sl-crime-list-200-series = 200 Series
-guide-entry-sl-crime-list-300-series = 300 Series
-guide-entry-sl-crime-list-400-series = 400 Series
+guide-entry-sl-crime-list-100-series = Серія 100
+guide-entry-sl-crime-list-200-series = Серія 200
+guide-entry-sl-crime-list-300-series = Серія 300
+guide-entry-sl-crime-list-400-series = Серія 400
 
-guide-entry-tdf-sop = TDF Standard Operating Procedure
-guide-entry-tdf-sop-jurisdictional-authority = I. Jurisdictional Authority
-guide-entry-tdf-sop-smuggling = II. Smuggling
-guide-entry-tdf-sop-naval-engagements = III. Naval Engagements
-guide-entry-tdf-sop-arrest-procedure = IV. Arrest Procedure
-guide-entry-tdf-sop-coc = V. Chain of Command
-guide-entry-tdf-sop-command-authority = VI. Command Authority
+guide-entry-tdf-sop = Стандартна операційна процедура TDF
+guide-entry-tdf-sop-jurisdictional-authority = I. Юрисдикційні повноваження
+guide-entry-tdf-sop-smuggling = II. Контрабанда
+guide-entry-tdf-sop-naval-engagements = III. Морські бої
+guide-entry-tdf-sop-arrest-procedure = IV. Процедура арешту
+guide-entry-tdf-sop-coc = V. Ланцюг командування
+guide-entry-tdf-sop-command-authority = VI. Повноваження командування

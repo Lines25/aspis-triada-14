@@ -1,8 +1,8 @@
-reagent-name-avali-blood = diluted ammonia blood
-reagent-desc-avali-blood = Smells like piss.
+reagent-name-avali-blood = розбавлена аміачна кров
+reagent-desc-avali-blood = Пахне сечею.
 
-reagent-name-resomi-blood = diluted ammonia blood
-reagent-desc-resomi-blood = Smells like piss.
+reagent-name-resomi-blood = розбавлена аміачна кров
+reagent-desc-resomi-blood = Пахне сечею.
 
-reagent-name-dark-blood = dark blood
-reagent-desc-dark-blood = The blood from a creature of The Dark.
+reagent-name-dark-blood = темна кров
+reagent-desc-dark-blood = Кров істоти Темряви.

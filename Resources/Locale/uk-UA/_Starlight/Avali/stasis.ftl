@@ -1,10 +1,10 @@
-avali-stasis-entering = Entering Stasis
-avali-stasis-exiting = Exiting Stasis
+avali-stasis-entering = Вхід у стазис
+avali-stasis-exiting = Вихід зі стазису
 
 # Action names
-avali-stasis-action-enter-name = Enter Stasis
-avali-stasis-action-exit-name = Exit Stasis
+avali-stasis-action-enter-name = Увійти в стазис
+avali-stasis-action-exit-name = Вийти зі стазису
 
 # Action descriptions
-avali-stasis-action-enter-description = Enter a state of suspended animation, healing damage over time but preventing movement and most actions.
-avali-stasis-action-exit-description = Exit the state of suspended animation.
+avali-stasis-action-enter-description = Увійдіть у стан анабіозу: пошкодження лікуються з часом, але рух і більшість дій заборонені.
+avali-stasis-action-exit-description = Вийдіть зі стану анабіозу.

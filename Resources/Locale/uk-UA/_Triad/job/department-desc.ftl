@@ -1,2 +1,2 @@
-﻿department-TriadDefenseForce-description = Ensure the residents of the Triad sectors are safe and obey the law. Coordinate with the Overseer to ensure the safety of the TFA stations.
-department-Infrastructure-description = Operate the sector's power plants and heavy infrastructure, keeping the lights on for the Colonial Outposts.
+department-TriadDefenseForce-description = Забезпечуйте безпеку мешканців секторів Тріади та дотримання закону. Координуйтеся з Наглядачем для безпеки станцій TFA.
+department-Infrastructure-description = Керуйте електростанціями й важкою інфраструктурою сектору, підтримуючи світло для колоніальних форпостів.

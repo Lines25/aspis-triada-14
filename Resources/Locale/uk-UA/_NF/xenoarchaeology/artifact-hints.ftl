@@ -1,3 +1,3 @@
-artifact-effect-hint-reclaimer = Matter repurposing
-artifact-effect-hint-petting = Reciprocal affection
-artifact-effect-hint-mop = Fluid absorbancy
+artifact-effect-hint-reclaimer = Переробка матерії
+artifact-effect-hint-petting = Взаємна прихильність
+artifact-effect-hint-mop = Поглинання рідини

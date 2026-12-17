@@ -1,11 +1,11 @@
-advertisement-mailvend-1 = Speso for your thoughts? Why not?
-advertisement-mailvend-2 = Envelopes! Paper! Pens!
-advertisement-mailvend-3 = When's the last time you wrote home?
-advertisement-mailvend-4 = Who needs telecomms? Writing is in!
-advertisement-mailvend-5 = Remember, stamps are free!
-advertisement-mailvend-6 = Got a penpal? Why not make one?
+advertisement-mailvend-1 = Спесо за ваші думки? Чому б ні?
+advertisement-mailvend-2 = Конверти! Папір! Ручки!
+advertisement-mailvend-3 = Коли ви востаннє писали додому?
+advertisement-mailvend-4 = Кому потрібні телекоми? Писати знову в моді!
+advertisement-mailvend-5 = Пам'ятайте, марки безкоштовні!
+advertisement-mailvend-6 = Є друг по листуванню? Чому б не завести ще одного?
 
-goodbye-mailvend-1 = Happy writing!
-goodbye-mailvend-2 = Dot your I's and cross your T's!
-goodbye-mailvend-3 = Remember, penmanship matters!
-goodbye-mailvend-4 = Don't forget to write!
+goodbye-mailvend-1 = Щасливого письма!
+goodbye-mailvend-2 = Ставте крапки та перекладини!
+goodbye-mailvend-3 = Пам'ятайте, почерк важливий!
+goodbye-mailvend-4 = Не забудьте написати!

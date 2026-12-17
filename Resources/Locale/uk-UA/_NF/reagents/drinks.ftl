@@ -1,1 +1,1 @@
-drinks-effect-nf-wassail = You feel relaxed and festive.
+drinks-effect-nf-wassail = Ви відчуваєте розслабленість і святковий настрій.

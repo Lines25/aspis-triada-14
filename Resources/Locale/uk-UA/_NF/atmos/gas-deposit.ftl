@@ -1,14 +1,14 @@
-gas-deposit-drill-no-resources = Nothing to extract here!
-gas-deposit-drill-system-examined = The extractor is set to [color={$statusColor}]{PRESSURE($pressure)}[/color].
-gas-deposit-drill-system-examined-amount = The extractor reports {
+gas-deposit-drill-no-resources = Тут нічого видобувати!
+gas-deposit-drill-system-examined = Екстрактор налаштовано на [color={$statusColor}]{PRESSURE($pressure)}[/color].
+gas-deposit-drill-system-examined-amount = Екстрактор повідомляє, що залишилося {
     $value ->
-        [0] [color={$statusColor}]barely anything[/color] left.
-        *[other] roughly [color={$statusColor}]{GASQUANTITY($value)}[/color] left.
+        [0] [color={$statusColor}]майже нічого[/color].
+        *[other] приблизно [color={$statusColor}]{GASQUANTITY($value)}[/color].
     }
-gas-deposit-drill-system-examined-yield = The extractor reports that [color={$statusColor}]{NATURALFIXED($yield, 1)}%[/color]{
+gas-deposit-drill-system-examined-yield = Екстрактор повідомляє, що залишилося [color={$statusColor}]{NATURALFIXED($yield, 1)}%[/color]{
     $hitMinimum ->
-        [false] yield remains.
-        *[other] yield remains, and deep reserves have been reached.
+        [false] ресурсу.
+        *[other] ресурсу, і глибокі поклади досягнуто.
     }
 
-gas-deposit-extraction-rate = extraction rate
+gas-deposit-extraction-rate = швидкість видобутку

@@ -1,44 +1,44 @@
 # Safety Deposit Box Console UI
-safety-deposit-console-title = Safety Deposit Box Console
-safety-deposit-console-header = Safety Deposit Box Management
-safety-deposit-console-purchase-section = Purchase New Box
-safety-deposit-console-bank-payment-note = Cost will be deducted from your bank account.
-safety-deposit-console-purchase-button = {$name} - ${$cost}
-safety-deposit-console-available-boxes = Available Boxes
-safety-deposit-console-click-to-inspect = Click a box to inspect
-safety-deposit-console-select-a-box = Select a Box
-safety-deposit-console-select-to-view = Choose a box from the left to view details
-safety-deposit-console-no-description = No description available
-safety-deposit-console-price-label = Price:
-safety-deposit-console-your-balance = Your Balance:
-safety-deposit-console-after-purchase = After Purchase:
-safety-deposit-console-insufficient-funds = Insufficient funds
-safety-deposit-console-buy-button = Buy Box
-safety-deposit-console-buy-button-with-price = Buy for {$cost}
-safety-deposit-console-buy-button-limit = Reached box limit
-safety-deposit-console-box-details = Box Details
-safety-deposit-console-deposit-section = Deposit Box
-safety-deposit-console-box-in-slot = Box {$id} in slot
-safety-deposit-console-no-box-in-slot = No box in slot
-safety-deposit-console-deposit-button = Deposit Box
-safety-deposit-console-withdraw-button = Withdraw
-safety-deposit-console-reclaim-button = Reclaim
-safety-deposit-console-remove-button = Remove
-safety-deposit-console-remove-confirmation = Click again to confirm
-safety-deposit-console-owned-boxes = Your Safety Deposit Boxes:
-safety-deposit-console-no-boxes = You don't own any safety deposit boxes yet.
-safety-deposit-console-box-id = Box ID: {$id}... - {$status}
-safety-deposit-console-box-id-short = Box ID: {$id}...
-safety-deposit-console-box-deposited = Stored
-safety-deposit-console-box-not-deposited = Not Stored
-safety-deposit-console-box-in-world = In World
-safety-deposit-console-box-lost = Lost
+safety-deposit-console-title = Консоль сейфових скриньок
+safety-deposit-console-header = Керування сейфовими скриньками
+safety-deposit-console-purchase-section = Купити нову скриньку
+safety-deposit-console-bank-payment-note = Вартість буде списано з вашого банківського рахунку.
+safety-deposit-console-purchase-button = {$name} — ${$cost}
+safety-deposit-console-available-boxes = Доступні скриньки
+safety-deposit-console-click-to-inspect = Натисніть на скриньку, щоб оглянути
+safety-deposit-console-select-a-box = Виберіть скриньку
+safety-deposit-console-select-to-view = Виберіть скриньку ліворуч, щоб побачити деталі
+safety-deposit-console-no-description = Опис недоступний
+safety-deposit-console-price-label = Ціна:
+safety-deposit-console-your-balance = Ваш баланс:
+safety-deposit-console-after-purchase = Після покупки:
+safety-deposit-console-insufficient-funds = Недостатньо коштів
+safety-deposit-console-buy-button = Купити скриньку
+safety-deposit-console-buy-button-with-price = Купити за {$cost}
+safety-deposit-console-buy-button-limit = Досягнуто ліміту скриньок
+safety-deposit-console-box-details = Деталі скриньки
+safety-deposit-console-deposit-section = Покласти скриньку
+safety-deposit-console-box-in-slot = Скринька {$id} у слоті
+safety-deposit-console-no-box-in-slot = У слоті немає скриньки
+safety-deposit-console-deposit-button = Покласти скриньку
+safety-deposit-console-withdraw-button = Забрати
+safety-deposit-console-reclaim-button = Повернути
+safety-deposit-console-remove-button = Видалити
+safety-deposit-console-remove-confirmation = Натисніть ще раз для підтвердження
+safety-deposit-console-owned-boxes = Ваші сейфові скриньки:
+safety-deposit-console-no-boxes = Ви ще не маєте сейфових скриньок.
+safety-deposit-console-box-id = ID скриньки: {$id}... — {$status}
+safety-deposit-console-box-id-short = ID скриньки: {$id}...
+safety-deposit-console-box-deposited = Збережено
+safety-deposit-console-box-not-deposited = Не збережено
+safety-deposit-console-box-in-world = У світі
+safety-deposit-console-box-lost = Втрачено
 
 # Safety Deposit Box Entity
-safety-deposit-box-boxSlot = Box Slot
-safety-deposit-console-boxSlot = Box Slot
+safety-deposit-box-boxSlot = Слот скриньки
+safety-deposit-console-boxSlot = Слот скриньки
 
 # Examine text
-safety-deposit-stored-examine = [color=gray]This item has a signature on it that indicates that it was at one point stowed in a deposit box.[/color]
-safety-deposit-box-examine-id = [color=cyan]Box ID:[/color] {$id}...
-safety-deposit-box-examine-owner = [color=yellow]Owner:[/color] {$owner}
+safety-deposit-stored-examine = [color=gray]На цьому предметі є підпис, що вказує: колись його зберігали в сейфовій скриньці.[/color]
+safety-deposit-box-examine-id = [color=cyan]ID скриньки:[/color] {$id}...
+safety-deposit-box-examine-owner = [color=yellow]Власник:[/color] {$owner}

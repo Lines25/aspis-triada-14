@@ -1,20 +1,20 @@
-language-TerraSlavic-name = Terra Slavic
-chat-language-TerraSlavic-name = Terra Slavic
+language-TerraSlavic-name = Терра-слов'янська
+chat-language-TerraSlavic-name = Терра-слов'янська
 language-TerraSlavic-description =
-    A long split dialect of Sol Common, sounding like a mixture of Russian and Mandarin Chinese.
-    Over the years, it has turned into the language of many Sol residents and space drifters.
-    To an outsider it sounds similar, but compared to Sol Common it sounds like gibberish.
+    Давно розділений діалект спільної солярної, що звучить як суміш російської та мандаринської китайської.
+    З роками вона стала мовою багатьох мешканців Сола й космічних бродяг.
+    Сторонньому вона здається схожою, але порівняно зі спільною солярною звучить як тарабарщина.
 
-language-Tau-name = Tau
-chat-language-Tau-name = Tau
+language-Tau-name = Тау
+chat-language-Tau-name = Тау
 language-Tau-description =
-    A language spoken across the Tau System, hence the name.
-    Most notably, it is the official language of the Imperial Coalition of Tau; spoken by nearly all people in Coalition territories.
-    It is notoriously difficult to learn for outsiders due to its lack of tone and untraditional vowel system.
+    Мова, поширена в системі Тау, звідси й назва.
+    Зокрема, це офіційна мова Імперської коаліції Тау; нею говорять майже всі люди на територіях коаліції.
+    Її відомо важко вивчити стороннім через відсутність тону й нетрадиційну систему голосних.
 
-language-Triadian-name = Triadian
-chat-language-Triadian-name = Triadian
+language-Triadian-name = Тріадська
+chat-language-Triadian-name = Тріадська
 language-Triadian-description =
-    Due to the overwhelming amount of Tau speakers in the Triad Sector, the language was proposed in 2814 by CDF higher-ups to make information breaches by the Coalition less effective.
-    Phonetically, it sounds similar to Tau; but is almost incomprehensible to Tau speakers because of its extremely different structure. Very few words between Triadian and Tau are mutually shared.
-    Nowadays, it is one of the official languages of the Triad Sector, spoken by the Triad Sector Government, TFA officials, and the TDF.
+    Через велику кількість носіїв тау в секторі Тріада мову запропонувало 2814 року вище керівництво CDF, щоб зменшити ефективність витоків інформації з боку коаліції.
+    Фонетично вона схожа на тау, але майже незрозуміла носіям тау через надзвичайно відмінну структуру. Дуже мало слів спільні для тріадської й тау.
+    Нині це одна з офіційних мов сектору Тріада, нею говорять уряд сектору, представники TFA й TDF.

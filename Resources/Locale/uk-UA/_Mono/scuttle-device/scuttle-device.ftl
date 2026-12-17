@@ -1,11 +1,11 @@
-scuttle-device-disarm-warning = You start fiddling with wires and knobs in order to disarm the device.. This may take a while.
-scuttle-device-arm-warning = You hold the arming trigger active.
+scuttle-device-disarm-warning = Ви починаєте вовтузитися з дротами та ручками, щоб знешкодити пристрій... Це може тривати довго.
+scuttle-device-arm-warning = Ви тримаєте активним пусковий механізм.
 
-scuttle-device-verb-disarm = Disarm
-scuttle-device-verb-arm = Arm
+scuttle-device-verb-disarm = Знешкодити
+scuttle-device-verb-arm = Активувати
 
-scuttle-device-announcement-sender = Antimatter Annihilation Assembly
-scuttle-device-announcement-armed = The self-destruct mechanism of {$location} has been engaged. {$time} seconds until detonation. If this was made in error, the mechanism may still be disarmed.
-scuttle-device-announcement-unarmed = The self-destruct mechanism of {$location} has been disengaged.
+scuttle-device-announcement-sender = Збірка антиматерійного знищення
+scuttle-device-announcement-armed = Механізм самознищення {$location} активовано. {$time} секунд до детонації. Якщо це сталося помилково, механізм ще можна знешкодити.
+scuttle-device-announcement-unarmed = Механізм самознищення {$location} знешкоджено.
 
-scuttle-device-razor-announcement-sender = Atomizer Assembly
+scuttle-device-razor-announcement-sender = Збірка атомізатора

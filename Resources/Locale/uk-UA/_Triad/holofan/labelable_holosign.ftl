@@ -1,3 +1,3 @@
-holoprojector-label-header = Holoprojector Label
-holoprojector-label-description-label = Description:
-holoprojector-label-consent-hidden = This area has been marked as explicit. The description is hidden due to your consent settings.
+holoprojector-label-header = Мітка голопроектора
+holoprojector-label-description-label = Опис:
+holoprojector-label-consent-hidden = Цю зону позначено як відверту. Опис приховано згідно з вашими налаштуваннями згоди.

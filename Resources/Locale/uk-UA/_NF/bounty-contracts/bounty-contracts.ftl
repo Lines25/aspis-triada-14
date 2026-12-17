@@ -1,65 +1,64 @@
 # General stuff
 bounty-contracts-author = {$name} ({$job})
 bounty-contracts-author-no-job = {$name}
-bounty-contracts-unknown-author-name = Unknown
-bounty-contracts-unknown-author-job = Unknown
+bounty-contracts-unknown-author-name = Невідомо
+bounty-contracts-unknown-author-job = Невідомо
 
 # Categories
-bounty-contracts-category-criminal = Wanted Criminal
-bounty-contracts-category-vacancy = Job Vacancy
-bounty-contracts-category-construction = Construction
-bounty-contracts-category-service = Service
-bounty-contracts-category-other = Other
+bounty-contracts-category-criminal = Розшукуваний злочинець
+bounty-contracts-category-vacancy = Вакансія
+bounty-contracts-category-construction = Будівництво
+bounty-contracts-category-service = Обслуговування
+bounty-contracts-category-other = Інше
 
 # Cartridge
-bounty-contracts-program-name = Bounty Contracts
+bounty-contracts-program-name = Контракти на винагороду
 
 ## PDA/Radio Announcements
-bounty-contracts-announcement-radio-name = Bounty Contracts Service
-bounty-contracts-announcement-pda-name = Bounty placed
+bounty-contracts-announcement-radio-name = Служба контрактів на винагороду
+bounty-contracts-announcement-pda-name = Розміщено винагороду
 
-bounty-contracts-announcement-generic-create = New contract placed for {$target}. Reward: {$reward}.
-bounty-contracts-announcement-criminal-create = New criminal bounty placed on {$target}. Reward: {$reward}.
-bounty-contracts-announcement-vacancy-create = New job vacancy posted for {$target}. Reward: {$reward}.
-bounty-contracts-announcement-construction-create = New construction contract placed for {$target}. Reward: {$reward}.
-bounty-contracts-announcement-service-create = New service contract placed for {$target}. Reward: {$reward}.
+bounty-contracts-announcement-generic-create = Розміщено новий контракт на {$target}. Винагорода: {$reward}.
+bounty-contracts-announcement-criminal-create = Розміщено нову кримінальну винагороду за {$target}. Винагорода: {$reward}.
+bounty-contracts-announcement-vacancy-create = Опубліковано нову вакансію для {$target}. Винагорода: {$reward}.
+bounty-contracts-announcement-construction-create = Розміщено новий будівельний контракт на {$target}. Винагорода: {$reward}.
+bounty-contracts-announcement-service-create = Розміщено новий сервісний контракт на {$target}. Винагорода: {$reward}.
 
 ## Contract collection names
-bounty-contract-collection-name-command = Command
-bounty-contract-collection-name-public = Public
+bounty-contract-collection-name-command = Командування
+bounty-contract-collection-name-public = Публічні
 
 ## UI - List contracts
-bounty-contracts-ui-list-no-contracts = No contracts posted yet...
-bounty-contracts-ui-list-no-description = No additional description provided...
-bounty-contracts-ui-list-create = New Contract
-bounty-contracts-ui-list-refresh = Refresh
-bounty-contracts-ui-list-category = Category: {$category}
-bounty-contracts-ui-list-vessel = Vessel: {$vessel}
-bounty-contracts-ui-list-author = Posted by: {$author}
-bounty-contracts-ui-list-unknown-author = Unknown
-bounty-contracts-ui-list-remove = Remove
-bounty-contracts-ui-list-loading = Loading...
+bounty-contracts-ui-list-no-contracts = Контрактів ще немає...
+bounty-contracts-ui-list-no-description = Додатковий опис не вказано...
+bounty-contracts-ui-list-create = Новий контракт
+bounty-contracts-ui-list-refresh = Оновити
+bounty-contracts-ui-list-category = Категорія: {$category}
+bounty-contracts-ui-list-vessel = Судно: {$vessel}
+bounty-contracts-ui-list-author = Розмістив: {$author}
+bounty-contracts-ui-list-unknown-author = Невідомо
+bounty-contracts-ui-list-remove = Видалити
+bounty-contracts-ui-list-loading = Завантаження...
 
 ## UI - Create contract
-bounty-contracts-ui-create-category = Category:{" "}
-bounty-contracts-ui-create-name = Name:{" "}
-bounty-contracts-ui-create-custom = Custom
-bounty-contracts-ui-create-name-placeholder = Bounty name...
-bounty-contracts-ui-create-dna = DNA:{" "}
-bounty-contracts-ui-create-vessel = Vessel:{" "}
-bounty-contracts-ui-create-vessel-unknown  = Unknown
-bounty-contracts-ui-create-vessel-placeholder = Vessel name...
-bounty-contracts-ui-create-reward = Reward:{" "}
+bounty-contracts-ui-create-category = Категорія:{" "}
+bounty-contracts-ui-create-name = Назва:{" "}
+bounty-contracts-ui-create-custom = Власна
+bounty-contracts-ui-create-name-placeholder = Назва винагороди...
+bounty-contracts-ui-create-dna = ДНК:{" "}
+bounty-contracts-ui-create-vessel = Судно:{" "}
+bounty-contracts-ui-create-vessel-unknown  = Невідомо
+bounty-contracts-ui-create-vessel-placeholder = Назва судна...
+bounty-contracts-ui-create-reward = Винагорода:{" "}
 bounty-contracts-ui-create-reward-currency = $
-bounty-contracts-ui-create-description = Description:
-bounty-contracts-ui-create-description-placeholder = Additional details...
-bounty-contracts-ui-create-button-cancel = Cancel
-bounty-contracts-ui-create-button-create = Create
-bounty-contracts-ui-create-error-invalid-price = Error: Invalid price!
-bounty-contracts-ui-create-error-no-name = Error: Invalid bounty name!
-bounty-contracts-ui-create-error-name-too-long = Error: Name too long!
-bounty-contracts-ui-create-error-vessel-too-long = Error: Vessel too long!
-bounty-contracts-ui-create-error-description-too-long = Error: Description too long!
-bounty-contracts-ui-create-ready = Your contract is ready to be published!
-
+bounty-contracts-ui-create-description = Опис:
+bounty-contracts-ui-create-description-placeholder = Додаткові деталі...
+bounty-contracts-ui-create-button-cancel = Скасувати
+bounty-contracts-ui-create-button-create = Створити
+bounty-contracts-ui-create-error-invalid-price = Помилка: недійсна ціна!
+bounty-contracts-ui-create-error-no-name = Помилка: недійсна назва винагороди!
+bounty-contracts-ui-create-error-name-too-long = Помилка: назва занадто довга!
+bounty-contracts-ui-create-error-vessel-too-long = Помилка: назва судна занадто довга!
+bounty-contracts-ui-create-error-description-too-long = Помилка: опис занадто довгий!
+bounty-contracts-ui-create-ready = Ваш контракт готовий до публікації!
 

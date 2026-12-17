@@ -1,2 +1,2 @@
-tool-quality-nanite-applicator-name = Nanite Applicator
-tool-quality-applicating-name = Nanite Applicating
+tool-quality-nanite-applicator-name = Аплікатор нанітів
+tool-quality-applicating-name = Нанесення нанітів

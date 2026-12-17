@@ -1,1 +1,1 @@
-bluespace-cargo-event-announcement = An error in bluespace shipping telemetry has caused random crates to teleport into the sector.
+bluespace-cargo-event-announcement = Помилка в телеметрії блюспейс-доставки спричинила телепортацію випадкових ящиків у сектор.

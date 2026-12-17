@@ -1,2 +1,2 @@
-uplink-magnum-extremeapbox-ammo-name = Ammunition box (.45 magnum Extreme AP)
-uplink-magnum-extremeapbox-ammo-desc = Expensive Bullets to handle the toughest of foes, prohibitively expensive.
+uplink-magnum-extremeapbox-ammo-name = Коробка набоїв (.45 магнум Extreme AP)
+uplink-magnum-extremeapbox-ammo-desc = Дорогі набої для найміцніших ворогів, надзвичайно дорогі.

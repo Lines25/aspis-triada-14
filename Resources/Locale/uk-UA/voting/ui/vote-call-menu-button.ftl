@@ -1,2 +1,2 @@
 # Button text in lobby/escape menu
-ui-vote-menu-button = Викликати голосування
+ui-vote-menu-button = Голосування

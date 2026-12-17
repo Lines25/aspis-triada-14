@@ -1,3 +1,3 @@
-research-technology-specialized-armored-hardsuits = Specialized Armored Hardsuits
-research-technology-merc-armement-advanced-high-tech = Advanced High-Tech Armement
-research-technology-merc-armement-high-end = High End Armement
+research-technology-specialized-armored-hardsuits = Спеціалізовані броньовані жорсткі скафандри
+research-technology-merc-armement-advanced-high-tech = Передове високотехнологічне озброєння
+research-technology-merc-armement-high-end = Висококласне озброєння

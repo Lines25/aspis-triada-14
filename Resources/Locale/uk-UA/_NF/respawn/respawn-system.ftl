@@ -1,19 +1,19 @@
 ## UI
-ghost-respawn-rules-window-title = Ghost Respawn Rules
-ghost-respawn-rules-window-confirm-button = I understand, respawn me
-ghost-gui-respawn-button-denied = Respawn ({$time}s)
-ghost-gui-respawn-button-allowed = Respawn
-ghost-respawn-rules-window-rules = Respawning follows a New Life Rule:
-    Characters who die and return via spawning into the round
-    are to act as a freshly joined participant to the round,
-    and as a seperate entity to their previous self.
-    Do not seek revenge or act on information related to your previous character's death,
-    such as returning for your previous life’s items
-    or to the location of your death.
-    The exception to this is 'cryocycling' to fix bugs or cloning issues
-    to reset your body.
-    Review the rules for more info.
+ghost-respawn-rules-window-title = Правила відродження привидом
+ghost-respawn-rules-window-confirm-button = Я розумію, відродити мене
+ghost-gui-respawn-button-denied = Відродитися ({$time}с)
+ghost-gui-respawn-button-allowed = Відродитися
+ghost-respawn-rules-window-rules = Відродження дотримується правила нового життя:
+    Персонажі, що померли й повернулися в раунд через відродження,
+    мають діяти як новий учасник раунду
+    і як окрема сутність від свого попереднього «я».
+    Не мстіть і не дійте за інформацією, пов'язаною зі смертю вашого попереднього персонажа,
+    наприклад, не повертайтеся по речі попереднього життя
+    або на місце своєї смерті.
+    Виняток — «кріоциклування» для виправлення помилок або проблем із клонуванням,
+    щоб скинути тіло.
+    Перегляньте правила для докладнішої інформації.
 ## COMMMANDS
-ghost-respawn-command-desc = Respawns you if you're an eligible ghost.
-ghost-respawn-not-a-ghost = You're not currently ghosted.
-ghost-respawn-ineligible = You're not currently eligible
+ghost-respawn-command-desc = Відроджує вас, якщо ви привид, що відповідає вимогам.
+ghost-respawn-not-a-ghost = Ви зараз не є привидом.
+ghost-respawn-ineligible = Ви зараз не маєте права.

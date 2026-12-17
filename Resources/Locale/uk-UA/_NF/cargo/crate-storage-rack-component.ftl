@@ -1,5 +1,5 @@
 crate-storage-rack-examine = { $count ->
-    [0] The rack is empty.
-    [1] The rack contains {$count} item:
-    *[others] The rack contains {$count} items:
+    [0] Стелаж порожній.
+    [1] На стелажі {$count} предмет:
+    *[others] На стелажі {$count} предметів:
 }

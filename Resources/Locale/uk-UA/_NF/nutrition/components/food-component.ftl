@@ -1,14 +1,14 @@
 ### Interaction Messages
 
-wipe-face = You wiped your face with the {$food}.
+wipe-face = Ви витерли обличчя {$food}.
 
 ## System
 
-food-system-you-cannot-wipe = You can't use this right now!
-food-system-you-cannot-wipe-other = They can't use this right now!
+food-system-you-cannot-wipe = Зараз це не можна використати!
+food-system-you-cannot-wipe-other = Вони зараз не можуть це використати!
 
-food-system-verb-wipe = Wipe Face
+food-system-verb-wipe = Витерти обличчя
 
-food-system-wipe = {CAPITALIZE(THE($user))} is trying to wipe your face.
-food-system-wipe-success = {CAPITALIZE(THE($user))} wiped your face.
-food-system-wipe-success-user = You wiped {THE($target)}'s face.
+food-system-wipe = {CAPITALIZE(THE($user))} намагається витерти ваше обличчя.
+food-system-wipe-success = {CAPITALIZE(THE($user))} витер ваше обличчя.
+food-system-wipe-success-user = Ви витерли обличчя {THE($target)}.

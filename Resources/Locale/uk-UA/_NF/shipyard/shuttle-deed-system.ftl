@@ -1,1 +1,1 @@
-shuttle-deed-examine-text = It contains the ship deed for [color=yellow]{ $shipname }[/color].
+shuttle-deed-examine-text = Тут міститься право власності на судно [color=yellow]{ $shipname }[/color].

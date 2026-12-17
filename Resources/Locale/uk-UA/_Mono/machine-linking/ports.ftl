@@ -1,10 +1,10 @@
 # sink
-signal-port-name-lathe-pause = Pause
-signal-port-description-lathe-pause = Makes the lathe not continue going along its queue.
+signal-port-name-lathe-pause = Пауза
+signal-port-description-lathe-pause = Не дає верстату продовжувати роботу в черзі.
 
-signal-port-name-lathe-resume = Resume
-signal-port-description-lathe-resume = Makes the lathe resume its queue.
+signal-port-name-lathe-resume = Продовжити
+signal-port-description-lathe-resume = Змушує верстат продовжити чергу.
 
 # source
-signal-port-name-lathe-produced = Produced
-signal-port-description-lathe-produced = This port is invoked when the lathe produces an item.
+signal-port-name-lathe-produced = Виготовлено
+signal-port-description-lathe-produced = Цей порт активується, коли верстат виготовляє предмет.

@@ -1,47 +1,47 @@
 ## UI
-adventure-list-start = [color=gold]Andromeda Central Bank[/color]
-adventure-list-profit = made a total profit of [color=#d19e5e]{$amount}[/color].
-adventure-list-loss = lost a total of [color=#659cc9]{$amount}[/color].
+adventure-list-start = [color=gold]Центральний банк Андромеди[/color]
+adventure-list-profit = отримав загальний прибуток [color=#d19e5e]{$amount}[/color].
+adventure-list-loss = втратив загалом [color=#659cc9]{$amount}[/color].
 
-adventure-webhook-list-start = Andromeda Central Bank
-adventure-webhook-list-high = This Shift's Top Earners:
-adventure-webhook-list-low = This Shift's Biggest Spenders:
-adventure-webhook-list-no-entries = No entries found.
-adventure-webhook-top-profit = made a total profit of {$amount}.
-adventure-webhook-top-loss = lost a total of {$amount}.
+adventure-webhook-list-start = Центральний банк Андромеди
+adventure-webhook-list-high = Найбільші заробітки цієї зміни:
+adventure-webhook-list-low = Найбільші витрати цієї зміни:
+adventure-webhook-list-no-entries = Записів не знайдено.
+adventure-webhook-top-profit = отримав загальний прибуток {$amount}.
+adventure-webhook-top-loss = втратив загалом {$amount}.
 
-adventure-webhook-ledger-start = Ledger Summary
+adventure-webhook-ledger-start = Підсумок книги обліку
 
 adventure-webhook-footer =
-    Server: {$serverName}
-    Round: #{$roundId}
+    Сервер: {$serverName}
+    Раунд: #{$roundId}
 
-nf-adventure-title = Adventure
-nf-adventure-description = Join a ship crew or buy your own and explore, research, salvage, or haul your way to riches!
+nf-adventure-title = Пригода
+nf-adventure-description = Приєднайтеся до екіпажу корабля або купіть власний і досліджуйте, займайтеся наукою, утилізацією чи перевезеннями до багатства!
 
-nf-pirate-title = Arms Race
-nf-pirate-description = The PDV threatens TSF expansion into the sector. A tense cold war between the TSF and USSP also takes place.
+nf-pirate-title = Гонка озброєнь
+nf-pirate-description = PDV загрожує експансії TSF у сектор. Також точиться напружена холодна війна між TSF і USSP.
 
-currency = Credits
+currency = Кредити
 
 shipyard-rules-default1 =
-    Thank you for your interest in TSF Security Forces.
-    By purchasing a Security vessel, you agree to enforce Space Law
-    as found at https://frontierstation.wiki.gg/wiki/Space_Law
+    Дякуємо за інтерес до Сил безпеки TSF.
+    Купуючи корабель безпеки, ви погоджуєтеся забезпечувати Космічний закон
+    за адресою https://frontierstation.wiki.gg/wiki/Space_Law
 shipyard-rules-default2 =
-    Any actions performed by you or you crew that violate Space Law
-    can and will result in administrative action.
-    Glory to the TSF Security Forces!
+    Будь-які дії, вчинені вами або вашим екіпажем, що порушують Космічний закон,
+    можуть і будуть призводити до адміністративних заходів.
+    Слава Силам безпеки TSF!
 
-shuttle-ftl-recharge = FTL drives still spooling down!
-shuttle-ftl-too-many = Too many shuttles already on expedition!
+shuttle-ftl-recharge = Двигуни FTL ще розкручуються!
+shuttle-ftl-too-many = Уже забагато шатлів в експедиції!
 
-changelog-tab-title-Upstream = Upstream Changelog
-multiauth-already-connected = Already connected to Monolith Official servers.
+changelog-tab-title-Upstream = Журнал змін Upstream
+multiauth-already-connected = Уже під'єднано до офіційних серверів Monolith.
 
-public-transit-shuttle-name = Bus
-public-transit-departure = Now departing for {$destination}. Estimated travel time: {$flytime} seconds.
-public-transit-arrival = Thank you for choosing the TTA. Next transfer to {$destination} departs in {$waittime} seconds.
-public-transit-departure-warning = Departing for {$destination} in {$time} seconds. Please board now.
-public-transit-skipped = Service interruption: no berth available at {$destination}. Skipping to {$next}.
-public-transit-instant = Arrived at {$destination}. Next destination in {$waittime} seconds.
+public-transit-shuttle-name = Автобус
+public-transit-departure = Вирушаємо до {$destination}. Орієнтовний час у дорозі: {$flytime} секунд.
+public-transit-arrival = Дякуємо, що обрали TTA. Наступне відправлення до {$destination} через {$waittime} секунд.
+public-transit-departure-warning = Відправлення до {$destination} через {$time} секунд. Будь ласка, заходьте.
+public-transit-skipped = Перерва обслуговування: немає вільного причалу в {$destination}. Пропускаємо до {$next}.
+public-transit-instant = Прибуття до {$destination}. Наступний пункт через {$waittime} секунд.

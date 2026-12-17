@@ -1,104 +1,104 @@
 ## UI
-shipyard-console-invalid-vessel = Cannot purchase vessel:
-shipyard-console-menu-title = Shipyard Menu
-shipyard-console-menu-listing-free = Free
-shipyard-console-menu-listing-voucher = Voucher
-shipyard-console-docking = {$owner} shuttle {$vessel} en route.
-shipyard-console-leaving = {$owner} shuttle {$vessel} sold by {$player}.
-shipyard-console-docking-secret = Unregistered vessel detected entering your sector.
-shipyard-console-leaving-secret = Unregistered vessel detected leaving your sector.
-shipyard-commands-purchase-desc = Spawns and FTL docks a specified shuttle from a grid file.
-shipyard-console-no-idcard = No ID card present.
-shipyard-console-already-deeded = ID card already has a Deed.
-shipyard-console-invalid-station = Not a valid station.
-shipyard-console-no-bank = No bank account found.
-shipyard-console-no-deed = No ship deed found.
-shipyard-console-sale-reqs = Ship must be docked and all crew disembarked.
-shipyard-console-sale-not-docked = Ship must be docked.
-shipyard-console-sale-organic-aboard = All crew must disembark. {$name} is still aboard.
+shipyard-console-invalid-vessel = Неможливо купити судно:
+shipyard-console-menu-title = Меню корабелень
+shipyard-console-menu-listing-free = Безкоштовно
+shipyard-console-menu-listing-voucher = Ваучер
+shipyard-console-docking = Шатл {$vessel} власника {$owner} у дорозі.
+shipyard-console-leaving = Шатл {$vessel} власника {$owner} продано гравцем {$player}.
+shipyard-console-docking-secret = Виявлено незареєстроване судно, що входить у ваш сектор.
+shipyard-console-leaving-secret = Виявлено незареєстроване судно, що залишає ваш сектор.
+shipyard-commands-purchase-desc = Створює і докове FTL-шатл із файлу сітки.
+shipyard-console-no-idcard = Картки ID немає.
+shipyard-console-already-deeded = Картка ID уже має право власності.
+shipyard-console-invalid-station = Недійсна станція.
+shipyard-console-no-bank = Банківського рахунку не знайдено.
+shipyard-console-no-deed = Право власності на судно не знайдено.
+shipyard-console-sale-reqs = Судно має бути пристиковане, а весь екіпаж — зійти на берег.
+shipyard-console-sale-not-docked = Судно має бути пристиковане.
+shipyard-console-sale-organic-aboard = Увесь екіпаж має зійти на берег. {$name} все ще на борту.
 # This error message is bad, but if it happens, something awful's happened.
-shipyard-console-sale-invalid-ship = Ship is invalid and cannot be sold.
-shipyard-console-sale-unknown-reason = Ship cannot be sold: {reason}
-shipyard-console-deed-label = Registered Ship:
-shipyard-console-appraisal-label = Shuttle Resale Value:{" "}
-shipyard-console-no-voucher-redemptions = All voucher redemptions have been used.
-shipyard-console-invalid-voucher-type = This voucher cannot be used at this console.
-shipyard-console-denied = You cannot purchase this ship at this time.
-shipyard-console-limited = There are too many active shuttles of this type, try again later!
+shipyard-console-sale-invalid-ship = Судно недійсне і його не можна продати.
+shipyard-console-sale-unknown-reason = Судно не можна продати: {reason}
+shipyard-console-deed-label = Зареєстроване судно:
+shipyard-console-appraisal-label = Вартість перепродажу шатла:{" "}
+shipyard-console-no-voucher-redemptions = Усі погашення ваучерів використано.
+shipyard-console-invalid-voucher-type = Цей ваучер не можна використати в цій консолі.
+shipyard-console-denied = Ви не можете купити це судно зараз.
+shipyard-console-limited = Забагато активних шатлів цього типу, спробуйте пізніше!
 
-shipyard-console-contraband-onboard = Smuggled contraband detected onboard.
-shipyard-console-station-resources = Vital station resources detected onboard.
-shipyard-console-dangerous-materials = Dangerous materials detected onboard.
-shipyard-console-fallback-prevent-sale = YML-class bugs detected onboard. Please file a bug report when possible.
+shipyard-console-contraband-onboard = Виявлено контрабанду на борту.
+shipyard-console-station-resources = Виявлено критичні ресурси станції на борту.
+shipyard-console-dangerous-materials = Виявлено небезпечні матеріали на борту.
+shipyard-console-fallback-prevent-sale = Виявлено помилки класу YML на борту. Будь ласка, подайте звіт про помилку, коли це можливо.
 
-shipyard-console-menu-size-label = Size:{" "}
-shipyard-console-menu-class-label = Class:{" "}
-shipyard-console-menu-engine-label = Engine:{" "}
+shipyard-console-menu-size-label = Розмір:{" "}
+shipyard-console-menu-class-label = Клас:{" "}
+shipyard-console-menu-engine-label = Двигун:{" "}
 
-shipyard-console-purchase-available = Purchase
-shipyard-console-guidebook = Manual
-shipyard-console-unassign-deed = Unassign
-shipyard-console-deed-unassigned = Deed unassigned from ID card successfully.
-shipyard-console-confirm-unassign = Are you sure?
-shipyard-console-unassign-cooldown = Wait {$minutes} minute(s) before unassigning another deed.
+shipyard-console-purchase-available = Купити
+shipyard-console-guidebook = Посібник
+shipyard-console-unassign-deed = Скасувати
+shipyard-console-deed-unassigned = Право власності успішно скасовано з картки ID.
+shipyard-console-confirm-unassign = Ви впевнені?
+shipyard-console-unassign-cooldown = Зачекайте {$minutes} хв., перш ніж скасувати інше право власності.
 
 # Keep these in enum order for ease of validation.
-shipyard-console-category-All = All
-shipyard-console-category-Micro = Micro
-shipyard-console-category-Small = Small
-shipyard-console-category-Medium = Medium
-shipyard-console-category-Large = Large
+shipyard-console-category-All = Усі
+shipyard-console-category-Micro = Мікро
+shipyard-console-category-Small = Малі
+shipyard-console-category-Medium = Середні
+shipyard-console-category-Large = Великі
 
-shipyard-console-class-All = All
-shipyard-console-class-Expedition = Expedition
-shipyard-console-class-Scrapyard = Scrapyard
-shipyard-console-class-Salvage = Salvage
-shipyard-console-class-Science = Science
-shipyard-console-class-Cargo = Cargo
-shipyard-console-class-Chemistry = Chemistry
-shipyard-console-class-Botany = Botany
-shipyard-console-class-Engineering = Engineering
-shipyard-console-class-Atmospherics = Atmospherics
-shipyard-console-class-Medical = Medical
-shipyard-console-class-Civilian = Civilian
-shipyard-console-class-Kitchen = Kitchen
+shipyard-console-class-All = Усі
+shipyard-console-class-Expedition = Експедиційний
+shipyard-console-class-Scrapyard = Звалище
+shipyard-console-class-Salvage = Утилізація
+shipyard-console-class-Science = Наука
+shipyard-console-class-Cargo = Вантаж
+shipyard-console-class-Chemistry = Хімія
+shipyard-console-class-Botany = Ботаніка
+shipyard-console-class-Engineering = Інженерія
+shipyard-console-class-Atmospherics = Атмосферика
+shipyard-console-class-Medical = Медицина
+shipyard-console-class-Civilian = Цивільний
+shipyard-console-class-Kitchen = Кухня
 # Antag
-shipyard-console-class-Syndicate = Syndicate
+shipyard-console-class-Syndicate = Синдикат
 shipyard-console-class-Pirate = PDV
 # NFSD
-shipyard-console-class-Capital = Capital
-shipyard-console-class-Detainment = Detainment
-shipyard-console-class-Detective = Detective
-shipyard-console-class-Fighter = Fighter
-shipyard-console-class-Patrol = Patrol
-shipyard-console-class-Pursuit = Pursuit
+shipyard-console-class-Capital = Столичний
+shipyard-console-class-Detainment = Утримання
+shipyard-console-class-Detective = Детектив
+shipyard-console-class-Fighter = Винищувач
+shipyard-console-class-Patrol = Патруль
+shipyard-console-class-Pursuit = Переслідування
 # Mono changes start
-shipyard-console-class-Corvette = Corvette
-shipyard-console-class-Frigate = Frigate
-shipyard-console-class-Destroyer = Destroyer
-shipyard-console-class-Cruiser = Cruiser
+shipyard-console-class-Corvette = Корвет
+shipyard-console-class-Frigate = Фрегат
+shipyard-console-class-Destroyer = Есмінець
+shipyard-console-class-Cruiser = Крейсер
 # Mono changes end
 
-shipyard-console-engine-All = All
+shipyard-console-engine-All = Усі
 shipyard-console-engine-AME = AME
 shipyard-console-engine-TEG = TEG
-shipyard-console-engine-Supermatter = Supermatter
-shipyard-console-engine-Tesla = Tesla
-shipyard-console-engine-Singularity = Singularity
-shipyard-console-engine-Solar = Solar
+shipyard-console-engine-Supermatter = Суперматерія
+shipyard-console-engine-Tesla = Тесла
+shipyard-console-engine-Singularity = Сингулярність
+shipyard-console-engine-Solar = Сонячна
 shipyard-console-engine-RTG = RTG
 shipyard-console-engine-APU = APU
-shipyard-console-engine-Welding = Welding Fuel
-shipyard-console-engine-Plasma = Plasma
-shipyard-console-engine-Uranium = Uranium
-shipyard-console-engine-Bananium = Bananium
+shipyard-console-engine-Welding = Зварювальне пальне
+shipyard-console-engine-Plasma = Плазма
+shipyard-console-engine-Uranium = Уран
+shipyard-console-engine-Bananium = Бананій
 
 ## Error Messages
-shipyard-console-load-ship-no-id = Insert an ID card to load saved ships.
-shipyard-console-load-failed = Failed to load ship.
-shipyard-console-insufficient-funds = Insufficient funds to load ship. Cost: {$cost} credits. Your balance: {$balance} credits.
-shipyard-console-load-success-charged = Ship "{$ship}" loaded successfully. {$cost} credits charged to your account.
-shipyard-console-load-success-debt = Ship "{$ship}" loaded successfully. {$cost} credits charged. WARNING: You are now {$debt} credits in debt!
+shipyard-console-load-ship-no-id = Вставте картку ID, щоб завантажити збережені судна.
+shipyard-console-load-failed = Не вдалося завантажити судно.
+shipyard-console-insufficient-funds = Недостатньо коштів для завантаження судна. Вартість: {$cost} кредитів. Ваш баланс: {$balance} кредитів.
+shipyard-console-load-success-charged = Судно "{$ship}" успішно завантажено. З вашого рахунку списано {$cost} кредитів.
+shipyard-console-load-success-debt = Судно "{$ship}" успішно завантажено. Списано {$cost} кредитів. УВАГА: тепер ваша заборгованість становить {$debt} кредитів!
 # Mono start
 shipyard-console-engine-NFR = NFR
 # Mono end

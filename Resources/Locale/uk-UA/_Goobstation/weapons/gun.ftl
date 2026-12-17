@@ -1,8 +1,8 @@
 # Hardlight Bow
-ammo-selector-examine-mode = Current mode: {$mode}
-mode-select-verb-text = Select firing mode
-mode-selected = Selected {$mode}
+ammo-selector-examine-mode = Поточний режим: {$mode}
+mode-select-verb-text = Вибрати режим стрільби
+mode-selected = Вибрано {$mode}
 
 # RequiresDualWieldComponent
-dual-wield-component-requires = That doesn't feel cool enough, you need to dual wield.
-gun-requires-dual-wield-component-examine = This weapon needs to be dual wielded with another of its kind in order to be fired.
+dual-wield-component-requires = Це не відчувається достатньо круто, потрібно тримати дві одиниці зброї.
+gun-requires-dual-wield-component-examine = Щоб стріляти з цієї зброї, потрібно тримати в кожній руці по одній такій.

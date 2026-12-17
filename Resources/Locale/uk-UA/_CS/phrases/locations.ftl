@@ -1,25 +1,25 @@
 # Ship locations
-phrase-location-nautical-ship = ship
-phrase-location-nautical-dock = dock
-phrase-location-nautical-fore = fore
-phrase-location-nautical-aft = aft
-phrase-location-nautical-port = port
-phrase-location-nautical-starboard = starboard
-phrase-location-nautical-amidships = amidships
-phrase-location-nautical-bridge = bridge
-phrase-location-nautical-engine-room = engine room
-phrase-location-nautical-crew-quarters = crew quarters
-phrase-location-nautical-med-bay = medbay
-phrase-location-nautical-cargo-bay = cargo bay
-phrase-location-nautical-docking-to = docking to
+phrase-location-nautical-ship = корабель
+phrase-location-nautical-dock = док
+phrase-location-nautical-fore = ніс
+phrase-location-nautical-aft = корма
+phrase-location-nautical-port = лівий борт
+phrase-location-nautical-starboard = правий борт
+phrase-location-nautical-amidships = середина корабля
+phrase-location-nautical-bridge = місток
+phrase-location-nautical-engine-room = машинне відділення
+phrase-location-nautical-crew-quarters = екіпажні каюти
+phrase-location-nautical-med-bay = медблок
+phrase-location-nautical-cargo-bay = вантажний відсік
+phrase-location-nautical-docking-to = стикування до
 
 # Station names
-phrase-location-frontier-outpost = Frontier outpost
-phrase-location-barrier = Barrier Station
-phrase-location-hospital = Medical Dispatch
-phrase-location-casino = Crazy Caseys' Casino
-phrase-location-grifty = Grifty's Gas & Grub
-phrase-location-lodge = Expeditionary Lodge
-phrase-location-omnichurch = Omnichurch
-phrase-location-trademall = Trade Mall
-phrase-location-cargodepot = Cargo Depot
+phrase-location-frontier-outpost = Прикордонний форпост
+phrase-location-barrier = Бар'єрна станція
+phrase-location-hospital = Медична диспетчерська
+phrase-location-casino = Казино Божевільного Кейсі
+phrase-location-grifty = Газ і харчі Ґріфті
+phrase-location-lodge = Експедиційна хата
+phrase-location-omnichurch = Всецерква
+phrase-location-trademall = Торговий центр
+phrase-location-cargodepot = Вантажний склад

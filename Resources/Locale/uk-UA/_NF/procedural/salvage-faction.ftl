@@ -1,11 +1,11 @@
-dungeon-boss-grid-warning = Return to the dungeon.
+dungeon-boss-grid-warning = Поверніться в підземелля.
 
-salvage-faction-syndicate = Syndicate
-salvage-faction-cultists = Cultists
-salvage-faction-flesh = Flesh
-salvage-faction-argocytes = Argocytes
-salvage-faction-dinosaurs = Dinosaurs
-salvage-faction-mercenaries = Mercenaries
-salvage-faction-explorers = Explorers
-salvage-faction-silicons = Rogue Silicon
-salvage-faction-punks = Punks
+salvage-faction-syndicate = Синдикат
+salvage-faction-cultists = Культисти
+salvage-faction-flesh = Плоть
+salvage-faction-argocytes = Аргоцити
+salvage-faction-dinosaurs = Динозаври
+salvage-faction-mercenaries = Найманці
+salvage-faction-explorers = Дослідники
+salvage-faction-silicons = Бунтівний силікон
+salvage-faction-punks = Панки

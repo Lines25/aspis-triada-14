@@ -1,1 +1,1 @@
-lathe-category-bureaucracy = Bureaucracy
+lathe-category-bureaucracy = Бюрократія

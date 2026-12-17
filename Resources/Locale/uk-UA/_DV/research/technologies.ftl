@@ -1,1 +1,1 @@
-research-technology-syringe-gun = Syringe Gun
+research-technology-syringe-gun = Шприцомет

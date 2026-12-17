@@ -1,6 +1,6 @@
-forensic-reward-dead-drop-unused = Unused syndicate dead drop found!
-forensic-reward-dead-drop-used-gone = Evidence of syndicate dead drop use found!
-forensic-reward-dead-drop-used-present = Used syndicate dead drop found!
-forensic-reward-pod = Syndicate drop pod found!
-forensic-reward-amount-speso-only = Crediting {$spesos} for the investigative work!
-forensic-reward-amount = Crediting {$spesos} and {$fmc} for the investigative work!
+forensic-reward-dead-drop-unused = Знайдено невикористану схованку синдикату!
+forensic-reward-dead-drop-used-gone = Знайдено докази використання схованки синдикату!
+forensic-reward-dead-drop-used-present = Знайдено використану схованку синдикату!
+forensic-reward-pod = Знайдено скидальну капсулу синдикату!
+forensic-reward-amount-speso-only = Нараховано {$spesos} за слідчу роботу!
+forensic-reward-amount = Нараховано {$spesos} і {$fmc} за слідчу роботу!

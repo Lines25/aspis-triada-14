@@ -1,21 +1,21 @@
 seeds-noun-nothing = {""}
 
 # Seeds
-seeds-spesos-name = speso
-seeds-spesos-display-name = speso trees
-seeds-pear-name = pear
-seeds-pear-display-name = pear trees
-seeds-coffee-name = coffee
-seeds-coffee-display-name = coffee plants
-seeds-avocado-name = avocado
-seeds-avocado-display-name = avocado plants
-seeds-cucumber-name = cucumber
-seeds-cucumber-display-name = cucumber plants
-seeds-bees-name = bees
-seeds-bees-display-name = honeycomb
+seeds-spesos-name = спесо
+seeds-spesos-display-name = дерева спесо
+seeds-pear-name = груша
+seeds-pear-display-name = грушеві дерева
+seeds-coffee-name = кава
+seeds-coffee-display-name = кавові рослини
+seeds-avocado-name = авокадо
+seeds-avocado-display-name = рослини авокадо
+seeds-cucumber-name = огірок
+seeds-cucumber-display-name = огіркові рослини
+seeds-bees-name = бджоли
+seeds-bees-display-name = стільники
 
 # Should be in seed-component
-botany-seed-jar-name = jar of {$seedName} {$seedNoun}
+botany-seed-jar-name = банка {$seedName} {$seedNoun}
 
 # Missing upstream definitions
-seeds-lemoon-display-name = lemoon trees
+seeds-lemoon-display-name = дерева лимун

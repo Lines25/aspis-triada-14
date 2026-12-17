@@ -1,1 +1,1 @@
-health-analyzer-window-entity-uncloneable-text = [color=yellow]Unknown genetic sequence detected! Patient can not be cloned.[/color]
+health-analyzer-window-entity-uncloneable-text = [color=yellow]Виявлено невідому генетичну послідовність! Пацієнта неможливо клонувати.[/color]

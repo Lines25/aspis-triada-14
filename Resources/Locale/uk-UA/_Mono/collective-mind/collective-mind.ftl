@@ -1,3 +1,3 @@
-collective-mind-letoferol = Letoferol
-collective-mind-borer = Borer
-collective-mind-monolithic = Monolithic
+collective-mind-letoferol = Летоферол
+collective-mind-borer = Бурильник
+collective-mind-monolithic = Моноліт

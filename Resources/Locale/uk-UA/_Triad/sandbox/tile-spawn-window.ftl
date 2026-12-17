@@ -1,1 +1,1 @@
-tile-spawn-window-rotation-label = Direction: { $direction }
+tile-spawn-window-rotation-label = Напрямок: { $direction }

@@ -1,4 +1,4 @@
-gas-vessel-suppression-triggered = {CAPITALIZE(THE($vessel))} shudders as its internal fire suppression seizes the valves with a wet thunk!
-gas-vessel-suppression-disconnected = {CAPITALIZE(THE($vessel))} blows its port coupling and shudders as its internal fire suppression seizes the valves with a wet thunk!
-gas-vessel-suppression-examine-enabled = The [color=yellow]SafeCan™[/color] internal fire suppression system is [color=green]enabled[/color].
-gas-vessel-suppression-examine-disabled = The [color=yellow]SafeCan™[/color] internal fire suppression system is [color=red]disabled[/color].
+gas-vessel-suppression-triggered = {CAPITALIZE(THE($vessel))} здригається, коли внутрішнє пожежогасіння затискає клапани з вологим стуком!
+gas-vessel-suppression-disconnected = {CAPITALIZE(THE($vessel))} зриває портову муфту і здригається, коли внутрішнє пожежогасіння затискає клапани з вологим стуком!
+gas-vessel-suppression-examine-enabled = [color=yellow]SafeCan™[/color] — внутрішня система пожежогасіння [color=green]увімкнена[/color].
+gas-vessel-suppression-examine-disabled = [color=yellow]SafeCan™[/color] — внутрішня система пожежогасіння [color=red]вимкнена[/color].

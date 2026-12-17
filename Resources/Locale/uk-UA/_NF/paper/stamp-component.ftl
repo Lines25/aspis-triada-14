@@ -2,10 +2,10 @@
 
 stamp-component-signee-name = {$user}
 
-stamp-component-stamped-name-doctor = Doctor
-stamp-component-stamped-name-engineer = Engineer
-stamp-component-stamped-name-doc = Director of Care
-stamp-component-stamped-name-pal = Public Affairs Liaison
-stamp-component-stamped-name-stc = Station Traffic Controller
-stamp-component-stamped-name-sr = Overseer
-stamp-component-stamped-name-bailiff = Bailiff
+stamp-component-stamped-name-doctor = Лікар
+stamp-component-stamped-name-engineer = Інженер
+stamp-component-stamped-name-doc = Директор опіки
+stamp-component-stamped-name-pal = Офіцер зв'язків з громадськістю
+stamp-component-stamped-name-stc = Диспетчер руху станції
+stamp-component-stamped-name-sr = Наглядач
+stamp-component-stamped-name-bailiff = Бейліф

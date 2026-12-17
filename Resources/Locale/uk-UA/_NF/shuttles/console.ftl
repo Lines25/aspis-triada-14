@@ -1,51 +1,51 @@
-shuttle-console-designation = Designation:
-shuttle-console-designation-unknown = Unknown
-shuttle-console-maximum-iff-distance = Maximum IFF Distance
-shuttle-console-maximum-speed = Maximum Shuttle Speed
+shuttle-console-designation = Позначення:
+shuttle-console-designation-unknown = Невідомо
+shuttle-console-maximum-iff-distance = Макс. відстань IFF
+shuttle-console-maximum-speed = Макс. швидкість шатла
 
-shuttle-console-iff-search = Search IFF
-shuttle-console-inertia-dampener-off = Cruise
-shuttle-console-inertia-dampener-dampen = Drive
-shuttle-console-inertia-dampener-anchor = Park
+shuttle-console-iff-search = Пошук IFF
+shuttle-console-inertia-dampener-off = Крейсерський хід
+shuttle-console-inertia-dampener-dampen = Двигун
+shuttle-console-inertia-dampener-anchor = Паркування
 
 # Mono
-shuttle-console-force-anchored = You are not able to FTL an outpost.
-shuttle-console-signature-infrared = Thermal Signature
+shuttle-console-force-anchored = Ви не можете відправити форпост у FTL.
+shuttle-console-signature-infrared = Теплова сигнатура
 
 # Mono - Unknowns
 shuttle-console-signature-unknown =
     { $mass ->
-        [small] Small Unknown
-        [medium] Medium Unknown
-        [large] Large Unknown
-        [huge] Huge Unknown
-        [supermassive] Supermassive Unknown
-       *[other] Unknown
+        [small] Малий невідомий
+        [medium] Середній невідомий
+        [large] Великий невідомий
+        [huge] Величезний невідомий
+        [supermassive] Надмасивний невідомий
+       *[other] Невідомо
     }
 
 # Network Port Buttons
-shuttle-console-network-ports = Network Ports
+shuttle-console-network-ports = Мережеві порти
 
 # Device Link Buttons
-shuttle-console-device-button-1 = Port 1
-shuttle-console-device-button-2 = Port 2
-shuttle-console-device-button-3 = Port 3
-shuttle-console-device-button-4 = Port 4
-shuttle-console-device-button-5 = Port 5
-shuttle-console-device-button-6 = Port 6
-shuttle-console-device-button-7 = Port 7
-shuttle-console-device-button-8 = Port 8
+shuttle-console-device-button-1 = Порт 1
+shuttle-console-device-button-2 = Порт 2
+shuttle-console-device-button-3 = Порт 3
+shuttle-console-device-button-4 = Порт 4
+shuttle-console-device-button-5 = Порт 5
+shuttle-console-device-button-6 = Порт 6
+shuttle-console-device-button-7 = Порт 7
+shuttle-console-device-button-8 = Порт 8
 
 # Frontier - Service Flags
-shuttle-console-service-flags = Advertise Features
-shuttle-console-service-flag-Services-label = Services
-shuttle-console-service-flag-Trade-label = Shopping
-shuttle-console-service-flag-Social-label = Social
+shuttle-console-service-flags = Рекламувати функції
+shuttle-console-service-flag-Services-label = Послуги
+shuttle-console-service-flag-Trade-label = Покупки
+shuttle-console-service-flag-Social-label = Спілкування
 
 shuttle-console-service-flag-Services-shortform = ♫
 shuttle-console-service-flag-Trade-shortform = $
 shuttle-console-service-flag-Social-shortform = ☺
 
-shuttle-console-service-flag-Services-description = Services (e.g. medical, dining, engineering) offered onboard.
-shuttle-console-service-flag-Trade-description = Goods sold onboard.
-shuttle-console-service-flag-Social-description = A social space to gather and hang out.
+shuttle-console-service-flag-Services-description = Послуги на борту (напр. медицина, їжа, інженерія).
+shuttle-console-service-flag-Trade-description = Товари на продаж на борту.
+shuttle-console-service-flag-Social-description = Місце для спілкування і відпочинку.

@@ -1,32 +1,32 @@
-reagent-name-pumpkin-spice-latte = spiced pumpkin latte
-reagent-desc-pumpkin-spice-latte = It's autumn somewhere. Smells like cinnamon and cloves.
+reagent-name-pumpkin-spice-latte = лате з пряним гарбузом
+reagent-desc-pumpkin-spice-latte = Десь зараз осінь. Пахне корицею та гвоздикою.
 
-reagent-name-gin-and-sonic = gin and sonic
-reagent-desc-gin-and-sonic = Why did the hedgehog go to Saturn? To collect its rings!
+reagent-name-gin-and-sonic = джин із сопілкою
+reagent-desc-gin-and-sonic = Чому їжак полетів на Сатурн? Зібрати його кільця!
 
-reagent-name-golden-cat = golden cat
-reagent-desc-golden-cat = Legends speak of a golden cat that sold a burger for a fortune. Has a metallic smell.
+reagent-name-golden-cat = золотий кіт
+reagent-desc-golden-cat = Легенди розповідають про золотого кота, що продав бургер за статок. Має металевий запах.
 
-reagent-name-pineapple-blast = pineapple blast
-reagent-desc-pineapple-blast = For when the trees start talking. Smells tropical, with notes of sulfur.
+reagent-name-pineapple-blast = ананасовий вибух
+reagent-desc-pineapple-blast = Для випадків, коли дерева починають говорити. Пахне тропіками, з нотками сірки.
 
-reagent-name-torpedo-juice = torpedo juice
-reagent-desc-torpedo-juice = The joys of drinking and unrestricted submarine warfare combined! Has a strong alcoholic smell.
+reagent-name-torpedo-juice = торпедний сік
+reagent-desc-torpedo-juice = Радощі пияцтва і необмеженої підводної війни разом! Має сильний алкогольний запах.
 
-reagent-name-bees-knees = bee's knees
-reagent-desc-bees-knees = BEEEEEEEEEEEEEEES!!! Has a stingy smell.
+reagent-name-bees-knees = «бджолині коліна»
+reagent-desc-bees-knees = БДЖООООООООООООООЛИ!!! Має жалкий запах.
 
-reagent-name-cucumber-water = cucumber water
-reagent-desc-cucumber-water = The fanciest of waters.
+reagent-name-cucumber-water = огіркова вода
+reagent-desc-cucumber-water = Найвишуканіша з вод.
 
-reagent-name-honey = honey
-reagent-desc-honey = Thick, golden and sticky, the original sweetener.
+reagent-name-honey = мед
+reagent-desc-honey = Густий, золотий і липкий, оригінальний підсолоджувач.
 
-reagent-name-honey-iced-tea = honey iced tea
-reagent-desc-honey-iced-tea = Tea with a splash of honey.
+reagent-name-honey-iced-tea = холодний чай з медом
+reagent-desc-honey-iced-tea = Чай з додаванням меду.
 
-reagent-name-wassail = wassail
-reagent-desc-wassail = Hot mulled ale.
+reagent-name-wassail = васейл
+reagent-desc-wassail = Гарячий зварений ель.
 
-reagent-name-eggnog = eggnog
-reagent-desc-eggnog = Creamy, sweet, and slightly boozy. Fully nogged.
+reagent-name-eggnog = егног
+reagent-desc-eggnog = Кремовий, солодкий і трохи алкогольний. Повністю з егногом.

@@ -1,5 +1,5 @@
 # GENERAL
 
-food-sequence-content-resomi = resomi
-food-sequence-content-fried-resomi = fried resomi
-food-sequence-content-resomi-bucket = bucket of fried resomi
+food-sequence-content-resomi = резомі
+food-sequence-content-fried-resomi = смажений резомі
+food-sequence-content-resomi-bucket = відро смаженого резомі

@@ -1,8 +1,8 @@
-reagent-name-pesto = pesto
-reagent-desc-pesto = A combination of salt, herbs, garlic, oil, and pine nuts.
+reagent-name-pesto = песто
+reagent-desc-pesto = Суміш солі, трав, часнику, олії та кедрових горіхів.
 
-reagent-name-tomatosauce = tomato sauce
-reagent-desc-tomatosauce = Tomato with salt and herbs.
+reagent-name-tomatosauce = томатний соус
+reagent-desc-tomatosauce = Помідори з сіллю та травами.
 
-reagent-name-bechamel = bechamel
-reagent-desc-bechamel = A classic white sauce common to several cultures.
+reagent-name-bechamel = бешамель
+reagent-desc-bechamel = Класичний білий соус, поширений у багатьох культурах.

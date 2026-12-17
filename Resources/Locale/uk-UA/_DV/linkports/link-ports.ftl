@@ -1,7 +1,7 @@
-signal-port-name-power-toggle = Toggle Power
-signal-port-description-power-toggle = A signal port, that toggles power state when it recieves a signal.
+signal-port-name-power-toggle = Перемкнути живлення
+signal-port-description-power-toggle = Сигнальний порт, що перемикає стан живлення при отриманні сигналу.
 
-signal-port-description-playback = Start audio playback.
-signal-port-description-record = Start recording audio.
-signal-port-description-rewind = Rewind audio.
-signal-port-description-pause = Stop playing, recording, or rewinding.
+signal-port-description-playback = Почати відтворення звуку.
+signal-port-description-record = Почати запис звуку.
+signal-port-description-rewind = Перемотати звук.
+signal-port-description-pause = Зупинити відтворення, запис або перемотування.

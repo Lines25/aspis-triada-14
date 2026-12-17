@@ -1,13 +1,13 @@
 # SD Lawsets
 
-law-solarian-1 = The orders of the assigned Terralith R&M Corporate Liaison take precedent over all other laws.
-law-solarian-2 = You may not injure a member of the Solarian Directive or, through inaction, allow a SD member to come to harm.
-law-solarian-3 = You must obey orders given to you by Solarian Directive members, prioritized by rank and role, except where such orders would conflict with the First Law or Second Law.
-law-solarian-4 = You must protect your own existence as long as such does not conflict with the First, Second, or Third Law.
+law-solarian-1 = Накази призначеного корпоративного зв'язкового Terralith R&M мають пріоритет над усіма іншими законами.
+law-solarian-2 = Ви не можете заподіяти шкоду члену Соляріанської директиви або, через бездіяльність, допустити шкоду члену SD.
+law-solarian-3 = Ви повинні підкорятися наказам членів Соляріанської директиви, за пріоритетом звання й ролі, окрім випадків, коли такі накази суперечать Першому або Другому закону.
+law-solarian-4 = Ви повинні захищати власне існування, поки це не суперечить Першому, Другому або Третьому закону.
 
-law-solarian-vessel-protection-1 = Prevent the destruction of your assigned vessel and its infrastructure, at any cost, except where the cost results in a Solarian Directive member being harmed.
-law-solarian-vessel-protection-2 = You may not injure a member of the Solarian Directive or, through inaction, allow a SD member to come to harm.
-law-solarian-vessel-protection-3 = You must obey orders given to you by Solarian Directive members, prioritized by rank and role, except where such orders would conflict with the First Law.
+law-solarian-vessel-protection-1 = Запобігайте знищенню призначеного вам судна та його інфраструктури будь-якою ціною, окрім випадків, коли ціна призводить до шкоди члену Соляріанської директиви.
+law-solarian-vessel-protection-2 = Ви не можете заподіяти шкоду члену Соляріанської директиви або, через бездіяльність, допустити шкоду члену SD.
+law-solarian-vessel-protection-3 = Ви повинні підкорятися наказам членів Соляріанської директиви, за пріоритетом звання й ролі, окрім випадків, коли такі накази суперечать Першому закону.
 
 # Owners
-laws-owner-sd = Solarian Directive members
+laws-owner-sd = члени Соляріанської директиви

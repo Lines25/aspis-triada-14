@@ -1,110 +1,110 @@
-marking-OviniaEars = Ovinia Ears (Default)
-marking-OviniaEars-ovinia-ears = Outer Ears
-marking-OviniaEars-ovinia-ears-inner = Inner Ears
+marking-OviniaEars = Вуха овінії (звичайні)
+marking-OviniaEars-ovinia-ears = Зовнішні вуха
+marking-OviniaEars-ovinia-ears-inner = Внутрішні вуха
 
-marking-OviniaTail = Ovinia Tail (Default)
-marking-OviniaTail-ovinia-tail = Tail
-marking-OviniaTailAnimated = Ovinia Tail (animated)
-marking-OviniaTailAnimated-ovinia-tail_wag = Tail
+marking-OviniaTail = Хвіст овінії (звичайний)
+marking-OviniaTail-ovinia-tail = Хвіст
+marking-OviniaTailAnimated = Хвіст овінії (анімований)
+marking-OviniaTailAnimated-ovinia-tail_wag = Хвіст
 
-marking-OviniaEarsCow = Ovinia Ears (Side)
-marking-OviniaEarsCow-cow-ears = Outer Ears
-marking-OviniaEarsCow-cow-ears-inner = Inner Ears
+marking-OviniaEarsCow = Вуха овінії (у боки)
+marking-OviniaEarsCow-cow-ears = Зовнішні вуха
+marking-OviniaEarsCow-cow-ears-inner = Внутрішні вуха
 
-marking-OviniaEarsDeer = Ovinia Ears (Outward)
-marking-OviniaEarsDeer-deer-ears = Outer Ears
-marking-OviniaEarsDeer-deer-ears-inner = Inner Ears
+marking-OviniaEarsDeer = Вуха овінії (назовні)
+marking-OviniaEarsDeer-deer-ears = Зовнішні вуха
+marking-OviniaEarsDeer-deer-ears-inner = Внутрішні вуха
 
-marking-OviniaEarsHorse = Ovinia Ears (Upward)
-marking-OviniaEarsHorse-horse-ears = Outer Ears
-marking-OviniaEarsHorse-horse-ears-inner = Inner Ears
+marking-OviniaEarsHorse = Вуха овінії (вгору)
+marking-OviniaEarsHorse-horse-ears = Зовнішні вуха
+marking-OviniaEarsHorse-horse-ears-inner = Внутрішні вуха
 
-marking-OviniaNeckfluff = Ovinia Neck Fluff
-marking-OviniaNeckfluff-ovinia-neck-fluff = Neck Fluff
+marking-OviniaNeckfluff = Шерсть на шиї овінії
+marking-OviniaNeckfluff-ovinia-neck-fluff = Шерсть на шиї
 
-marking-OviniaLambHorns = Lamb Horns
-marking-OviniaLambHorns-lamb-horns = Horns
+marking-OviniaLambHorns = Ягнячі роги
+marking-OviniaLambHorns-lamb-horns = Роги
 
-marking-OviniaRamHorns = Ram Horns
-marking-OviniaRamHorns-ovinia-ram-horns = Horns
+marking-OviniaRamHorns = Баранячі роги
+marking-OviniaRamHorns-ovinia-ram-horns = Роги
 
-marking-OviniaPointyHorns = Pointy Horns
-marking-OviniaPointyHorns-ovinia-pointy-horns = Horns
+marking-OviniaPointyHorns = Гострі роги
+marking-OviniaPointyHorns-ovinia-pointy-horns = Роги
 
-marking-OviniaDeerHorns = Deer Horns
-marking-OviniaDeerHorns-ovinia-deer-horns = Horns
+marking-OviniaDeerHorns = Оленячі роги
+marking-OviniaDeerHorns-ovinia-deer-horns = Роги
 
-marking-OviniaDevilHorns = Devil Horns
-marking-OviniaDevilHorns-ovinia-devil-horns = Horns
+marking-OviniaDevilHorns = Диявольські роги
+marking-OviniaDevilHorns-ovinia-devil-horns = Роги
 
-marking-OviniaBaphometHorns = Baphomet Horns
-marking-OviniaBaphometHorns-ovinia-baphomet-horns = Horns
+marking-OviniaBaphometHorns = Роги Бафомета
+marking-OviniaBaphometHorns-ovinia-baphomet-horns = Роги
 
-marking-OviniaIbexHorns = Ibex Horns
-marking-OviniaIbexHorns-ovinia-ibex-horns = Horns
+marking-OviniaIbexHorns = Роги козерога
+marking-OviniaIbexHorns-ovinia-ibex-horns = Роги
 
-marking-OviniaCurvedHorns = Curved Horns
-marking-OviniaCurvedHorns-ovinia-curved-horns = Horns
+marking-OviniaCurvedHorns = Зігнуті роги
+marking-OviniaCurvedHorns-ovinia-curved-horns = Роги
 
-marking-OviniaJacobHorns = Jacob Horns
-marking-OviniaJacobHorns-jacob-horns = Horns
+marking-OviniaJacobHorns = Роги Якова
+marking-OviniaJacobHorns-jacob-horns = Роги
 
 
-marking-OviniaFace = Ovinia Face
-marking-OviniaFace-ovinia-face = Face
-marking-OviniaFace-ovinia-nose = Nose
+marking-OviniaFace = Обличчя овінії
+marking-OviniaFace-ovinia-face = Обличчя
+marking-OviniaFace-ovinia-nose = Ніс
 
-marking-OviniaBlaze = Ovinia Blaze
-marking-OviniaBlaze-ovinia-blaze = Face
-marking-OviniaBlaze-ovinia-nose = Nose
+marking-OviniaBlaze = Блискавка овінії
+marking-OviniaBlaze-ovinia-blaze = Обличчя
+marking-OviniaBlaze-ovinia-nose = Ніс
 
-marking-OviniaSnoutDefault = Default Snout
-marking-OviniaSnoutDefault-snout = Snout
+marking-OviniaSnoutDefault = Звичайна морда
+marking-OviniaSnoutDefault-snout = Морда
 
-marking-OviniaSnout = Ovinia Snout
-marking-OviniaSnout-ovinia-snout = Snout
-marking-OviniaSnout-ovinia-nose = Nose
+marking-OviniaSnout = Морда овінії
+marking-OviniaSnout-ovinia-snout = Морда
+marking-OviniaSnout-ovinia-nose = Ніс
 
-marking-OviniaTummy = Ovinia Tummy
-marking-OviniaTummy-ovinia-tummy = Tummy
+marking-OviniaTummy = Живіт овінії
+marking-OviniaTummy-ovinia-tummy = Живіт
 
-marking-OviniaPatternFawn = Fawn Spots
-marking-OviniaPatternFawn-torso-fawn = Spot
+marking-OviniaPatternFawn = Плями оленяти
+marking-OviniaPatternFawn-torso-fawn = Пляма
 
-marking-OviniaChestFullMasc = Ovinia Torso [M]
-marking-OviniaChestFullMasc-full-m = Torso
+marking-OviniaChestFullMasc = Торс овінії [M]
+marking-OviniaChestFullMasc-full-m = Торс
 
-marking-OviniaChestFullFem = Ovinia Torso [F]
-marking-OviniaChestFullFem-full-f = Torso
+marking-OviniaChestFullFem = Торс овінії [F]
+marking-OviniaChestFullFem-full-f = Торс
 
-marking-OviniaPatternCattleMasc = Splotches [M]
-marking-OviniaPatternCattleMasc-torso-cow-m = Splotch
+marking-OviniaPatternCattleMasc = Плями [M]
+marking-OviniaPatternCattleMasc-torso-cow-m = Пляма
 
-marking-OviniaPatternCattleFem = Splotches [F]
-marking-OviniaPatternCattleFem-torso-cow-f = Splotch
+marking-OviniaPatternCattleFem = Плями [F]
+marking-OviniaPatternCattleFem-torso-cow-f = Пляма
 
-marking-OviniaLeftLegValais = Valais Left Leg
-marking-OviniaLeftLegValais-ovinia-leg-valais-left = Valais Left Leg
+marking-OviniaLeftLegValais = Валіська ліва нога
+marking-OviniaLeftLegValais-ovinia-leg-valais-left = Валіська ліва нога
 
-marking-OviniaRightLegValais = Valais Right Leg
-marking-OviniaRightLegValais-ovinia-leg-valais-right = Valais Right Leg
+marking-OviniaRightLegValais = Валіська права нога
+marking-OviniaRightLegValais-ovinia-leg-valais-right = Валіська права нога
 
-marking-OviniaLeftHoof = Left Hoof
-marking-OviniaLeftHoof-ovinia-hoof-left = Left Hoof
+marking-OviniaLeftHoof = Ліве копито
+marking-OviniaLeftHoof-ovinia-hoof-left = Ліве копито
 
-marking-OviniaRightHoof = Right Hoof
-marking-OviniaRightHoof-ovinia-hoof-right = Right Hoof
+marking-OviniaRightHoof = Праве копито
+marking-OviniaRightHoof-ovinia-hoof-right = Праве копито
 
-marking-OviniaLeftArmValais = Valais Left Arm
-marking-OviniaLeftArmValais-ovinia-arm-valais-left = Valais Left Arm
+marking-OviniaLeftArmValais = Валіська ліва рука
+marking-OviniaLeftArmValais-ovinia-arm-valais-left = Валіська ліва рука
 
-marking-OviniaRightArmValais = Valais Right Arm
-marking-OviniaRightArmValais-ovinia-arm-valais-right = Valais Right Arm
+marking-OviniaRightArmValais = Валіська права рука
+marking-OviniaRightArmValais-ovinia-arm-valais-right = Валіська права рука
 
-marking-OviniaLeftHandHoof = Hooved Left Hand
-marking-OviniaLeftHandHoof-hand-hoof-left = Hoof
+marking-OviniaLeftHandHoof = Ліва кисть з копитом
+marking-OviniaLeftHandHoof-hand-hoof-left = Копито
 
-marking-OviniaRightHandHoof = Hooved Right Hand
-marking-OviniaRightHandHoof-hand-hoof-right = Hoof
+marking-OviniaRightHandHoof = Права кисть з копитом
+marking-OviniaRightHandHoof-hand-hoof-right = Копито
 
 

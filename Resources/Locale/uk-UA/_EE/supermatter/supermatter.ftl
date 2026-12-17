@@ -4,59 +4,59 @@
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later AND MIT
 
-supermatter-announcer = Automatic Supermatter Engine
+supermatter-announcer = Автоматичний двигун суперматерії
 
 supermatter-examine-integrity =
-    Its integrity is [color=yellow]{$integrity}%[/color].
+    Його цілісність становить [color=yellow]{$integrity}%[/color].
 supermatter-healing =
-    Crystalline hyperstructure returning to safe operating parameters. Integrity: {$integrity}%.
+    Кристалічна гіперструктура повертається до безпечних робочих параметрів. Цілісність: {$integrity}%.
 supermatter-warning =
-    Warning! Crystal hyperstructure integrity faltering! Integrity: {$integrity}%.
+    Попередження! Цілісність кристалічної гіперструктури хитається! Цілісність: {$integrity}%.
 supermatter-emergency =
-    DANGER! Crystal hyperstructure integrity reaching critical levels! Integrity: {$integrity}%.
+    НЕБЕЗПЕКА! Цілісність кристалічної гіперструктури сягає критичних рівнів! Цілісність: {$integrity}%.
 supermatter-delam-explosion =
-    CRYSTAL DELAMINATION IMMINENT! The crystal has reached critical integrity failure! Emergency causality destabilization field has been engaged.
+    РОЗШАРУВАННЯ КРИСТАЛА НЕМИНУЧЕ! Кристал досяг критичної відмови цілісності! Увімкнено надзвичайне поле дестабілізації причинності.
 supermatter-delam-overmass =
-    CRYSTAL DELAMINATION IMMINENT! Crystal hyperstructure integrity has reached critical mass failure! Singularity formation imminent!
+    РОЗШАРУВАННЯ КРИСТАЛА НЕМИНУЧЕ! Цілісність кристалічної гіперструктури досягла критичної відмови маси! Утворення сингулярності неминуче!
 supermatter-delam-tesla =
-    CRYSTAL DELAMINATION IMMINENT! Crystal hyperstructure integrity has reached critical power surge failure! Energy ball formation imminent!
+    РОЗШАРУВАННЯ КРИСТАЛА НЕМИНУЧЕ! Цілісність кристалічної гіперструктури досягла критичної відмови від перенапруги! Утворення енергетичної кулі неминуче!
 supermatter-delam-cascade =
-    CRYSTAL DELAMINATION IMMINENT! Harmonic frequency limits exceeded, causality destabilization field could not be engaged!
+    РОЗШАРУВАННЯ КРИСТАЛА НЕМИНУЧЕ! Перевищено межі гармонійних частот, поле дестабілізації причинності не вдалося увімкнути!
 supermatter-delam-cancel =
-    Crystalline hyperstructure returning to safe operating parameters. Failsafe has been disengaged. Integrity: {$integrity}%.
+    Кристалічна гіперструктура повертається до безпечних робочих параметрів. Захист вимкнено. Цілісність: {$integrity}%.
 supermatter-delam-player =
-    You feel reality distort for a moment...
+    Ви на мить відчуваєте, як спотворюється реальність...
 supermatter-seconds-before-delam =
-    Estimated time before delamination: {$seconds} seconds.
+    Очікуваний час до розшарування: {$seconds} секунд.
 supermatter-seconds-before-delam-countdown =
-    {$seconds} seconds remain before causality stabilization.
+    До стабілізації причинності залишилося {$seconds} секунд.
 supermatter-seconds-before-delam-imminent =
     {$seconds}...
 
 supermatter-threshold-power =
-    Warning: Hyperstructure has reached dangerous power level.
+    Попередження: гіперструктура досягла небезпечного рівня потужності.
 supermatter-threshold-powerloss =
-    DANGER: CHARGE INERTIA CHAIN REACTION IN PROGRESS.
+    НЕБЕЗПЕКА: ІДЕ ЛАНЦЮГОВА РЕАКЦІЯ ІНЕРЦІЇ ЗАРЯДУ.
 supermatter-threshold-mole =
-    Warning: Critical coolant mass reached.
+    Попередження: досягнуто критичної маси охолоджувача.
 
 supermatter-tamper-begin =
-    You begin carefully cutting a piece off the supermatter crystal...
+    Ви починаєте обережно відрізати шматок від кристала суперматерії...
 supermatter-tamper-end =
-    You feel the power of a thousand suns laying on your palms. Or is it all the radiation?
+    Ви відчуваєте силу тисячі сонць на своїх долонях. Чи це просто вся ця радіація?
 supermatter-announcement-cc-tamper =
-    Our automatic casualty system has detected that the supermatter crystal structural integrity was compromised by an external force.
-        Engineering department, report to the supermatter engine immediately.
+    Наша автоматична аварійна система виявила, що структурну цілісність кристала суперматерії пошкодила зовнішня сила.
+        Інженерний відділ, негайно прибудьте до двигуна суперматерії.
 
 supermatter-collide =
-    {CAPITALIZE(THE($target))} slams into {THE($sm)}!
+    {CAPITALIZE(THE($target))} врізається в {THE($sm)}!
 supermatter-collide-mob =
-    {CAPITALIZE(THE($target))}'s body flashes into dust!
+    Тіло {CAPITALIZE(THE($target))} розсипається на пил!
 supermatter-collide-insert =
-    {CAPITALIZE(THE($target))} touches {THE($sm)} with {THE($item)} and it flashes into dust!
+    {CAPITALIZE(THE($target))} торкається {THE($sm)} за допомогою {THE($item)}, і воно розсипається на пил!
 supermatter-collide-insert-user =
-    You touch {THE($sm)} with {THE($item)} and it flashes into dust!
+    Ви торкаєтесь {THE($sm)} за допомогою {THE($item)}, і воно розсипається на пил!
 supermatter-collide-insert-unremoveable =
-    {CAPITALIZE(THE($target))} touches {THE($sm)} with {THE($item)} and flashes into dust!
+    {CAPITALIZE(THE($target))} торкається {THE($sm)} за допомогою {THE($item)} і розсипається на пил!
 supermatter-collide-insert-unremoveable-user =
-    You touch {THE($sm)} with {THE($item)} and flash into dust!
+    Ви торкаєтесь {THE($sm)} за допомогою {THE($item)} і розсипаєтесь на пил!

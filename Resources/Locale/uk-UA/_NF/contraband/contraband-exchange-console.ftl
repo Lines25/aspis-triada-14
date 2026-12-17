@@ -1,20 +1,19 @@
-
 # Contraband Exchange Console
-contraband-pallet-console-menu-title = Technology Exchange
+contraband-pallet-console-menu-title = Обмін технологій
 contraband-console-menu-points-amount = {$amount} TCC
-contraband-pallet-menu-no-goods-text = No contraband detected
-contraband-pallet-menu-appraisal-label = Estimated Value:{" "}
-contraband-pallet-menu-count-label = Number of items:{" "}
-contraband-pallet-appraise-button = Appraise
-contraband-pallet-sell-button = Sell
-contraband-pallet-disclaimer = Please place all contraband items directly onto the scanner. Items inside other containers are unable to be scanned properly.
+contraband-pallet-menu-no-goods-text = Контрабанди не виявлено
+contraband-pallet-menu-appraisal-label = Орієнтовна вартість:{" "}
+contraband-pallet-menu-count-label = Кількість предметів:{" "}
+contraband-pallet-appraise-button = Оцінити
+contraband-pallet-sell-button = Продати
+contraband-pallet-disclaimer = Кладіть усі предмети контрабанди безпосередньо на сканер. Предмети в інших контейнерах неможливо просканувати належно.
 
 # Plunder Exchange / Data Exchange Console (rogue contraband)
-pirate-contraband-pallet-console-menu-title = Data Exchange
+pirate-contraband-pallet-console-menu-title = Обмін даних
 pirate-contraband-console-menu-points-amount = {$amount} DC
-pirate-contraband-pallet-menu-no-goods-text = Nothing on the pad. Try again.
-pirate-contraband-pallet-menu-appraisal-label = Estimated Value:{" "}
-pirate-contraband-pallet-menu-count-label = Number of items:{" "}
-pirate-contraband-pallet-appraise-button = Appraise
-pirate-contraband-pallet-sell-button = Sell
-pirate-contraband-pallet-disclaimer = Slot your contraband directly onto the scanner pad. No containers, no games.
+pirate-contraband-pallet-menu-no-goods-text = На платформі нічого немає. Спробуйте ще раз.
+pirate-contraband-pallet-menu-appraisal-label = Орієнтовна вартість:{" "}
+pirate-contraband-pallet-menu-count-label = Кількість предметів:{" "}
+pirate-contraband-pallet-appraise-button = Оцінити
+pirate-contraband-pallet-sell-button = Продати
+pirate-contraband-pallet-disclaimer = Покладіть контрабанду безпосередньо на платформу сканера. Без контейнерів, без ігор.

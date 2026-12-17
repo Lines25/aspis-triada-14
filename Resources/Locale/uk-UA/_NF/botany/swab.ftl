@@ -1,1 +1,1 @@
-botany-cannot-be-swabbed-message = You cannot swab that!
+botany-cannot-be-swabbed-message = Це не можна взяти мазком!

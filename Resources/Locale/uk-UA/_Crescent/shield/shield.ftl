@@ -1,1 +1,1 @@
-shield-emitter-examine = The generator is consuming a base [color=green]{$basedraw}w[/color] and an additional [color=purple]{$additional}w[/color] from damage.
+shield-emitter-examine = Генератор споживає базові [color=green]{$basedraw} Вт[/color] і додаткові [color=purple]{$additional} Вт[/color] через пошкодження.

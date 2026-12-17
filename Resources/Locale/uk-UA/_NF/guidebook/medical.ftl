@@ -1,4 +1,4 @@
-guidebook-medical-reagents-header = Active Components
-guidebook-medical-damage-header = Healing
+guidebook-medical-reagents-header = Активні компоненти
+guidebook-medical-damage-header = Лікування
 
 guidebook-medical-damage-group = [color=gold]{$name}[/color]

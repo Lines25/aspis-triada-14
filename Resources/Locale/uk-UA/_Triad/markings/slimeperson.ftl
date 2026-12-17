@@ -1,26 +1,26 @@
-marking-SlimeReptileFrillsAquatic-frills_aquatic = Slimy Reptile Frills (Aquatic)
-marking-SlimeReptileFrillsAquatic = Slimy Reptile Frills (Aquatic)
+marking-SlimeReptileFrillsAquatic-frills_aquatic = Слизисті плавці рептилії (водяні)
+marking-SlimeReptileFrillsAquatic = Слизисті плавці рептилії (водяні)
 
-marking-SlimeReptileFrillsShort-frills_short = Slimy Reptile Frills (Short)
-marking-SlimeReptileFrillsShort = Slimy Reptile Frills (Short)
+marking-SlimeReptileFrillsShort-frills_short = Слизисті плавці рептилії (короткі)
+marking-SlimeReptileFrillsShort = Слизисті плавці рептилії (короткі)
 
-marking-SlimeReptileFrillsSimple-frills_simple = Slimy Reptile Frills (Simple)
-marking-SlimeReptileFrillsSimple = Slimy Reptile Frills (Simple)
+marking-SlimeReptileFrillsSimple-frills_simple = Слизисті плавці рептилії (прості)
+marking-SlimeReptileFrillsSimple = Слизисті плавці рептилії (прості)
 
-marking-SlimeReptileFrillsAxolotl-frills_axolotl = Slimy Reptile Frills (Axolotl)
-marking-SlimeReptileFrillsAxolotl = Slimy Reptile Frills (Axolotl)
+marking-SlimeReptileFrillsAxolotl-frills_axolotl = Слизисті плавці рептилії (аксолотль)
+marking-SlimeReptileFrillsAxolotl = Слизисті плавці рептилії (аксолотль)
 
-marking-SlimeReptileTailSmooth-tail_smooth = Slimy Reptile Tail
-marking-SlimeReptileTailSmooth = Slimy Reptile Tail
+marking-SlimeReptileTailSmooth-tail_smooth = Слизистий хвіст рептилії
+marking-SlimeReptileTailSmooth = Слизистий хвіст рептилії
 
-marking-SlimeReptileSnoutRound-snout_round = Slimy Reptile Snout (Round)
-marking-SlimeReptileSnoutRound = Slimy Reptile Snout (Round)
+marking-SlimeReptileSnoutRound-snout_round = Слизиста морда рептилії (кругла)
+marking-SlimeReptileSnoutRound = Слизиста морда рептилії (кругла)
 
-marking-SlimeReptileSnoutSharp-snout_sharp = Slimy Reptile Snout (Sharp)
-marking-SlimeReptileSnoutSharp = Slimy Reptile Snout (Sharp)
+marking-SlimeReptileSnoutSharp-snout_sharp = Слизиста морда рептилії (гостра)
+marking-SlimeReptileSnoutSharp = Слизиста морда рептилії (гостра)
 
-marking-SlimeReptileKoboldEars-horns_kobold_ears = Slimy Reptile Ears (Kobold)
-marking-SlimeReptileKoboldEars = Slimy Reptile Ears (Kobold)
+marking-SlimeReptileKoboldEars-horns_kobold_ears = Слизисті вуха рептилії (кобольд)
+marking-SlimeReptileKoboldEars = Слизисті вуха рептилії (кобольд)
 
-marking-SlimeReptileTailSmoothAnimated-tail_smooth_wagging = Slimy Reptile Tail (Wagging)
-marking-SlimeReptileTailSmoothAnimated = Slimy Reptile Tail (Wagging)
+marking-SlimeReptileTailSmoothAnimated-tail_smooth_wagging = Слизистий хвіст рептилії (махає)
+marking-SlimeReptileTailSmoothAnimated = Слизистий хвіст рептилії (махає)

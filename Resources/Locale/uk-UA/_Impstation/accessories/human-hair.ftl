@@ -1,3 +1,3 @@
-marking-HumanHairGatheredlow = Gathered Low
-marking-HumanHairFrenchBraid = French Braid
-marking-HumanHairLowpigtails = Low Pigtails
+marking-HumanHairGatheredlow = Низько зібране
+marking-HumanHairFrenchBraid = Французька коса
+marking-HumanHairLowpigtails = Низькі хвостики

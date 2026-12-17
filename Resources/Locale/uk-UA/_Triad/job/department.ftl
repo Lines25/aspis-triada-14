@@ -1,4 +1,4 @@
-department-TriadDefenseForce = Triad Defense Force
-department-SolarianDirective = Solarian Directive
-department-ImperialCoalition = Imperial Coalition of Tau
-department-Infrastructure = Infrastructure
+department-TriadDefenseForce = Сили оборони Тріади
+department-SolarianDirective = Соляріанська директива
+department-ImperialCoalition = Імперська коаліція Тау
+department-Infrastructure = Інфраструктура

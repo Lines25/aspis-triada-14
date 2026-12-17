@@ -1,23 +1,23 @@
-contraband-price-gun-pricing-result = The device deems {THE($object)} to be worth {$price ->
-    [0] no TCCs.
-    [one] {$price} TCCs.
-    *[other] {$price} TCCs.
+contraband-price-gun-pricing-result = Пристрій оцінює {THE($object)} у {$price ->
+    [0] нуль TCC.
+    [one] {$price} TCC.
+    *[other] {$price} TCC.
 }
 
-contraband-price-gun-verb-text = Appraisal
-contraband-price-gun-verb-message = Appraise {THE($object)}.
-contraband-price-gun-pricing-result-none = The device deems {THE($object)} to be worth no TCCs.
+contraband-price-gun-verb-text = Оцінка
+contraband-price-gun-verb-message = Оцінити {THE($object)}.
+contraband-price-gun-pricing-result-none = Пристрій оцінює {THE($object)} у нуль TCC.
 
-pirate-contraband-price-gun-pricing-result = Skizzit's says {THE($object)} {$price ->
-    [0] isn't worth any data chits.
-    [one] is worth {$price} data chit.
-    *[other] is worth {$price} data chits.
+pirate-contraband-price-gun-pricing-result = Skizzit's каже, що {THE($object)} {$price ->
+    [0] не варте жодних дата-чипів.
+    [one] варте {$price} дата-чип.
+    *[other] варте {$price} дата-чипів.
 }
-pirate-contraband-price-gun-verb-text = Appraisal
-pirate-contraband-price-gun-verb-message = Appraise {THE($object)}.
-pirate-contraband-price-gun-pricing-result-none = Skizzit's doesn't have an entry for {THE($object)}.
+pirate-contraband-price-gun-verb-text = Оцінка
+pirate-contraband-price-gun-verb-message = Оцінити {THE($object)}.
+pirate-contraband-price-gun-pricing-result-none = У Skizzit's немає запису для {THE($object)}.
 
-medical-price-gun-pricing-result = The device claims {THE($object)} has an open bounty for {$price}.
-medical-price-gun-verb-text = Check bounty
-medical-price-gun-verb-message = Check bounties on {THE($object)}.
-medical-price-gun-pricing-result-none = The device claims {THE($object)} does not have a bounty.
+medical-price-gun-pricing-result = Пристрій стверджує, що за {THE($object)} є відкрита винагорода {$price}.
+medical-price-gun-verb-text = Перевірити винагороду
+medical-price-gun-verb-message = Перевірити винагороди за {THE($object)}.
+medical-price-gun-pricing-result-none = Пристрій стверджує, що за {THE($object)} немає винагороди.

@@ -1,4 +1,4 @@
-general-station-record-console-ad-label = Advertisement
-general-station-record-console-ad-default-text = Write an advertisement for your ship here! ({$size} chars max)
-general-station-record-console-ad-unsaved-changes = You have unsaved changes.
-general-station-record-console-ad-submit = Submit
+general-station-record-console-ad-label = Оголошення
+general-station-record-console-ad-default-text = Напишіть оголошення про своє судно тут! (макс. {$size} символів)
+general-station-record-console-ad-unsaved-changes = У вас є незбережені зміни.
+general-station-record-console-ad-submit = Надіслати

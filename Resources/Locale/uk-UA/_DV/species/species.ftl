@@ -1,7 +1,7 @@
-﻿## Species Names
+## Species Names
 
-species-name-vulpkanin = Vulpkanin
-species-name-harpy = Harpy
-species-name-rodentia = Rodentia
-species-name-chitinid = Chitinid
-species-name-feroxi = Feroxi
+species-name-vulpkanin = Вульпканін
+species-name-harpy = Гарпія
+species-name-rodentia = Родентія
+species-name-chitinid = Хітинід
+species-name-feroxi = Фероксі

@@ -1,2 +1,2 @@
-fax-delete-paper-intellectual-property = Unauthorized printing detected, destroying original document.
-fax-delete-paper-generic = Safety overrides engaged, shredding original document.
+fax-delete-paper-intellectual-property = Виявлено несанкціонований друк, знищуємо оригінал документа.
+fax-delete-paper-generic = Увімкнено засоби безпеки, знищуємо оригінал документа.

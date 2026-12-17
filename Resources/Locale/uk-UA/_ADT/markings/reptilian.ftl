@@ -1,32 +1,32 @@
-marking-ReptilianHornsBaran = Ram Horns
-marking-ReptilianHornsBullhorns = Bull Horns
-marking-ReptilianHornsCrown = Crown
-marking-ReptilianHornsFive = Five Horns
-marking-ReptilianHornsHighback = High Back
-marking-ReptilianHornsJacksonchameleon = Chameleon Horns
-marking-ReptilianHornsLong = Long Horns
-marking-ReptilianHornsStagbeetle = Stag Beetle Horns
-marking-ReptilianHornsSuperlong = Very Long Horns
-marking-ReptilianHornsTwoago = Two Horns
+marking-ReptilianHornsBaran = Баранячі роги
+marking-ReptilianHornsBullhorns = Бичачі роги
+marking-ReptilianHornsCrown = Корона
+marking-ReptilianHornsFive = П'ять рогів
+marking-ReptilianHornsHighback = Високий гребінь
+marking-ReptilianHornsJacksonchameleon = Роги хамелеона
+marking-ReptilianHornsLong = Довгі роги
+marking-ReptilianHornsStagbeetle = Роги жука-оленя
+marking-ReptilianHornsSuperlong = Дуже довгі роги
+marking-ReptilianHornsTwoago = Два роги
 
-marking-ReptilianTattoSkeletArmL = Skeleton Tattoo Left Arm
-marking-ReptilianTattoSkeletArmR = Skeleton Tattoo Right Arm
-marking-ReptilianTattoSkeletLegL = Skeleton Tattoo Left Leg
-marking-ReptilianTattoSkeletLegR = Skeleton Tattoo Right Leg
+marking-ReptilianTattoSkeletArmL = Тартування «скелет», ліва рука
+marking-ReptilianTattoSkeletArmR = Тартування «скелет», права рука
+marking-ReptilianTattoSkeletLegL = Тартування «скелет», ліва нога
+marking-ReptilianTattoSkeletLegR = Тартування «скелет», права нога
 
-marking-ReptilianDrawingKhar = "Khar" Drawing
-marking-ReptilianDrawingSkeletBody = Skeleton Body Drawing
-marking-ReptilianDrawingSkeleton = Skeleton Drawing
-marking-ReptilianDrawingSun = Sun Drawing
-marking-ReptilianDrawingWarpaint = Warpaint Drawing
-marking-ReptilianLineEyes = Stripe Eyes
+marking-ReptilianDrawingKhar = Малюнок «Хар»
+marking-ReptilianDrawingSkeletBody = Малюнок «скелет тіла»
+marking-ReptilianDrawingSkeleton = Малюнок «скелет»
+marking-ReptilianDrawingSun = Малюнок «сонце»
+marking-ReptilianDrawingWarpaint = Бойове розфарбування
+marking-ReptilianLineEyes = Смугасті очі
 
 # marking-TailDatashark = Data Shark Tail
 # Floof - M3739 - #1084 - Lovelox
-marking-EarsLovelox = Lovelox Ears
-marking-EarsResomi = Resomi Ears
-marking-EarsChemlight = ChemLight Ears
-marking-EarsDragonLong = Dragon Long Ears
-marking-EarsMagus = Magus Ears
+marking-EarsLovelox = Вуха ловелокса
+marking-EarsResomi = Вуха резомі
+marking-EarsChemlight = Вуха хемлайт
+marking-EarsDragonLong = Довгі драконячі вуха
+marking-EarsMagus = Вуха мага
 # triad change
-marking-EarsEasternD = Ears (Long pointed back)
+marking-EarsEasternD = Вуха (довгі, загострені назад)

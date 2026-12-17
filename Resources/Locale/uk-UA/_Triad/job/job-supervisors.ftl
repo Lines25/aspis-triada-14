@@ -1,12 +1,12 @@
-job-supervisors-high-command = High Command
-job-supervisors-tfa-director = the TFA director
-job-supervisors-tfa-highcomm-officials = High Command officials
-job-supervisors-overseer = the Overseer
+job-supervisors-high-command = Генеральне Командування
+job-supervisors-tfa-director = директор TFA
+job-supervisors-tfa-highcomm-officials = представники генерального командування
+job-supervisors-overseer = Наглядач
 
-job-supervisors-tdf-enforcer = the Chief Enforcer
-job-supervisors-tdf-lieutenant = the Lieutenant
-job-supervisors-tdf-patrol-team-leader = your assigned patrol team leader
-job-supervisors-tdf-cadet = all higher ranking TDF members
-job-supervisors-tdf-prisoner = all TDF personnel
-job-supervisors-tdf = Patrol Team Leaders, and the Chief Enforcer
-job-supervisors-plant-manager = the Director of Infrastructure
+job-supervisors-tdf-enforcer = Головний офіцер
+job-supervisors-tdf-lieutenant = Лейтенант
+job-supervisors-tdf-patrol-team-leader = ваш призначений лідер патрульної групи
+job-supervisors-tdf-cadet = усі вищі за званням члени TDF
+job-supervisors-tdf-prisoner = увесь персонал TDF
+job-supervisors-tdf = лідери патрульних груп і Головний офіцер
+job-supervisors-plant-manager = Директор інфраструктури

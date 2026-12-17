@@ -1,248 +1,248 @@
-marking-AvaliEarsBase = (Base) Avali Ears 
-marking-AvaliEarsBase-ears_avalibase_primary = Top Ears
-marking-AvaliEarsBase-ears_avalibase_secondary = Bottom Ears
+marking-AvaliEarsBase = (Основа) Вуха авалі
+marking-AvaliEarsBase-ears_avalibase_primary = Верхні вуха
+marking-AvaliEarsBase-ears_avalibase_secondary = Нижні вуха
 
-marking-AvaliTailBase = (Base) Avali Tail
-marking-AvaliTailBase-tail_avalibase = Base Tail
+marking-AvaliTailBase = (Основа) Хвіст авалі
+marking-AvaliTailBase-tail_avalibase = Основний хвіст
 
-marking-AvaliChevronTailtip = Chevron Avali Tail Tip
-marking-AvaliChevronTailtip-tail_avalibase = Base Tail
-marking-AvaliChevronTailtip-tail_chevrontailtip = Tail Tip
+marking-AvaliChevronTailtip = Шевронний кінчик хвоста авалі
+marking-AvaliChevronTailtip-tail_avalibase = Основний хвіст
+marking-AvaliChevronTailtip-tail_chevrontailtip = Кінчик хвоста
 
-marking-AvaliPointedTailtip = Pointed Avali Tail Tip
-marking-AvaliPointedTailtip-tail_avalibase = Base Tail
-marking-AvaliPointedTailtip-tail_pointedtailtip = Tail Tip
+marking-AvaliPointedTailtip = Гострий кінчик хвоста авалі
+marking-AvaliPointedTailtip-tail_avalibase = Основний хвіст
+marking-AvaliPointedTailtip-tail_pointedtailtip = Кінчик хвоста
 
-marking-AvaliEarsStripeOne = (Type One) Striped Avali Ears
-marking-AvaliEarsStripeOne-ears_avalibase_primary = Top Ears
-marking-AvaliEarsStripeOne-ears_top_primary = Top Stripe (Primary)
-marking-AvaliEarsStripeOne-ears_top_secondary = Top Stripe (Secondary)
-marking-AvaliEarsStripeOne-ears_avalibase_secondary = Bottom Ears
-marking-AvaliEarsStripeOne-ears_bottom_primary = Bottom Stripe (Primary)
-marking-AvaliEarsStripeOne-ears_bottom_secondary = Bottom Stripe (Secondary)
+marking-AvaliEarsStripeOne = (Тип один) Смугасті вуха авалі
+marking-AvaliEarsStripeOne-ears_avalibase_primary = Верхні вуха
+marking-AvaliEarsStripeOne-ears_avalibase_secondary = Нижні вуха
+marking-AvaliEarsStripeOne-ears_top_primary = Верхня смуга (основна)
+marking-AvaliEarsStripeOne-ears_top_secondary = Верхня смуга (додаткова)
+marking-AvaliEarsStripeOne-ears_bottom_primary = Нижня смуга (основна)
+marking-AvaliEarsStripeOne-ears_bottom_secondary = Нижня смуга (додаткова)
 
-marking-AvaliHeadStripeOne = (Type One) Striped Avali Head
-marking-AvaliHeadStripeOne-head_primary = Primary
-marking-AvaliHeadStripeOne-head_secondary = Secondary
+marking-AvaliHeadStripeOne = (Тип один) Смугаста голова авалі
+marking-AvaliHeadStripeOne-head_primary = Основний
+marking-AvaliHeadStripeOne-head_secondary = Додатковий
 
-marking-AvaliTorsoStripeOne = (Type One) Striped Avali Chest
-marking-AvaliTorsoStripeOne-torso_primary = Primary
-marking-AvaliTorsoStripeOne-torso_secondary = Secondary
+marking-AvaliTorsoStripeOne = (Тип один) Смугасті груди авалі
+marking-AvaliTorsoStripeOne-torso_primary = Основний
+marking-AvaliTorsoStripeOne-torso_secondary = Додатковий
 
-marking-AvaliLArmStripeOne = (Type One) Striped Avali Left Arm
-marking-AvaliLArmStripeOne-larm_primary = Primary
-marking-AvaliLArmStripeOne-larm_secondary = Secondary
+marking-AvaliLArmStripeOne = (Тип один) Смугаста ліва рука авалі
+marking-AvaliLArmStripeOne-larm_primary = Основний
+marking-AvaliLArmStripeOne-larm_secondary = Додатковий
 
-marking-AvaliLHandStripeOne = (Type One) Striped Avali Left Hand
-marking-AvaliLHandStripeOne-lhand_primary = Primary
-marking-AvaliLHandStripeOne-lhand_secondary = Secondary
+marking-AvaliLHandStripeOne = (Тип один) Смугаста ліва кисть авалі
+marking-AvaliLHandStripeOne-lhand_primary = Основний
+marking-AvaliLHandStripeOne-lhand_secondary = Додатковий
 
-marking-AvaliRArmStripeOne = (Type One) Striped Avali Right Arm
-marking-AvaliRArmStripeOne-rarm_primary = Primary
-marking-AvaliRArmStripeOne-rarm_secondary = Secondary
+marking-AvaliRArmStripeOne = (Тип один) Смугаста права рука авалі
+marking-AvaliRArmStripeOne-rarm_primary = Основний
+marking-AvaliRArmStripeOne-rarm_secondary = Додатковий
 
-marking-AvaliRHandStripeOne = (Type One) Striped Avali Right Hand
-marking-AvaliRHandStripeOne-rhand_primary = Primary
-marking-AvaliRHandStripeOne-rhand_secondary = Secondary
+marking-AvaliRHandStripeOne = (Тип один) Смугаста права кисть авалі
+marking-AvaliRHandStripeOne-rhand_primary = Основний
+marking-AvaliRHandStripeOne-rhand_secondary = Додатковий
 
-marking-AvaliLLegStripeOne = (Type One) Striped Avali Left Leg
-marking-AvaliLLegStripeOne-lleg = Primary
+marking-AvaliLLegStripeOne = (Тип один) Смугаста ліва нога авалі
+marking-AvaliLLegStripeOne-lleg = Основний
 
-marking-AvaliRLegStripeOne = (Type One) Striped Avali Right Leg
-marking-AvaliRLegStripeOne-rleg = Primary
+marking-AvaliRLegStripeOne = (Тип один) Смугаста права нога авалі
+marking-AvaliRLegStripeOne-rleg = Основний
 
-marking-AvaliTailStripeOne = (Type One) Striped Avali Tail
-marking-AvaliTailStripeOne-tail_avalibase = Base Tail
-marking-AvaliTailStripeOne-tail_avali_primary = Primary
-marking-AvaliTailStripeOne-tail_avali_secondary = Secondary
-
-
-marking-AvaliEarsTrimOne = (Type One) Trimmed Avali Ears
-marking-AvaliEarsTrimOne-ears_avalibase_primary = Top Ears
-marking-AvaliEarsTrimOne-ears_top_primary = Top Trim (Primary)
-marking-AvaliEarsTrimOne-ears_top_secondary = Top Trim (Secondary)
-marking-AvaliEarsTrimOne-ears_avalibase_secondary = Bottom Ears
-marking-AvaliEarsTrimOne-ears_bottom_primary = Bottom Trim (Primary)
-marking-AvaliEarsTrimOne-ears_bottom_secondary = Bottom Trim (Secondary)
-
-marking-AvaliHeadTrimOne = (Type One) Trimmed Avali Head
-marking-AvaliHeadTrimOne-head_primary = Primary
-marking-AvaliHeadTrimOne-head_secondary = Secondary
-
-marking-AvaliTorsoTrimOne = (Type One) Trimmed Avali Chest
-marking-AvaliTorsoTrimOne-torso_primary = Primary
-marking-AvaliTorsoTrimOne-torso_secondary = Secondary
-
-marking-AvaliLArmTrimOne = (Type One) Trimmed Avali Left Arms
-marking-AvaliLArmTrimOne-larm_primary = Primary
-marking-AvaliLArmTrimOne-larm_secondary = Secondary
-
-marking-AvaliRArmTrimOne = (Type One) Trimmed Avali Right Arms
-marking-AvaliRArmTrimOne-rarm_primary = Primary
-marking-AvaliRArmTrimOne-rarm_secondary = Secondary
-
-marking-AvaliLHandTrimOne = (Type One) Trimmed Avali Left Hands
-marking-AvaliLHandTrimOne-lhand_primary = Primary
-marking-AvaliLHandTrimOne-lhand_secondary = Secondary
-
-marking-AvaliRHandTrimOne = (Type One) Trimmed Avali Right Hands
-marking-AvaliRHandTrimOne-rhand_primary = Primary
-marking-AvaliRHandTrimOne-rhand_secondary = Secondary
-
-marking-AvaliLLegTrimOne = (Type One) Trimmed Avali Left Leg
-marking-AvaliLLegTrimOne-lleg_primary = Primary
-marking-AvaliLLegTrimOne-lleg_secondary = Secondary
-
-marking-AvaliRLegTrimOne = (Type One) Trimmed Avali Right Leg
-marking-AvaliRLegTrimOne-rleg_primary = Primary
-marking-AvaliRLegTrimOne-rleg_secondary = Secondary
-
-marking-AvaliTailTrimOne = (Type One) Trimmed Avali Tail
-marking-AvaliTailTrimOne-tail_avalibase = Base Tail
-marking-AvaliTailTrimOne-tail_avali_primary = Primary
-marking-AvaliTailTrimOne-tail_avali_secondary = Secondary
+marking-AvaliTailStripeOne = (Тип один) Смугастий хвіст авалі
+marking-AvaliTailStripeOne-tail_avalibase = Основний хвіст
+marking-AvaliTailStripeOne-tail_avali_primary = Основний
+marking-AvaliTailStripeOne-tail_avali_secondary = Додатковий
 
 
-marking-AvaliEarsTrimTwo = (Type Two) Trimmed Avali Ears
-marking-AvaliEarsTrimTwo-ears_avalibase_primary = Top Ears
-marking-AvaliEarsTrimTwo-ears_top_primary = Top Trim (Primary)
-marking-AvaliEarsTrimTwo-ears_top_secondary = Top Trim (Secondary)
-marking-AvaliEarsTrimTwo-ears_avalibase_secondary = Bottom Ears
-marking-AvaliEarsTrimTwo-ears_bottom_primary = Bottom Trim (Primary)
-marking-AvaliEarsTrimTwo-ears_bottom_secondary = Bottom Trim (Secondary)
+marking-AvaliEarsTrimOne = (Тип один) Оздоблені вуха авалі
+marking-AvaliEarsTrimOne-ears_avalibase_primary = Верхні вуха
+marking-AvaliEarsTrimOne-ears_avalibase_secondary = Нижні вуха
+marking-AvaliEarsTrimOne-ears_top_primary = Верхнє оздоблення (основне)
+marking-AvaliEarsTrimOne-ears_top_secondary = Верхнє оздоблення (додаткове)
+marking-AvaliEarsTrimOne-ears_bottom_primary = Нижнє оздоблення (основне)
+marking-AvaliEarsTrimOne-ears_bottom_secondary = Нижнє оздоблення (додаткове)
 
-marking-AvaliHeadTrimTwo = (Type Two) Trimmed Avali Head
-marking-AvaliHeadTrimTwo-head_primary = Primary
-marking-AvaliHeadTrimTwo-head_secondary = Secondary
+marking-AvaliHeadTrimOne = (Тип один) Оздоблена голова авалі
+marking-AvaliHeadTrimOne-head_primary = Основний
+marking-AvaliHeadTrimOne-head_secondary = Додатковий
 
-marking-AvaliTorsoTrimTwo = (Type Two) Trimmed Avali Chest
-marking-AvaliTorsoTrimTwo-torso_primary = Primary
-marking-AvaliTorsoTrimTwo-torso_secondary = Secondary
+marking-AvaliTorsoTrimOne = (Тип один) Оздоблені груди авалі
+marking-AvaliTorsoTrimOne-torso_primary = Основний
+marking-AvaliTorsoTrimOne-torso_secondary = Додатковий
 
-marking-AvaliLArmTrimTwo = (Type Two) Trimmed Avali Left Arms
-marking-AvaliLArmTrimTwo-larm_primary = Primary
-marking-AvaliLArmTrimTwo-larm_secondary = Secondary
+marking-AvaliLArmTrimOne = (Тип один) Оздоблені ліві руки авалі
+marking-AvaliLArmTrimOne-larm_primary = Основний
+marking-AvaliLArmTrimOne-larm_secondary = Додатковий
 
-marking-AvaliRArmTrimTwo = (Type Two) Trimmed Avali Right Arms
-marking-AvaliRArmTrimTwo-rarm_primary = Primary
-marking-AvaliRArmTrimTwo-rarm_secondary = Secondary
+marking-AvaliRArmTrimOne = (Тип один) Оздоблені праві руки авалі
+marking-AvaliRArmTrimOne-rarm_primary = Основний
+marking-AvaliRArmTrimOne-rarm_secondary = Додатковий
 
-marking-AvaliLHandTrimTwo = (Type Two) Trimmed Avali Left Hands
-marking-AvaliLHandTrimTwo-lhand_primary = Primary
-marking-AvaliLHandTrimTwo-lhand_secondary = Secondary
+marking-AvaliLHandTrimOne = (Тип один) Оздоблені ліві кисті авалі
+marking-AvaliLHandTrimOne-lhand_primary = Основний
+marking-AvaliLHandTrimOne-lhand_secondary = Додатковий
 
-marking-AvaliRHandTrimTwo = (Type Two) Trimmed Avali Right Hands
-marking-AvaliRHandTrimTwo-rhand_primary = Primary
-marking-AvaliRHandTrimTwo-rhand_secondary = Secondary
+marking-AvaliRHandTrimOne = (Тип один) Оздоблені праві кисті авалі
+marking-AvaliRHandTrimOne-rhand_primary = Основний
+marking-AvaliRHandTrimOne-rhand_secondary = Додатковий
 
-marking-AvaliTailTrimTwo = (Type Two) Trimmed Avali Tail
-marking-AvaliTailTrimTwo-tail_avalibase = Tail Base
-marking-AvaliTailTrimTwo-tail_avali_primary = Primary
-marking-AvaliTailTrimTwo-tail_avali_secondary = Secondary
+marking-AvaliLLegTrimOne = (Тип один) Оздоблена ліва нога авалі
+marking-AvaliLLegTrimOne-lleg_primary = Основний
+marking-AvaliLLegTrimOne-lleg_secondary = Додатковий
 
-marking-AvaliMultiwingLeftHand = Multicolored Wing Left Hand
-marking-AvaliMultiwingLeftHand-l_hand_multiwing1 = First feather
-marking-AvaliMultiwingLeftHand-l_hand_multiwing2 = Second feather
-marking-AvaliMultiwingLeftHand-l_hand_multiwing3 = Third feather
-marking-AvaliMultiwingLeftHand-l_hand_multiwing4 = Fourth feather
-marking-AvaliMultiwingLeftHand-l_hand_isolated = Hand
+marking-AvaliRLegTrimOne = (Тип один) Оздоблена права нога авалі
+marking-AvaliRLegTrimOne-rleg_primary = Основний
+marking-AvaliRLegTrimOne-rleg_secondary = Додатковий
 
-marking-AvaliMultiwingRightHand = Multicolored Wing Right Hand
-marking-AvaliMultiwingRightHand-r_hand_multiwing1 = First feather
-marking-AvaliMultiwingRightHand-r_hand_multiwing2 = Second feather
-marking-AvaliMultiwingRightHand-r_hand_multiwing3 = Third feather
-marking-AvaliMultiwingRightHand-r_hand_multiwing4 = Fourth feather
-marking-AvaliMultiwingRightHand-r_hand_isolated = Hand
+marking-AvaliTailTrimOne = (Тип один) Оздоблений хвіст авалі
+marking-AvaliTailTrimOne-tail_avalibase = Основний хвіст
+marking-AvaliTailTrimOne-tail_avali_primary = Основний
+marking-AvaliTailTrimOne-tail_avali_secondary = Додатковий
 
-marking-AvaliMultiwingTipsLeftHand = Multicolored Wing With Tips Left Hand
-marking-AvaliMultiwingTipsLeftHand-l_hand_multiwing1 = First feather
-marking-AvaliMultiwingTipsLeftHand-l_hand_multiwing2 = Second feather
-marking-AvaliMultiwingTipsLeftHand-l_hand_multiwing3 = Third feather
-marking-AvaliMultiwingTipsLeftHand-l_hand_multiwing4 = Fourth feather
-marking-AvaliMultiwingTipsLeftHand-l_hand_wingtips = Feather tips
-marking-AvaliMultiwingTipsLefttHand-l_hand_isolated = Hand
+
+marking-AvaliEarsTrimTwo = (Тип два) Оздоблені вуха авалі
+marking-AvaliEarsTrimTwo-ears_avalibase_primary = Верхні вуха
+marking-AvaliEarsTrimTwo-ears_avalibase_secondary = Нижні вуха
+marking-AvaliEarsTrimTwo-ears_top_primary = Верхнє оздоблення (основне)
+marking-AvaliEarsTrimTwo-ears_top_secondary = Верхнє оздоблення (додаткове)
+marking-AvaliEarsTrimTwo-ears_bottom_primary = Нижнє оздоблення (основне)
+marking-AvaliEarsTrimTwo-ears_bottom_secondary = Нижнє оздоблення (додаткове)
+
+marking-AvaliHeadTrimTwo = (Тип два) Оздоблена голова авалі
+marking-AvaliHeadTrimTwo-head_primary = Основний
+marking-AvaliHeadTrimTwo-head_secondary = Додатковий
+
+marking-AvaliTorsoTrimTwo = (Тип два) Оздоблені груди авалі
+marking-AvaliTorsoTrimTwo-torso_primary = Основний
+marking-AvaliTorsoTrimTwo-torso_secondary = Додатковий
+
+marking-AvaliLArmTrimTwo = (Тип два) Оздоблені ліві руки авалі
+marking-AvaliLArmTrimTwo-larm_primary = Основний
+marking-AvaliLArmTrimTwo-larm_secondary = Додатковий
+
+marking-AvaliRArmTrimTwo = (Тип два) Оздоблені праві руки авалі
+marking-AvaliRArmTrimTwo-rarm_primary = Основний
+marking-AvaliRArmTrimTwo-rarm_secondary = Додатковий
+
+marking-AvaliLHandTrimTwo = (Тип два) Оздоблені ліві кисті авалі
+marking-AvaliLHandTrimTwo-lhand_primary = Основний
+marking-AvaliLHandTrimTwo-lhand_secondary = Додатковий
+
+marking-AvaliRHandTrimTwo = (Тип два) Оздоблені праві кисті авалі
+marking-AvaliRHandTrimTwo-rhand_primary = Основний
+marking-AvaliRHandTrimTwo-rhand_secondary = Додатковий
+
+marking-AvaliTailTrimTwo = (Тип два) Оздоблений хвіст авалі
+marking-AvaliTailTrimTwo-tail_avalibase = Основа хвоста
+marking-AvaliTailTrimTwo-tail_avali_primary = Основний
+marking-AvaliTailTrimTwo-tail_avali_secondary = Додатковий
+
+marking-AvaliMultiwingLeftHand = Багатобарвне крило, ліва кисть
+marking-AvaliMultiwingLeftHand-l_hand_multiwing1 = Перше перо
+marking-AvaliMultiwingLeftHand-l_hand_multiwing2 = Друге перо
+marking-AvaliMultiwingLeftHand-l_hand_multiwing3 = Третє перо
+marking-AvaliMultiwingLeftHand-l_hand_multiwing4 = Четверте перо
+marking-AvaliMultiwingLeftHand-l_hand_isolated = Кисть
+
+marking-AvaliMultiwingRightHand = Багатобарвне крило, права кисть
+marking-AvaliMultiwingRightHand-r_hand_multiwing1 = Перше перо
+marking-AvaliMultiwingRightHand-r_hand_multiwing2 = Друге перо
+marking-AvaliMultiwingRightHand-r_hand_multiwing3 = Третє перо
+marking-AvaliMultiwingRightHand-r_hand_multiwing4 = Четверте перо
+marking-AvaliMultiwingRightHand-r_hand_isolated = Кисть
+
+marking-AvaliMultiwingTipsLeftHand = Багатобарвне крило з кінчиками, ліва кисть
+marking-AvaliMultiwingTipsLeftHand-l_hand_multiwing1 = Перше перо
+marking-AvaliMultiwingTipsLeftHand-l_hand_multiwing2 = Друге перо
+marking-AvaliMultiwingTipsLeftHand-l_hand_multiwing3 = Третє перо
+marking-AvaliMultiwingTipsLeftHand-l_hand_multiwing4 = Четверте перо
+marking-AvaliMultiwingTipsLeftHand-l_hand_wingtips = Кінчики пір'я
+marking-AvaliMultiwingTipsLefttHand-l_hand_isolated = Кисть
 # Triad: corrects typo in 'Leftt' sibling above
-marking-AvaliMultiwingTipsLeftHand-l_hand_isolated = Hand
+marking-AvaliMultiwingTipsLeftHand-l_hand_isolated = Кисть
 
-marking-AvaliMultiwingTipsRightHand = Multicolored Wing With Tips Right Hand
-marking-AvaliMultiwingTipsRightHand-r_hand_multiwing1 = First Feather
-marking-AvaliMultiwingTipsRightHand-r_hand_multiwing2 = Second Feather
-marking-AvaliMultiwingTipsRightHand-r_hand_multiwing3 = Third Feather
-marking-AvaliMultiwingTipsRightHand-r_hand_multiwing4 = Fourth Feather
-marking-AvaliMultiwingTipsRightHand-r_hand_wingtips = Feather Tips
-marking-AvaliMultiwingTipsRightHand-r_hand_isolated = Hand
+marking-AvaliMultiwingTipsRightHand = Багатобарвне крило з кінчиками, права кисть
+marking-AvaliMultiwingTipsRightHand-r_hand_multiwing1 = Перше перо
+marking-AvaliMultiwingTipsRightHand-r_hand_multiwing2 = Друге перо
+marking-AvaliMultiwingTipsRightHand-r_hand_multiwing3 = Третє перо
+marking-AvaliMultiwingTipsRightHand-r_hand_multiwing4 = Четверте перо
+marking-AvaliMultiwingTipsRightHand-r_hand_wingtips = Кінчики пір'я
+marking-AvaliMultiwingTipsRightHand-r_hand_isolated = Кисть
 
-marking-AvaliBicoloredRightHand = Two Colored Wing Left Hand
-marking-AvaliBicoloredRightHand-r_hand_front = Front feathers
-marking-AvaliBicoloredRightHand-r_hand_back = Back feathers
-marking-AvaliBicoloredRightHand-r_hand_isolated = Hand
+marking-AvaliBicoloredRightHand = Двоколірне крило, ліва кисть
+marking-AvaliBicoloredRightHand-r_hand_front = Передні пера
+marking-AvaliBicoloredRightHand-r_hand_back = Задні пера
+marking-AvaliBicoloredRightHand-r_hand_isolated = Кисть
 
-marking-AvaliBicoloredLeftHand = Two Colored Wing Right Hand
-marking-AvaliBicoloredLeftHand-l_hand_front = Front feathers
-marking-AvaliBicoloredLeftHand-l_hand_back = Back feathers
-marking-AvaliBicoloredLeftHand-l_hand_isolated = Hand
+marking-AvaliBicoloredLeftHand = Двоколірне крило, права кисть
+marking-AvaliBicoloredLeftHand-l_hand_front = Передні пера
+marking-AvaliBicoloredLeftHand-l_hand_back = Задні пера
+marking-AvaliBicoloredLeftHand-l_hand_isolated = Кисть
 
-marking-AvaliBicoloredTipsLeftHand = Two Colored Wing with Tips Left Hand
-marking-AvaliBicoloredTipsLeftHand-l_hand_back = Under Side
-marking-AvaliBicoloredTipsLeftHand-l_hand_right = Outer Side
-marking-AvaliBicoloredTipsLeftHand-l_hand_isolated = Hand
+marking-AvaliBicoloredTipsLeftHand = Двоколірне крило з кінчиками, ліва кисть
+marking-AvaliBicoloredTipsLeftHand-l_hand_back = Нижня сторона
+marking-AvaliBicoloredTipsLeftHand-l_hand_right = Зовнішня сторона
+marking-AvaliBicoloredTipsLeftHand-l_hand_isolated = Кисть
 # Triad: missing sublayer keys referenced by avali.yml (BicoloredTips uses front/wingtips, not just right)
-marking-AvaliBicoloredTipsLeftHand-l_hand_front = Front feathers
-marking-AvaliBicoloredTipsLeftHand-l_hand_wingtips = Feather tips
+marking-AvaliBicoloredTipsLeftHand-l_hand_front = Передні пера
+marking-AvaliBicoloredTipsLeftHand-l_hand_wingtips = Кінчики пір'я
 # End Triad
 
-marking-AvaliBicoloredTipsRightHand = Two Colored Wing with Tips Right Hand
-marking-AvaliBicoloredTipsRightHand-r_hand_back = Under Side
-marking-AvaliBicoloredTipsRightHand-r_hand_right = Outer Side
-marking-AvaliBicoloredTipsRightHand-r_hand_isolated = Hand
+marking-AvaliBicoloredTipsRightHand = Двоколірне крило з кінчиками, права кисть
+marking-AvaliBicoloredTipsRightHand-r_hand_back = Нижня сторона
+marking-AvaliBicoloredTipsRightHand-r_hand_right = Зовнішня сторона
+marking-AvaliBicoloredTipsRightHand-r_hand_isolated = Кисть
 # Triad: missing sublayer keys referenced by avali.yml (BicoloredTips uses front/wingtips, not just right)
-marking-AvaliBicoloredTipsRightHand-r_hand_front = Front feathers
-marking-AvaliBicoloredTipsRightHand-r_hand_wingtips = Feather tips
+marking-AvaliBicoloredTipsRightHand-r_hand_front = Передні пера
+marking-AvaliBicoloredTipsRightHand-r_hand_wingtips = Кінчики пір'я
 # End Triad
 
-marking-AvaliEarringOne = Avali Earring One
-marking-AvaliEarringOne-avali_earring1_1 = Top
-marking-AvaliEarringOne-avali_earring1_2 = Middle
-marking-AvaliEarringOne-avali_earring1_3 = Bottom
+marking-AvaliEarringOne = Сережка авалі, одна
+marking-AvaliEarringOne-avali_earring1_1 = Верх
+marking-AvaliEarringOne-avali_earring1_2 = Середина
+marking-AvaliEarringOne-avali_earring1_3 = Низ
 
-marking-AvaliEarringTwo = Avali Earring Two
-marking-AvaliEarringTwo-avali_earring2_1 = Top
-marking-AvaliEarringTwo-avali_earring2_2 = Middle
-marking-AvaliEarringTwo-avali_earring2_3 = Bottom
+marking-AvaliEarringTwo = Сережка авалі, друга
+marking-AvaliEarringTwo-avali_earring2_1 = Верх
+marking-AvaliEarringTwo-avali_earring2_2 = Середина
+marking-AvaliEarringTwo-avali_earring2_3 = Низ
 
-marking-AvaliEarringThree = Avali Earring Three
-marking-AvaliEarringThree-avali_earring3_1 = Top
-marking-AvaliEarringThree-avali_earring3_2 = Middle
-marking-AvaliEarringThree-avali_earring3_3 = Bottom
+marking-AvaliEarringThree = Сережка авалі, третя
+marking-AvaliEarringThree-avali_earring3_1 = Верх
+marking-AvaliEarringThree-avali_earring3_2 = Середина
+marking-AvaliEarringThree-avali_earring3_3 = Низ
 
-marking-AvaliEarringFour = Avali Earring Four
-marking-AvaliEarringFour-avali_earring4_1 = Top
-marking-AvaliEarringFour-avali_earring4_2 = Middle
-marking-AvaliEarringFour-avali_earring4_3 = Bottom
+marking-AvaliEarringFour = Сережка авалі, четверта
+marking-AvaliEarringFour-avali_earring4_1 = Верх
+marking-AvaliEarringFour-avali_earring4_2 = Середина
+marking-AvaliEarringFour-avali_earring4_3 = Низ
 
-marking-AvaliTailbandOne = Avali Tailband One
-marking-AvaliTailbandOne-avali_tailband1_1 = Top
-marking-AvaliTailbandOne-avali_tailband1_2 = Middle
-marking-AvaliTailbandOne-avali_tailband1_3 = Bottom
+marking-AvaliTailbandOne = Стрічка на хвіст авалі, одна
+marking-AvaliTailbandOne-avali_tailband1_1 = Верх
+marking-AvaliTailbandOne-avali_tailband1_2 = Середина
+marking-AvaliTailbandOne-avali_tailband1_3 = Низ
 
-marking-AvaliTailbandTwo = Avali Tailband Two
-marking-AvaliTailbandTwo-avali_tailband2_1 = Top
-marking-AvaliTailbandTwo-avali_tailband2_2 = Bottom
+marking-AvaliTailbandTwo = Стрічка на хвіст авалі, друга
+marking-AvaliTailbandTwo-avali_tailband2_1 = Верх
+marking-AvaliTailbandTwo-avali_tailband2_2 = Низ
 
-marking-AvaliTailbandThree = Avali Tailband Three
-marking-AvaliTailbandThree-avali_tailband3_1 = Top
-marking-AvaliTailbandThree-avali_tailband3_2 = Middle
-marking-AvaliTailbandThree-avali_tailband3_3 = Bottom
+marking-AvaliTailbandThree = Стрічка на хвіст авалі, третя
+marking-AvaliTailbandThree-avali_tailband3_1 = Верх
+marking-AvaliTailbandThree-avali_tailband3_2 = Середина
+marking-AvaliTailbandThree-avali_tailband3_3 = Низ
 
-marking-AvaliTailbandCombined = Avali Tailbands Combined
-marking-AvaliTailbandCombined-avali_tailband_combined_1 = Top
-marking-AvaliTailbandCombined-avali_tailband_combined_2 = Middle
-marking-AvaliTailbandCombined-avali_tailband_combined_3 = Bottom
+marking-AvaliTailbandCombined = Стрічки на хвіст авалі, разом
+marking-AvaliTailbandCombined-avali_tailband_combined_1 = Верх
+marking-AvaliTailbandCombined-avali_tailband_combined_2 = Середина
+marking-AvaliTailbandCombined-avali_tailband_combined_3 = Низ
 
-marking-AvaliEarringCombined = Avali Earrings Combined
-marking-AvaliEarringCombined-avali_earring_combined_1 = Top
-marking-AvaliEarringCombined-avali_earring_combined_2 = Middle
-marking-AvaliEarringCombined-avali_earring_combined_3 = Bottom
+marking-AvaliEarringCombined = Сережки авалі, разом
+marking-AvaliEarringCombined-avali_earring_combined_1 = Верх
+marking-AvaliEarringCombined-avali_earring_combined_2 = Середина
+marking-AvaliEarringCombined-avali_earring_combined_3 = Низ
 
-marking-AvaliEarring = Avali Earrings
-marking-AvaliEarring-avali_earring_combined_1 = Earring Color
+marking-AvaliEarring = Сережки авалі
+marking-AvaliEarring-avali_earring_combined_1 = Колір сережки

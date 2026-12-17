@@ -1,2 +1,2 @@
-research-technology-nuclear-power = Nuclear Power
-research-technology-nuclear-recycling = Nuclear Waste Recycling
+research-technology-nuclear-power = Ядерна енергетика
+research-technology-nuclear-recycling = Переробка ядерних відходів

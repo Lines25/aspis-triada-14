@@ -1,8 +1,8 @@
-marking-BodyhairHumanMale-human_bodyhair_male = Body Hair
-marking-BodyhairHumanMale = Body Hair
+marking-BodyhairHumanMale-human_bodyhair_male = Волосся на тілі
+marking-BodyhairHumanMale = Волосся на тілі
 
-marking-BodyhairHumanFemale-human_bodyhair_female = Body Hair
-marking-BodyhairHumanFemale = Body Hair
+marking-BodyhairHumanFemale-human_bodyhair_female = Волосся на тілі
+marking-BodyhairHumanFemale = Волосся на тілі
 
-marking-BodyhairHumanUnsexed-human_bodyhair_unsexed = Body Hair
-marking-BodyhairHumanUnsexed = Body Hair
+marking-BodyhairHumanUnsexed-human_bodyhair_unsexed = Волосся на тілі
+marking-BodyhairHumanUnsexed = Волосся на тілі

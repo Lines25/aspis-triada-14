@@ -1,9 +1,9 @@
 # Names
-chat-emote-name-baa = Baa
-chat-emote-name-moo = Moo
-chat-emote-name-hiss = Hiss
+chat-emote-name-baa = Мекання
+chat-emote-name-moo = Мукання
+chat-emote-name-hiss = Шипіння
 
 # Message
-chat-emote-msg-baa = baas.
-chat-emote-msg-moo = moos.
-chat-emote-msg-hiss = hisses.
+chat-emote-msg-baa = мекає.
+chat-emote-msg-moo = мукає.
+chat-emote-msg-hiss = шипить.

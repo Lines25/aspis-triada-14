@@ -1,2 +1,2 @@
-ent-CrateVendingMachineRestockPrideFilled = Pride-O-Mat restock crate
-    .desc = Contains two restock boxes for a Pride-O-Mat.
+ent-CrateVendingMachineRestockPrideFilled = Ящик поповнення Pride-O-Mat
+    .desc = Містить дві коробки поповнення для Pride-O-Mat.

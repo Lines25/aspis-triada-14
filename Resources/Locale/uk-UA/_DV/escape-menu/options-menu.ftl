@@ -1,4 +1,4 @@
-﻿ui-options-tab-extra = Extra
-ui-options-general-forknotice = Note: These settings are fork-specific and might not apply on other servers.
+ui-options-tab-extra = Додатково
+ui-options-general-forknotice = Примітка: ці налаштування специфічні для форку і можуть не діяти на інших серверах.
 
-ui-options-no-filters = Disable species vision filters
+ui-options-no-filters = Вимкнути фільтри зору видів

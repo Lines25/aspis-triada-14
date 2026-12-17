@@ -1,7 +1,7 @@
-research-console-unlocks-text = Unlocked recipes:
-research-console-required-text = Prerequisites:
-research-console-no-tech-requirements = [color=green]This technology has no prerequisites![/color]
-research-console-menu-recenter-button = Recenter
-research-console-menu-server-researched-button = Researched
-research-console-tech-cost-label = { $cost } R.P.
+research-console-unlocks-text = Розблоковані рецепти:
+research-console-required-text = Передумови:
+research-console-no-tech-requirements = [color=green]Ця технологія не має передумов![/color]
+research-console-menu-recenter-button = Відцентрувати
+research-console-menu-server-researched-button = Досліджено
+research-console-tech-cost-label = { $cost } Д.Р.
 research-console-tier-percentage = : { $perc }%

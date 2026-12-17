@@ -1,8 +1,8 @@
-grid-claimer-verb-claim = Claim Grid
-grid-claimer-verb-unclaim = Unclaim Grid
+grid-claimer-verb-claim = Заявити права на сітку
+grid-claimer-verb-unclaim = Зняти права на сітку
 
-grid-claimer-unclaim-fail = There's other claimers left.
-grid-claimer-unclaim = Unclaimed grid.
+grid-claimer-unclaim-fail = Залишилися інші заявники.
+grid-claimer-unclaim = Права на сітку знято.
 
-grid-claimer-claim = Claimed grid.
-grid-claimer-claim-already = Claimed grid, but it was already claimed.
+grid-claimer-claim = Права на сітку заявлено.
+grid-claimer-claim-already = Права на сітку заявлено, але вона вже була заявлена.

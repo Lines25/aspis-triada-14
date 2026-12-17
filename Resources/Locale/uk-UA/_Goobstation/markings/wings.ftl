@@ -1,8 +1,8 @@
-markings-category-Wings = Wings
+markings-category-Wings = Крила
 
-marking-WingsRobotic = Robotic Wings
-marking-WingsRoboticMerciful = Merciful Robotic Wings
+marking-WingsRobotic = Роботичні крила
+marking-WingsRoboticMerciful = Милосердні роботичні крила
 # Triad: missing sublayer keys referenced by IPCwings.yml
-marking-WingsRoboticMerciful-merciful_base = Base
-marking-WingsRoboticMerciful-merciful_light = Light Accent
+marking-WingsRoboticMerciful-merciful_base = Основа
+marking-WingsRoboticMerciful-merciful_light = Світловий акцент
 # End Triad

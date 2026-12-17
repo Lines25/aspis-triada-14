@@ -1,1 +1,1 @@
-station-event-ion-storm-nf-start-announcement = Ion storm detected in the sector. Please check all AI-controlled equipment for errors.
+station-event-ion-storm-nf-start-announcement = У секторі виявлено іонну бурю. Перевірте все обладнання під керуванням ШІ на помилки.

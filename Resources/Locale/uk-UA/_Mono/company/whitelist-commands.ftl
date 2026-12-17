@@ -1,28 +1,28 @@
-cmd-company-not-enough-permissions = Insufficient permissions to use this command.
+cmd-company-not-enough-permissions = Недостатньо прав для використання цієї команди.
 
-cmd-faction-company-does-not-exist = Company {$company} does not exist.
-cmd-faction-player-not-found = Player {$player} not found.
-cmd-faction-hint-player = [player]
-cmd-faction-hint-company = [company]
+cmd-faction-company-does-not-exist = Компанії {$company} не існує.
+cmd-faction-player-not-found = Гравця {$player} не знайдено.
+cmd-faction-hint-player = [гравець]
+cmd-faction-hint-company = [компанія]
 
-command-description-faction-addmember = Lets a player play a whitelisted player faction.
-cmd-company-memberadd-already-whitelisted = {$player} is already whitelisted to play as {$companyId} .({$companyName}).
-cmd-company-memberadd-added = Added {$player} to the {$companyId} ({$companyName}) whitelist.
+command-description-faction-addmember = Дозволяє гравцю грати за фракцію гравця з білого списку.
+cmd-company-memberadd-already-whitelisted = {$player} уже має дозвіл грати за {$companyId} .({$companyName}).
+cmd-company-memberadd-added = {$player} додано до білого списку {$companyId} ({$companyName}).
 
-command-description-faction-playercompanies = Gets all the factions that a player has been whitelisted for.
-cmd-company-playercompanies-whitelisted-for = Player {$player} is whitelisted for:
+command-description-faction-playercompanies = Показує всі фракції, на які гравець має дозвіл.
+cmd-company-playercompanies-whitelisted-for = Гравець {$player} має дозвіл на:
 {$companies}
 
-command-description-faction-members = Gets all the players that has been whitelisted for a player faction.
-cmd-company-members-whitelisted-for = Company {$company} is whitelisted for:
+command-description-faction-members = Показує всіх гравців, які мають дозвіл на фракцію гравця.
+cmd-company-members-whitelisted-for = Компанія {$company} має дозвіл для:
     {$players}
-    {$company} owners:
+    Власники {$company}:
     {$owners}
 
-command-description-faction-setowner = Set owner status of a player in a player faction. Note: Add member to the faction before this command!
-cmd-company-setowner-success = Successfully changed owner status of {$player} to {$status}
+command-description-faction-setowner = Встановити статус власника для гравця у фракції гравця. Примітка: спершу додайте гравця до фракції!
+cmd-company-setowner-success = Статус власника для {$player} успішно змінено на {$status}
 
-command-description-faction-removemember = Removes a player's ability to play a whitelisted player faction.
-cmd-company-memberremove-removed = Removed {$player} from the whitelist for {$companyId} ({$companyName}).
+command-description-faction-removemember = Забирає в гравця можливість грати за фракцію гравця з білого списку.
+cmd-company-memberremove-removed = {$player} видалено з білого списку {$companyId} ({$companyName}).
 
-cmd-company-was-not-whitelisted = {$player} was not whitelisted to play as {$companyId} ({$companyName}).
+cmd-company-was-not-whitelisted = {$player} не мав дозволу грати за {$companyId} ({$companyName}).

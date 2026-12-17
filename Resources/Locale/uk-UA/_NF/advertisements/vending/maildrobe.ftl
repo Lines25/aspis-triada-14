@@ -1,2 +1,2 @@
-advertisement-maildrobe-1 = Outrun any dog with our psuedo-suede duracarbon mail shorts! Limited supply!
-advertisement-maildrobe-2 = Blue looks good on you!
+advertisement-maildrobe-1 = Випередьте будь-якого пса в наших шортах листоноші з псевдозамші та довговічного карбону! Обмежена кількість!
+advertisement-maildrobe-2 = Блакитний вам личить!

@@ -1,7 +1,7 @@
-collective-mind-dragon = Fishmind
-collective-mind-lingmind = Hivemind
-collective-mind-tidemind = Tidemind
-collective-mind-blobmind = Blobmind
-collective-mind-mansus-link = Mansus Link
-collective-mind-abductormind = Glorpmind
-collective-mind-binary = Binary
+collective-mind-dragon = Розум риб
+collective-mind-lingmind = Розум вулика
+collective-mind-tidemind = Розум натовпу
+collective-mind-blobmind = Розум блоба
+collective-mind-mansus-link = Зв'язок Мансусу
+collective-mind-abductormind = Розум Ґлорпа
+collective-mind-binary = Бінарний

@@ -1,1 +1,1 @@
-map-name-tfa-high-command = TFA High Command
+map-name-tfa-high-command = Генеральне командування TFA

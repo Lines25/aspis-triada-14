@@ -1,5 +1,5 @@
-thruster-comp-burn-self = You feel the exhaust from {THE($thruster)} burn you!
-thruster-comp-burn-others = The exhaust from {THE($thruster)} burns {THE($target)}!
+thruster-comp-burn-self = Ви відчуваєте, як вихлоп із {THE($thruster)} обпікає вас!
+thruster-comp-burn-others = Вихлоп із {THE($thruster)} обпікає {THE($target)}!
 
-thruster-comp-need-clear-space = The thruster needs a [bold][color=cyan]clear view[/color][/bold] of space from any direction to properly function.
-thruster-comp-need-clearance-percentage = It is [bold][color=yellow]{TOSTRING($percent, "P0")}[/color][/bold] clear to space.
+thruster-comp-need-clear-space = Двигуну потрібен [bold][color=cyan]вільний вигляд[/color][/bold] у космос з будь-якого боку для нормальної роботи.
+thruster-comp-need-clearance-percentage = Він [bold][color=yellow]{TOSTRING($percent, "P0")}[/color][/bold] відкритий у космос.

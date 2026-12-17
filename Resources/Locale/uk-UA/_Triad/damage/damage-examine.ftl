@@ -1,4 +1,4 @@
 # Damage examines
-damage-examine-ap = It has the following [color=lightgreen]armor penetration[/color] rating:
-damage-ap-value = - It penetrates [color=yellow]{$amount}%[/color] of armor.
-damage-ap-value-less-effective = - It is resisted by armor [color=red]{$amount}%[/color] more.
+damage-examine-ap = Має такий показник [color=lightgreen]бронепробиття[/color]:
+damage-ap-value = - Пробиває [color=yellow]{$amount}%[/color] броні.
+damage-ap-value-less-effective = - Броня чинить опір на [color=red]{$amount}%[/color] більше.

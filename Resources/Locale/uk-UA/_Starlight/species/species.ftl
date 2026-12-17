@@ -1,2 +1,2 @@
-﻿species-name-avali = Avali
-species-name-shadekin = Shadekin
+species-name-avali = Авалі
+species-name-shadekin = Шейдкін

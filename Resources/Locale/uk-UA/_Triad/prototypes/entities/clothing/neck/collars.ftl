@@ -1,14 +1,14 @@
-ent-ClothingNeckCollarEpi = science collar
-    .desc = A collar showing how loyal you are to science!
+ent-ClothingNeckCollarEpi = науковий нашийник
+    .desc = Нашийник, що показує вашу вірність науці!
 
-ent-ClothingNeckCollarLogi = cargo collar
-    .desc = Who's a good courier?
+ent-ClothingNeckCollarLogi = вантажний нашийник
+    .desc = Хто гарний кур'єр?
 
-ent-ClothingNeckCollarSec = security collar
-    .desc = Be the best guard dog in the sector!
+ent-ClothingNeckCollarSec = охоронний нашийник
+    .desc = Будь найкращим сторожовим псом у секторі!
 
-ent-ClothingNeckCollarCmd = captain's collar
-    .desc = The top dog (or cat) around.
+ent-ClothingNeckCollarCmd = капітанський нашийник
+    .desc = Головний пес (або кіт) тут.
 
-ent-ClothingNeckCollarSyndi = blood-red collar
-    .desc = Sometimes you gotta be naughty.
+ent-ClothingNeckCollarSyndi = криваво-червоний нашийник
+    .desc = Іноді треба бути неслухняним.

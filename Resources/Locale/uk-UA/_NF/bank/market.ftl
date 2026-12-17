@@ -1,5 +1,5 @@
-market-modifier-buy-high = This machine charges [color=red]{$mod}x[/color] market rate.
-market-modifier-buy-low = This machine charges [color=green]{$mod}x[/color] market rate.
+market-modifier-buy-high = Ця машина стягує [color=red]{$mod}x[/color] ринкової ціни.
+market-modifier-buy-low = Ця машина стягує [color=green]{$mod}x[/color] ринкової ціни.
 
-market-modifier-sell-high = This machine pays out at [color=green]{$mod}x[/color] market rate.
-market-modifier-sell-low = This machine pays out at [color=red]{$mod}x[/color] market rate.
+market-modifier-sell-high = Ця машина платить за [color=green]{$mod}x[/color] ринкової ціни.
+market-modifier-sell-low = Ця машина платить за [color=red]{$mod}x[/color] ринкової ціни.

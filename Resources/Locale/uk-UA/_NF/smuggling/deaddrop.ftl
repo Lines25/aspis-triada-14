@@ -1,19 +1,19 @@
-deaddrop-shuttle-name = Syndicate Supply Drop
-deaddrop-search-text = Search closer
-deaddrop-hint-pretext = A Syndicate drop pod will be dispatched to the following coordinates:
-deaddrop-hint-posttext = Our agents on the inside will pay anyone willing to smuggle these goods into TFA territory.
-deaddrop-hint-next-drop = Expect the next drop here around {$time}.
-deaddrop-hint-name = neatly folded paper
-deaddrop-hint-desc = A piece of paper, cleanly folded to fit into a small hiding space
+deaddrop-shuttle-name = Скидання постачання синдикату
+deaddrop-search-text = Пошукати ближче
+deaddrop-hint-pretext = Скидальну капсулу синдикату буде відправлено на такі координати:
+deaddrop-hint-posttext = Наші агенти всередині заплатять будь-кому, хто погодиться провезти ці товари на територію TFA.
+deaddrop-hint-next-drop = Очікуйте наступну схованку тут близько {$time}.
+deaddrop-hint-name = акуратно складений папір
+deaddrop-hint-desc = Аркуш паперу, акуратно складений, щоб уміститися в малу схованку
 
-smuggling-report-nfsd-general = Syndicate dead drop activity detected.
-smuggling-report-nfsd-alternative = Syndicate dead drop activity detected, possible locations: {$location1} or {$location2}.
-smuggling-report-nfsd-specific = Syndicate dead drop activity detected at {$location}.
-smuggling-report-nfsd-pod = Syndicate drop pod detected. Estimated location: ({$x}, {$y})
-smuggling-report-pirate = Syndicate drop pod detected. Estimated Location: ({$x}, {$y})
+smuggling-report-nfsd-general = Виявлено активність схованки синдикату.
+smuggling-report-nfsd-alternative = Виявлено активність схованки синдикату, можливі місця: {$location1} або {$location2}.
+smuggling-report-nfsd-specific = Виявлено активність схованки синдикату в {$location}.
+smuggling-report-nfsd-pod = Виявлено скидальну капсулу синдикату. Орієнтовне місце: ({$x}, {$y})
+smuggling-report-pirate = Виявлено скидальну капсулу синдикату. Орієнтовне місце: ({$x}, {$y})
 
-deaddrop-faxed-hint-name = suspicious fax
+deaddrop-faxed-hint-name = підозрілий факс
 deaddrop-faxed-hint-content =
-    Not much time.
-    Spinward Syndicate needs help.
-deaddrop-faxed-hint-signature = Syndicate Logistics
+    Часу мало.
+    Синдикату Спінворда потрібна допомога.
+deaddrop-faxed-hint-signature = Логістика синдикату

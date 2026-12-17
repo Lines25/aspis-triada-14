@@ -1,8 +1,8 @@
-ship-saving-contraband-examine-verb-text = Ship Storing Eligibility
-ship-saving-contraband-examine-verb-message = Check if this item is eligible to be stored on a ship.
+ship-saving-contraband-examine-verb-text = Право на збереження корабля
+ship-saving-contraband-examine-verb-message = Перевірити, чи можна зберегти цей предмет на кораблі.
 
-ship-saving-contraband-1-text = [color=green]This is listed as Class 1 Ship Contraband. Legal to own, but will be seized upon storing to the shipyard.[/color]
-ship-saving-contraband-2-text = [color=yellow]This is listed as Class 2 Ship Contraband. Civilian possession is illegal and will be seized upon storing to the shipyard.[/color]
-ship-saving-contraband-3-text = [color=red]This is listed as Class 3 Ship Contraband. Posession of this item is illegal and will be seized upon storing to the shipyard.[/color]
+ship-saving-contraband-1-text = [color=green]Це контрабанда корабля 1 класу. Володіти законно, але її вилучать під час збереження в корабельнях.[/color]
+ship-saving-contraband-2-text = [color=yellow]Це контрабанда корабля 2 класу. Цивільне володіння незаконне, її вилучать під час збереження в корабельнях.[/color]
+ship-saving-contraband-3-text = [color=red]Це контрабанда корабля 3 класу. Володіння цим предметом незаконне, його вилучать під час збереження в корабельнях.[/color]
 
-ship-saving-contraband-2a-text = [color=yellow]This is listed as Class 2A Ship Contraband. Property of TDF Faction.[/color]
+ship-saving-contraband-2a-text = [color=yellow]Це контрабанда корабля 2A класу. Власність фракції TDF.[/color]

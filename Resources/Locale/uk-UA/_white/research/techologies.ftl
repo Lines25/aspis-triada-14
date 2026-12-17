@@ -1,2 +1,2 @@
-research-technology-night-vision = Night Vision Technology
-research-technology-thermal-vision = Thermal Vision Technology
+research-technology-night-vision = Технологія нічного бачення
+research-technology-thermal-vision = Технологія теплового бачення

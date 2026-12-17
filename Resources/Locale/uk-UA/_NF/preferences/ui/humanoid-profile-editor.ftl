@@ -1,3 +1,3 @@
-humanoid-profile-editor-preference-messenger = Messenger
+humanoid-profile-editor-preference-messenger = Месенджер
 
-trait-category-height = Height
+trait-category-height = Зріст

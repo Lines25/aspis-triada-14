@@ -1,3 +1,3 @@
 # Implants
-uplink-bionic-syrinx-implanter-name = Bionic Syrinx Implanter
-uplink-bionic-syrinx-implanter-desc = An implant that enhances a harpy's natural talent for mimicry to let you adjust your voice to whoever you can think of.
+uplink-bionic-syrinx-implanter-name = Імплантер біонічної сиринги
+uplink-bionic-syrinx-implanter-desc = Імплант, що посилює природний талант гарпії до наслідування та дає змогу змінювати голос на будь-кого.

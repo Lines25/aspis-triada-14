@@ -1,3 +1,3 @@
-﻿# Mapping prototypes
+# Mapping prototypes
 # General
-holopad-general-tdf-command = TDF Outpost - Command Center
+holopad-general-tdf-command = Форпост TDF — центр командування

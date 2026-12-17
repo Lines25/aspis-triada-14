@@ -1,32 +1,32 @@
 # goblin ears
-marking-GoblinEarsBasic = Basic Ears
-marking-GoblinEarsBasic-goblin_ears_default = Basic Ears
+marking-GoblinEarsBasic = Звичайні вуха
+marking-GoblinEarsBasic-goblin_ears_default = Звичайні вуха
 
-marking-GoblinEarsBasicAlt = Basic Ears (Alt)
-marking-GoblinEarsBasicAlt-goblin_ears_default_alt = Basic Ears (Alt)
+marking-GoblinEarsBasicAlt = Звичайні вуха (альт.)
+marking-GoblinEarsBasicAlt-goblin_ears_default_alt = Звичайні вуха (альт.)
 
-marking-GoblinEarsLong01 = Long Ears (Tips Down)
-marking-GoblinEarsLong01-goblin_ears_long_01 = Long Ears (Tips Down)
+marking-GoblinEarsLong01 = Довгі вуха (кінчики вниз)
+marking-GoblinEarsLong01-goblin_ears_long_01 = Довгі вуха (кінчики вниз)
 
-marking-GoblinEarsLong02 = Long Ears (Tips Up)
-marking-GoblinEarsLong02-goblin_ears_long_02 = Long Ears (Tips Up)
+marking-GoblinEarsLong02 = Довгі вуха (кінчики вгору)
+marking-GoblinEarsLong02-goblin_ears_long_02 = Довгі вуха (кінчики вгору)
 
 # goblin noses
-marking-GoblinNoseBasic = Basic Nose
-marking-GoblinNoseBasic-goblin_nose_default = Basic Nose
+marking-GoblinNoseBasic = Звичайний ніс
+marking-GoblinNoseBasic-goblin_nose_default = Звичайний ніс
 
-marking-GoblinNoseLong = Long Nose
-marking-GoblinNoseLong-goblin_nose_long = Long Nose
+marking-GoblinNoseLong = Довгий ніс
+marking-GoblinNoseLong-goblin_nose_long = Довгий ніс
 
-marking-GoblinNoseCrooked = Crooked Nose
-marking-GoblinNoseCrooked-goblin_nose_crooked = Crooked Nose
+marking-GoblinNoseCrooked = Кривий ніс
+marking-GoblinNoseCrooked-goblin_nose_crooked = Кривий ніс
 
 # goblin tusks
-marking-GoblinTusksBasic = No Tusks
-marking-GoblinTusksBasic-goblin_tusks_none = No Tusks
+marking-GoblinTusksBasic = Без ікл
+marking-GoblinTusksBasic-goblin_tusks_none = Без ікл
 
-marking-GoblinTusksSmall = Small Tusks
-marking-GoblinTusksSmall-goblin_tusks_small = Small Tusks
+marking-GoblinTusksSmall = Маленькі ікла
+marking-GoblinTusksSmall-goblin_tusks_small = Маленькі ікла
 
-marking-GoblinTusksBig = Long Tusks
-marking-GoblinTusksBig-goblin_tusks_big = Long Tusks
+marking-GoblinTusksBig = Довгі ікла
+marking-GoblinTusksBig-goblin_tusks_big = Довгі ікла

@@ -1,18 +1,18 @@
 # TDF
-job-name-tdf-chief-enforcer = Chief Enforcer
-job-name-tdf-lieutenant = Lieutenant
-job-name-tdf-patrol-team-leader = Patrol Team Leader
-job-name-tdf-medic = Combat Medic
-job-name-tdf-enforcer = Enforcer
-job-name-tdf-cadet = Cadet
+job-name-tdf-chief-enforcer = Шериф
+job-name-tdf-lieutenant = Лейтенант
+job-name-tdf-patrol-team-leader = Лідер патрульної групи
+job-name-tdf-medic = Бойовий медик
+job-name-tdf-enforcer = Офіцер
+job-name-tdf-cadet = Курсант
 
 # Infrastructure
-job-name-plant-manager = Director of Infrastructure
-job-name-plant-technician = Sector Technician
+job-name-plant-manager = Директор Електростанції
+job-name-plant-technician = Технік сектору
 
 # TFA High Command
-job-name-tfa-high-command = High Command Official
-job-name-tfa-high-command-intern = High Command Intern
+job-name-tfa-high-command = Офіційний представник генерального командування
+job-name-tfa-high-command-intern = Стажер генерального командування
 
 # Civilian
-job-name-contractor = Spacer
+job-name-contractor = Авантюрист

@@ -1,4 +1,4 @@
-alt-foldable-jacket-verb = Toggle Jacket
-alt-foldable-sleeves-verb = Toggle Sleeves
+alt-foldable-jacket-verb = Перемкнути куртку
+alt-foldable-sleeves-verb = Перемкнути рукави
 
-alt-foldable-sleeves-cannot = You can't roll down the sleeves! Try putting on your jacket.
+alt-foldable-sleeves-cannot = Ви не можете засукати рукави! Спробуйте вдягнути куртку.

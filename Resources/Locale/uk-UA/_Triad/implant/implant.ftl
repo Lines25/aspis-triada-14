@@ -1,1 +1,1 @@
-deathrattle-implant-still-dead-message = {$user}{$specie} is dead at {$grid}{$position}. They have been dead for {$deathTime}.
+deathrattle-implant-still-dead-message = {$user}{$specie} загинув на {$grid}{$position}. Він мертвий уже {$deathTime}.

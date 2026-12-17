@@ -1,5 +1,5 @@
 ui-lobby-title = Лобі: {$serverName}
-ui-lobby-ahelp-button = Адмін-допомога
+ui-lobby-ahelp-button = АХелп
 ui-lobby-options-button = Налаштування
 ui-lobby-leave-button = Вийти
 ui-lobby-observe-button = Спостерігати

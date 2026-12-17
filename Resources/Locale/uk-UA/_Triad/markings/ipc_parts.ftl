@@ -1,2 +1,2 @@
-﻿marking-IpcWedgeHead = Wedge Head
-marking-IpcWedgeEyes = Slit Eyes
+marking-IpcWedgeHead = Клиноподібна голова
+marking-IpcWedgeEyes = Щілиноподібні очі

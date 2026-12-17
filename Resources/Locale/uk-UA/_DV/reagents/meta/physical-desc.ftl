@@ -1,3 +1,3 @@
-reagent-physical-desc-ethereal = ethereal
-reagent-physical-desc-glittery = glittery
-reagent-physical-desc-bittersweet = bittersweet
+reagent-physical-desc-ethereal = ефірний
+reagent-physical-desc-glittery = блискучий
+reagent-physical-desc-bittersweet = гірко-солодкий

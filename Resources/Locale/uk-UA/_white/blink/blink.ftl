@@ -1,5 +1,5 @@
-blink-component-control-active = blink: [color=green]active[/color]
-blink-component-control-inactive = blink: [color=red]inactive[/color]
+blink-component-control-active = стрибок: [color=green]активний[/color]
+blink-component-control-inactive = стрибок: [color=red]неактивний[/color]
 
-blink-activated-message = Blink activated.
-blink-deactivated-message = Blink deactivated.
+blink-activated-message = Стрибок активовано.
+blink-deactivated-message = Стрибок деактивовано.

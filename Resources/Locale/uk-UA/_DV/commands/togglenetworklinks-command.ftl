@@ -1,1 +1,1 @@
-cmd-togglenetworklinks-desc = Toggles seeing network configurator links
+cmd-togglenetworklinks-desc = Перемикає показ зв'язків мережевого конфігуратора

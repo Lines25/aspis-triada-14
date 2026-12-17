@@ -1,2 +1,2 @@
 # Company Access
-company-access-denied = Access Denied: TSF biometrics required
+company-access-denied = Доступ заборонено: потрібна біометрія TSF

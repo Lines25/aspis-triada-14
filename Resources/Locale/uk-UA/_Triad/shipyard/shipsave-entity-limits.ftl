@@ -1,7 +1,7 @@
-shipyard-grid-save-limit-message = You have too many {$id} on this ship! You may only have {$max} at most on this ship.
+shipyard-grid-save-limit-message = У вас забагато {$id} на цьому судні! Максимум {$max} на цьому судні.
 
-shipyard-grid-save-limit-MilitaryStash = military stashes
-shipyard-grid-save-limit-CivilianStash = civilian stashes
-shipyard-grid-save-limit-HydroponicsStash = botany stashes
-shipyard-grid-save-limit-MedicalStash = medical stashes
-shipyard-grid-save-limit-FuelStash = fuel stashes
+shipyard-grid-save-limit-MilitaryStash = військових схованок
+shipyard-grid-save-limit-CivilianStash = цивільних схованок
+shipyard-grid-save-limit-HydroponicsStash = ботанічних схованок
+shipyard-grid-save-limit-MedicalStash = медичних схованок
+shipyard-grid-save-limit-FuelStash = паливних схованок

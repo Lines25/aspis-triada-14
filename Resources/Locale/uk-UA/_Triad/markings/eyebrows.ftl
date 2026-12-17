@@ -1,1 +1,1 @@
-marking-ThickEyebrows = Thick Eyebrows
+marking-ThickEyebrows = Густі брови

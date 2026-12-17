@@ -1,49 +1,49 @@
 ### Popups
-reactor-smoke-start = {CAPITALIZE(THE($owner))} begins to smoke!
-reactor-smoke-stop = {CAPITALIZE(THE($owner))} stops smoking.
-reactor-fire-start = {CAPITALIZE(THE($owner))} begins to burn!
-reactor-fire-stop = {CAPITALIZE(THE($owner))} stops burning.
+reactor-smoke-start = {CAPITALIZE(THE($owner))} починає диміти!
+reactor-smoke-stop = {CAPITALIZE(THE($owner))} перестає диміти.
+reactor-fire-start = {CAPITALIZE(THE($owner))} починає горіти!
+reactor-fire-stop = {CAPITALIZE(THE($owner))} перестає горіти.
 
-reactor-unanchor-melted = You cannot unanchor {THE($owner)}, it's melted into the hull!
-reactor-unanchor-warning = You cannot unanchor {THE($owner)} while it's not empty or hotter than 80C!
-reactor-anchor-warning = Invalid anchor position.
+reactor-unanchor-melted = Не можна відкріпити {THE($owner)}, він вплавився в корпус!
+reactor-unanchor-warning = Не можна відкріпити {THE($owner)}, поки він не порожній або гарячіший за 80C!
+reactor-anchor-warning = Недійсна позиція для кріплення.
 
 ### Messages
-reactor-smoke-start-message = ALERT: {CAPITALIZE(THE($owner))} has reached a dangerous temperature: {$temperature}K. Intervene immediately to prevent meltdown.
-reactor-smoke-stop-message = {CAPITALIZE(THE($owner))} has cooled below dangerous temperature. Have a nice day.
-reactor-fire-start-message = ALERT: {CAPITALIZE(THE($owner))} has reached CRITICAL temperature: {$temperature}K. MELTDOWN IMMINENT.
-reactor-fire-stop-message = {CAPITALIZE(THE($owner))} has cooled below critical temperature. Meltdown averted.
+reactor-smoke-start-message = ТРИВОГА: {CAPITALIZE(THE($owner))} досяг небезпечної температури: {$temperature}K. Втрутьтеся негайно, щоб запобігти розплавленню.
+reactor-smoke-stop-message = {CAPITALIZE(THE($owner))} охолонув нижче небезпечної температури. Гарного дня.
+reactor-fire-start-message = ТРИВОГА: {CAPITALIZE(THE($owner))} досяг КРИТИЧНОЇ температури: {$temperature}K. РОЗПЛАВЛЕННЯ НЕМИНУЧЕ.
+reactor-fire-stop-message = {CAPITALIZE(THE($owner))} охолонув нижче критичної температури. Розплавлення відвернено.
 
-reactor-temperature-dangerous-message = {CAPITALIZE(THE($owner))} is at dangerous temperature: {$temperature}K.
-reactor-temperature-critical-message = {CAPITALIZE(THE($owner))} is at critical temperature: {$temperature}K.
-reactor-temperature-cooling-message = {CAPITALIZE(THE($owner))} is cooling: {$temperature}K.
+reactor-temperature-dangerous-message = {CAPITALIZE(THE($owner))} має небезпечну температуру: {$temperature}K.
+reactor-temperature-critical-message = {CAPITALIZE(THE($owner))} має критичну температуру: {$temperature}K.
+reactor-temperature-cooling-message = {CAPITALIZE(THE($owner))} охолоджується: {$temperature}K.
 # Triad
-reactor-melting-message = EMERGENCY: {CAPITALIZE(THE($owner))} is at {$temperature}K and is beginning to melt down. Clear the reactor compartment and the hull around it.
-reactor-meltdown-message = {CAPITALIZE(THE($owner))} has catastrophically overloaded. Radioactive debris, fallout and coolant fires are likely. Clear the surrounding area.
+reactor-melting-message = НАДЗВИЧАЙНА СИТУАЦІЯ: {CAPITALIZE(THE($owner))} має {$temperature}K і починає плавитися. Евакуюйте реакторний відсік і корпус навколо нього.
+reactor-meltdown-message = {CAPITALIZE(THE($owner))} катастрофічно перевантажився. Ймовірні радіоактивні уламки, випадання та пожежі охолоджувача. Очистіть довколишню територію.
 
-reactor-melting-announcement = A nuclear reactor aboard the station is beginning to meltdown. Evacuation of the surrounding area is advised.
-reactor-melting-announcement-sender = Nuclear Emergency
+reactor-melting-announcement = Ядерний реактор на станції починає плавитися. Рекомендовано евакуацію навколишньої території.
+reactor-melting-announcement-sender = Ядерна надзвичайна ситуація
 
-reactor-meltdown-announcement = A nuclear reactor aboard the station has catastrophically overloaded. Radioactive debris, nuclear fallout, and coolant fires are likely. Immediate evacuation of the surrounding area is strongly advised.
-reactor-meltdown-announcement-sender = Nuclear Meltdown
+reactor-meltdown-announcement = Ядерний реактор на станції катастрофічно перевантажився. Ймовірні радіоактивні уламки, ядерне випадання та пожежі охолоджувача. Наполегливо рекомендується негайна евакуація навколишньої території.
+reactor-meltdown-announcement-sender = Ядерне розплавлення
 
 ### UI
-comp-nuclear-reactor-ui-locked = Locked
-comp-nuclear-reactor-ui-insert-button = Insert
-comp-nuclear-reactor-ui-remove-button = Remove
-comp-nuclear-reactor-ui-eject-button = Eject
+comp-nuclear-reactor-ui-locked = Заблоковано
+comp-nuclear-reactor-ui-insert-button = Вставити
+comp-nuclear-reactor-ui-remove-button = Дістати
+comp-nuclear-reactor-ui-eject-button = Викинути
 
-comp-nuclear-reactor-ui-view-change = Change View
-comp-nuclear-reactor-ui-view-temp = Temperature View
-comp-nuclear-reactor-ui-view-neutron = Neutron View
-comp-nuclear-reactor-ui-view-fuel = Fuel View
+comp-nuclear-reactor-ui-view-change = Змінити вигляд
+comp-nuclear-reactor-ui-view-temp = Вигляд температури
+comp-nuclear-reactor-ui-view-neutron = Вигляд нейтронів
+comp-nuclear-reactor-ui-view-fuel = Вигляд палива
 
-comp-nuclear-reactor-ui-status-panel = Reactor Status
-comp-nuclear-reactor-ui-reactor-temp = Temperature
-comp-nuclear-reactor-ui-reactor-rads = Radiation
-comp-nuclear-reactor-ui-reactor-therm = Thermal Power
-comp-nuclear-reactor-ui-reactor-control = Control Rods
-comp-nuclear-reactor-ui-therm-format = { POWERWATTS($power) }t
+comp-nuclear-reactor-ui-status-panel = Стан реактора
+comp-nuclear-reactor-ui-reactor-temp = Температура
+comp-nuclear-reactor-ui-reactor-rads = Радіація
+comp-nuclear-reactor-ui-reactor-therm = Теплова потужність
+comp-nuclear-reactor-ui-reactor-control = Керувальні стрижні
+comp-nuclear-reactor-ui-therm-format = { POWERWATTS($power) }т
 
-comp-nuclear-reactor-ui-footer-left = Danger: high radiation.
+comp-nuclear-reactor-ui-footer-left = Небезпека: висока радіація.
 comp-nuclear-reactor-ui-footer-right = 1.0 REV 1

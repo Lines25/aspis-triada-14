@@ -1,7 +1,7 @@
 ## Components
 
-stamp-component-stamped-name-chief-enforcer = Chief Enforcer
-stamp-component-stamped-name-lieutenant = Lieutenant
-stamp-component-stamped-name-highcomm = TFA High Command
-stamp-component-stamped-name-fsr = Federated Solarian Republic
-stamp-component-stamped-name-fsr-ministry-of-defence = FSR MoD
+stamp-component-stamped-name-chief-enforcer = Головний офіцер
+stamp-component-stamped-name-lieutenant = Лейтенант
+stamp-component-stamped-name-highcomm = Генеральне командування TFA
+stamp-component-stamped-name-fsr = Федеративна Соляріанська Республіка
+stamp-component-stamped-name-fsr-ministry-of-defence = Міноборони FSR
