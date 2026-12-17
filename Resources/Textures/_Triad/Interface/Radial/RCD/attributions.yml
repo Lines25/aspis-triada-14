@@ -1,0 +1,7 @@
+# Radial menu icons ported from Wizden
+- files:
+    - "shuttle_wall.png"
+    - "apc.png"
+  license: "CC-BY-SA-3.0"
+  copyright: "Wizden"
+  source: "https://github.com/space-wizards/space-station-14/tree/b5ed1d305e96bacc7f5f49c43d76384a983a5d75/Resources/Textures"
