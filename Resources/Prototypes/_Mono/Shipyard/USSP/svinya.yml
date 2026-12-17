@@ -9,7 +9,7 @@
   id: Svinya
   parent: BaseVessel
   name: UW Svinya
-  description: A compact attack craft, bristling with small caliber armament.
+  description: "Компактний штурмовий корабель, щетинившись малокаліберним озброєнням."
   price: 39000 # appraised at ~33200
   category: Small
   group: BlackMarket

@@ -10,7 +10,7 @@
   id: Taser
   parent: BaseVessel
   name: Taser
-  description: Micro-fighter equipped with EMP Launcher. Drone server included.
+  description: "Мікровинищувач, оснащений пусковою установкою EMP. Сервер дронів включений."
   price: 12500
   category: Small
   group: Custom

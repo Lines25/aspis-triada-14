@@ -8,7 +8,7 @@
   id: Phantom
   parent: BaseVessel
   name: IB Phantom
-  description: Experimental ship with enormous thruster power. CTLA-25s included.
+  description: "Експериментальний корабель з величезною потужністю двигуна. CTLA-25 включені."
   price: 90000
   category: Small
   group: Medical

@@ -4,7 +4,7 @@
   id: Natisk
   parent: BaseVesselAntag
   name: NCS Natisk
-  description: A tank with a layer of reinforced walls under its exterior hull, ensuring its able to send out obscene amounts of firepower.
+  description: "Танк із шаром армованих стінок під зовнішнім корпусом, що забезпечує його здатність посилати непристойну кількість вогневої потужності."
   price: 53500
   category: Medium
   group: BlackMarket

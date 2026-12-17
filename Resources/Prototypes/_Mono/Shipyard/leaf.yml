@@ -8,7 +8,7 @@
   id: Leaf
   parent: BaseVessel
   name: PTR Leaf
-  description: A retired warship, the majority of it's hull is carved out to live it's twilight years as a botany/chemistry ship.
+  description: "Військовий корабель, що залишився у відставці, більша частина його корпусу вирізана, щоб прожити свої сутінкові роки як ботанічне/хімічне судно."
   price: 69500
   category: Medium
   group: Medical

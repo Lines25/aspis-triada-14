@@ -9,7 +9,7 @@
   id: Takeaway
   parent: BaseVessel
   name: UW Takeaway
-  description: An aptly named medium botanical-kitchen vessel with a customer-facing gantry for ordering to-go. Also comes with dine-in.
+  description: "Влучно названа ботанічна кухонна посудина середнього розміру з порталом, який дивиться на клієнта, для замовлення на винос. Також входить у вартість обіду."
   price: 64000
   category: Medium
   group: Shipyard

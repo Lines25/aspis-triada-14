@@ -9,7 +9,7 @@
   id: Sellsword
   parent: BaseVessel
   name: UW Sellsword
-  description: An escort picket comprising a claustrophobic, cast-plastitanium coffin enrobing a 255mm gun and VESPERA missile pod. Combat life expectancy of 4 minutes. Has a military IFF designation.
+  description: "Пікет супроводу, що складається з клаустрофобної труни з литого пластитану, яка вкриває 255-мм гармату та ракетну платформу VESPERA. Бойовий ресурс 4 хв. Має військове позначення IFF."
   price: 56000 # markup 15% from 48600.
   category: Small
   group: Military

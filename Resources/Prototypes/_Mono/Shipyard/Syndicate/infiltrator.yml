@@ -2,7 +2,7 @@
   id: Infiltrator
   parent: BaseVesselAntag
   name: Infiltrator
-  description: A light syndicate frigate meant for raiding enemy stations. Armed to the teeth with missiles and Hydras.
+  description: "Легкий синдикатний фрегат, призначений для рейдів на ворожі станції. Озброєний до зубів ракетами та Гідрами."
   price: 275000
   category: Large
   group: Syndicate

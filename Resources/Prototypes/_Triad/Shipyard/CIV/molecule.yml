@@ -9,7 +9,7 @@
   id: Molecule
   parent: BaseVessel
   name: DRD Molecule
-  description: A small and oddly shaped research vessel, built with space and power efficiency in mind. Comes with a Z-pinch fusion generator.
+  description: "Невелике дослідницьке судно дивної форми, створене з урахуванням простору та енергоефективності. Поставляється з термоядерним генератором Z-pinch."
   price: 42000
   category: Small
   group: Shipyard

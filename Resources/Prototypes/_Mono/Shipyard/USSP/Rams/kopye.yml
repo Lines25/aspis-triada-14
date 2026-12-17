@@ -2,7 +2,7 @@
   id: Kopye
   parent: BaseVesselAntag
   name: BYP Kopye
-  description: A thin, pointed ram made to fit the connection port of the Ledokol.
+  description: "Тонкий загострений баран, виготовлений відповідно до з’єднувального порту Ledokol."
   price: 45000
   purchasable: false # voucher only
   category: Large

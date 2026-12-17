@@ -8,7 +8,7 @@
   id: Borer
   parent: BaseVessel
   name: SHS-DIS Borer
-  description: designed by SHM and produced in cooperation with DI, the borer is a cost effective ship for salvaging and derilect scrapping.
+  description: "Розроблений SHM і виготовлений у співпраці з DI, борер є економічно ефективним судном для утилізації та утилізації."
   price: 21200
   category: Small
   group: Shipyard

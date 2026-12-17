@@ -2,7 +2,7 @@
   id: Rogue
   parent: BaseVesselTdf
   name: TDF Rogue
-  description: Micro assualt vessel with a toggle for going dark in deep space.
+  description: "Мікродесантне судно з перемикачем для темряви в глибокому космосі."
   price: 35000
   category: Micro
   group: Security

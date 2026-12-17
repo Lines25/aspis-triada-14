@@ -2,7 +2,7 @@
   id: Bucket
   parent: BaseVessel
   name: Bucket
-  description: The janitorial wing of the combined service ship.
+  description: "Прибиральне крило корабля комбінованого обслуговування."
   price: 18000
   category: Micro
   group: Sr

@@ -8,7 +8,7 @@
   id: Sakuratsu
   parent: BaseVessel
   name: SKR Sakuratsu
-  description: A xenoarcheology ship with a dedicated, reinforced chamber. Contains mining equipment too.
+  description: "Ксеноархеологічний корабель зі спеціальною посиленою камерою. Також містить обладнання для майнінгу."
   price: 58250
   category: Medium
   group: Shipyard

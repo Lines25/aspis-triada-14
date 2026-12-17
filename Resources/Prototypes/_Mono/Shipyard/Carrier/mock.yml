@@ -9,7 +9,7 @@
   id: Mock
   parent: BaseVessel
   name: IED Brawler Drone 'Mock'
-  description: A lightly armored fighter equipped with 2 90mm autocannons for harassing targets and taking down enemy fighters.
+  description: "Легкоброньований винищувач, оснащений двома 90-мм автоматичними гарматами для ураження цілей і знищення винищувачів противника."
   limit: 4
   price: 13500
   purchasable: false #voucher only

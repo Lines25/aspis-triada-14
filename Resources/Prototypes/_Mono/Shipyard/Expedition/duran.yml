@@ -6,7 +6,7 @@
   id: Duran
   parent: BaseVessel
   name: SRA Duran
-  description: A general-purpose expeditionary vessel with a complementary kitchen. Cheap, slow, and has the structural integrity of a crunchy autumn leaf, but by god does it have soul.
+  description: "Експедиційне судно загального призначення з додатковою кухнею. Дешево, повільно, зі структурною цілісністю хрусткого осіннього листя, але, клянусь Богом, у нього є душа."
   price: 50000
   category: Medium
   group: Shipyard

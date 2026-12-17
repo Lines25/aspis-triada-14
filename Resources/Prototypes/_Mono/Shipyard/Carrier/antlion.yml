@@ -2,7 +2,7 @@
   id: Antlion
   parent: BaseVessel
   name: DIS Antlion
-  description: A mining drone commissioned by Horizon Energy to the DIS. Basically a chunk of metal with a mining pulser slapped onto it. EVA suit and oxygen not included.
+  description: "Дрон для майнінгу, який компанія Horizon Energy замовила DIS. По суті, це шматок металу з насадженим на нього генератором для майнінгу. Костюм EVA і кисень не входять."
   price: 7250
   category: Micro
   group: Custom

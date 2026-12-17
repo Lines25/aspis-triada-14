@@ -9,7 +9,7 @@
   id: Zeros
   parent: BaseVessel
   name: JIN Zeros
-  description: A truck stop diner ship designed to resemble a semi-truck, complete with a EVA accessable dining room and a small cargo bay.
+  description: "Корабель-ресторан для зупинки вантажівок, розроблений так, щоб нагадувати напіввантажівку, укомплектований їдальнею, доступною EVA, і невеликим вантажним відсіком."
   price: 112500
   category: Large
   group: Shipyard

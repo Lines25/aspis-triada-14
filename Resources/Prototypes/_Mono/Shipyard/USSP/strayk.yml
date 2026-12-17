@@ -4,7 +4,7 @@
   id: Strayk
   parent: BaseVesselAntag
   name: NCS Strayk
-  description: A poorly equipped and cramped strike craft. Outfitted with 2 torpedo launchers and 1 30mm chaingun, and capable of detecting invisible targets.
+  description: "Погано оснащений і тісний ударний корабель. Оснащений 2 торпедними установками та 1 30-мм ланцюгом, здатний виявляти невидимі цілі."
   price: 45820
   category: Small
   group: BlackMarket

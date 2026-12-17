@@ -10,7 +10,7 @@
   id: Goida
   parent: BaseVessel
   name: PDM Goida
-  description: A medium sized armored science shuttle. What once was a strong combat vessel has now been refitted for recovering lost technologies.
+  description: "Броньований науковий шаттл середнього розміру. Те, що колись було потужним бойовим судном, тепер переобладнано для відновлення втрачених технологій."
   price: 55320
   category: Medium
   group: Shipyard

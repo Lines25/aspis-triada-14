@@ -8,7 +8,7 @@
   id: Artemis
   parent: BaseVessel
   name: HME Artemis
-  description: The Artemis is a compact ambulance ship, designed to rescue patients quickly, and exfiltrate as fast as they arrived.
+  description: "«Артеміда» — це компактний санітарний корабель, призначений для швидкого порятунку пацієнтів і виходу з них так само швидко, як вони прибули."
   price: 34000 # Its a barebones med ship, basically acting as a paramedic ship.
   category: Small
   group: Medical

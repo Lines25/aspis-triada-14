@@ -4,7 +4,7 @@
   id: Zephyr
   parent: BaseVesselAntag
   name: TSF-SKR Zephyr
-  description: A fighter refurbished from recovered remnant Razor hulls.
+  description: "Винищувач, відремонтований із знайдених залишків корпусу Razor."
   price: 16400
   category: Small
   group: Custom

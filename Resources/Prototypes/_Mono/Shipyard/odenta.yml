@@ -9,7 +9,7 @@
   id: Odenta
   parent: BaseVessel
   name: MI-COR Odenta
-  description: The Odenta is a heavily armored Medical Destroyer built for high-risk rescues and medical work. Armed with dual Prometheus Laser Cannons, a 255mm Bofors,a Draupnir 30mm Chaingun, 20mm, and PD lasers to shield its onboard Chemical Bay and Cryonics suite. Has MIL IFF.
+  description: "Odenta — це важкоброньований медичний есмінець, створений для рятувальних і медичних робіт із високим ризиком. Озброєний подвійними лазерними гарматами Prometheus, 255-мм Bofors, Draupnir 30-мм Chaingun, 20-мм лазерами та лазерами PD для захисту свого бортового комплексу Chemical Bay і Cryonics. Має MIL IFF."
   price: 112000 # 98K base + markup
   category: Medium
   group: Medical

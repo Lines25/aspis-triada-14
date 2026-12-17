@@ -3,7 +3,7 @@
   id: BaseVessel
   abstract: true
   name: AAA Bikeshed
-  description: Questionably spaceworthy.
+  description: "Сумнівно космічний."
   price: 50000
   category: Medium
   group: Shipyard
@@ -23,7 +23,7 @@
   parent: BaseVesselFaction
   id: BaseVesselTdf
   abstract: true
-  description: Hell yeah.
+  description: "До біса так."
   priorityDockTag: DockTdf
 
 - type: vessel

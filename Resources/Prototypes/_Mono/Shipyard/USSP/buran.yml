@@ -4,7 +4,7 @@
   id: Buran
   parent: BaseVesselAntag
   name: VEF Buran
-  description: USSP capital-sized frigate with tremendous broadside firepower and thick armor. Glory to commissariat.
+  description: "Фрегат USSP великого розміру з величезною бортовою вогневою міццю та товстою бронею. Слава комісаріату."
   price: 320000
   category: Large
   group: BlackMarket
@@ -26,7 +26,7 @@
       stationProto: StandardFrontierVessel
       gridComponents:
       - type: VesselInfo
-        description: "Outdated, yet still reliable."
+        description: "Застарілий, але все ще надійний."
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Buran MIL{1}'

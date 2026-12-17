@@ -11,7 +11,7 @@
   id: Phaeron
   parent: BaseVessel
   name: HES Phaeron
-  description: Part of Horizon Energy's latest gas mining initiative, this gigantic gas tanker is able to harvest and store a frightening amount of gas. Perfect for plasma harvesting in the Triad sector.
+  description: "Цей гігантський газовий танкер, який є частиною останньої ініціативи Horizon Energy з видобутку газу, здатний збирати та зберігати жахливу кількість газу. Ідеально підходить для збору плазми в секторі Тріада."
   price: 52450
   category: Medium
   group: Shipyard

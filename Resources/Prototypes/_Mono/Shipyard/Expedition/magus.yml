@@ -8,7 +8,7 @@
   id: Magus
   parent: BaseVessel
   name: SHM Magus
-  description: An armed, PMC-rated medical lighter designed for planetary expeditions.
+  description: "Озброєна медична запальничка з рейтингом PMC, розроблена для планетарних експедицій."
   price: 69420 # ~20,000$ markup
   category: Medium
   group: Shipyard

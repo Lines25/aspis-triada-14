@@ -5,7 +5,7 @@
   id: Basilisk
   parent: BaseVesselTdf
   name: TDF Basilisk
-  description: Created during the highest fervor of liberation, basilisk are designed to be the main battleline of CDF, now TDF fleet composition. It's armaments of 4 CYREXA and 4 AK570 are aimed to punish those who enter it's line of sight, but it will struggle to maintain it's flank security.
+  description: "Створені під час найвищого запалу визволення, василіски створені як головна бойова лінія CDF, тепер склад флоту TDF. Його озброєння з 4 CYREXA та 4 AK570 призначене для покарання тих, хто потрапляє в зону його видимості, але йому буде важко підтримувати флангову безпеку."
   price: 192000
   category: Medium
   group: Security

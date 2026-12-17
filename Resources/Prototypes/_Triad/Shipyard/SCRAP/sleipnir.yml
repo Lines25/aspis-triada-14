@@ -6,7 +6,7 @@
   id: Sleipnir
   parent: BaseVessel
   name: JH-DIRE Sleipnir
-  description: A Goblin, one day, handed a blueprint to a DIRE engineer. This is the result.
+  description: "Одного дня Гоблін передав проект інженеру DIRE. Ось такий результат."
   price: 20000
   category: Small
   group: Scrap

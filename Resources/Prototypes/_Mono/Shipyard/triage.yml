@@ -8,7 +8,7 @@
   id: Triage
   parent: BaseVessel
   name: MI Triage
-  description: A extremely compact medical ship that packs a punch.
+  description: "Надзвичайно компактний медичний корабель, який має потужні можливості."
   price: 49200 #Approx 41K with a 20% tax.
   category: Small
   group: Medical

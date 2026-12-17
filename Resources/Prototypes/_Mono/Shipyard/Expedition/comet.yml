@@ -2,7 +2,7 @@
   id: Comet
   parent: BaseVessel
   name: CDF Comet # Triad, name and description change
-  description: An old de-militarized, jack-of-all-trades, utility vessel that saw service when the Civilian Defense Force was still around.
+  description: "Старе демілітаризоване, універсальне судно на всі руки, яке використовувалося, коли ще існували Сили цивільної оборони."
   price: 135000
   category: Large
   group: Shipyard

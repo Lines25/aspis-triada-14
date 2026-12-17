@@ -8,7 +8,7 @@
   id: Piva
   parent: BaseVessel
   name: PB Piva
-  description: A small yet agile cargo shuttle, sporting a sideway shutter in order to facilitate the exchange of cargo in space without docking.
+  description: "Невеликий, але спритний вантажний човник із бічним затвором для полегшення обміну вантажем у космосі без стикування."
   price: 18500 # its got no ftl, barely any cargo space, its THE cheapest cargo ship you can buy.
   category: Small
   group: Shipyard

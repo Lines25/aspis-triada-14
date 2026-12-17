@@ -8,7 +8,7 @@
   id: Victoria
   parent: BaseVessel
   name: IHR Victoria
-  description: A reworked hull from an unknown salvage ship manufacturer refitted for xenoarcheology that still holds onto some of its mining and salvaging capabilities.
+  description: "Перероблений корпус від невідомого виробника рятувального корабля, переобладнаний для ксеноархеології, який все ще зберігає деякі свої можливості з видобутку корисних копалин і порятунку."
   price: 45000
   category: Medium
   group: Shipyard

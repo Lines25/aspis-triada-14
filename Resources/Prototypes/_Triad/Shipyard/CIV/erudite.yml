@@ -9,7 +9,7 @@
   id: Erudite
   parent: BaseVessel
   name: DRD Erudite
-  description: A high-tech research platform by DRD. Originally designed as a Shipmind vessel, each Erudite includes an AI core, the experimental CTLA-160 Bluespace FTL drive, and a lightly over-taxed Z-Pinch reactor.
+  description: "Високотехнологічна дослідницька платформа від DRD. Спочатку розроблений як судно Shipmind, кожен Erudite містить ядро ​​штучного інтелекту, експериментальний привід CTLA-160 Bluespace FTL і злегка завищений реактор Z-Pinch."
   price: 94000
   category: Small
   group: Shipyard

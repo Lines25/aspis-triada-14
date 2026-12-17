@@ -2,7 +2,7 @@
   id: StratoRat
   parent: BaseVessel
   name: HES Strato-Rat
-  description: A extremley basic, cost cutting gas mining vessel. Features a 120 KMol gas chamber, and single M25 Mining Pulser.
+  description: "Надзвичайно базове, економічне судно для видобутку газу. Має газову камеру на 120 КМоль і один пульсатор M25 Mining Pulser."
   price: 15000
   category: Micro
   group: Custom

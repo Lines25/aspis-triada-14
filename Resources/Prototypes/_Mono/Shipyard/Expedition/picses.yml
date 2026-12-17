@@ -8,7 +8,7 @@
   id: Picses
   parent: BaseVessel
   name: SKR Picses
-  description: A compact but capable expedition ship, with durable hull plating too. This ship has a military IFF designation.
+  description: "Компактний, але потужний експедиційний корабель із міцним обшивкою корпусу. Це судно має військове позначення IFF."
   price: 77150
   category: Medium
   group: Shipyard

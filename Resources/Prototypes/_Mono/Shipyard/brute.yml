@@ -8,7 +8,7 @@
   id: Brute
   parent: BaseVessel
   name: DIS Brute
-  description: What is essentially a heavy-class cargo freighter is being advertised by the DIS marketing department as a new wonder of cargo transportation. With quadruple the layer of walls to protect your precious cargo while drunk driving.
+  description: "Те, що по суті є вантажним судном важкого класу, маркетинговий відділ DIS рекламує як нове диво вантажних перевезень. З чотирикратним шаром стінок для захисту вашого дорогоцінного вантажу під час водіння в нетверезому стані."
   price: 77850
   category: Medium
   group: Shipyard

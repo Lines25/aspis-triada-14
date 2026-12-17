@@ -4,7 +4,7 @@
   id: Tayfun
   parent: BaseVesselAntag
   name: NCS Tayfun
-  description: An armored gunship with 4 90mms, 2 30mms, and 2 VESPERA missile pods.
+  description: "Броньований бойовий корабель із 4 90-мм, 2 30-мм і 2 ракетними блоками VESPERA."
   price: 74200
   category: Medium
   group: BlackMarket
