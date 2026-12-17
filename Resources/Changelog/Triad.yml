@@ -6858,3 +6858,16 @@ Entries:
   id: 2796
   time: '2026-12-17T00:16:24.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/907
+- author: G-Spawn
+  changes:
+    - type: Add
+      message: Added LAPC, APC, and Shuttle Wall to RCD!
+    - type: Tweak
+      message: >-
+        Tweaked the RCD entity list for 'walls and flooring' to look cleaner and
+        easier to use.
+    - type: Tweak
+      message: 'Tweaked RPD max charges to take full 125 akin to RCD! '
+  id: 2797
+  time: '2026-12-17T00:20:44.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/940
