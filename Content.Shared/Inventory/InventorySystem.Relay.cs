@@ -116,7 +116,7 @@ public partial class InventorySystem
         var enumerator = new InventorySlotEnumerator(inventory, args.TargetSlots);
         while (enumerator.NextItem(out var item, out var slot))
         {
-            if (!ignoreBlocked && !inventory.Comp.RelayBlockedSlots.Contains(slot.Name)) // Mono
+            if (ignoreBlocked || !inventory.Comp.RelayBlockedSlots.Contains(slot.Name)) //Triad : fix the disguise issue
                 RaiseLocalEvent(item, ev);
         }
 
@@ -133,7 +133,7 @@ public partial class InventorySystem
         var enumerator = new InventorySlotEnumerator(inventory, args.TargetSlots);
         while (enumerator.NextItem(out var item, out var slot))
         {
-            if (!ignoreBlocked && !inventory.Comp.RelayBlockedSlots.Contains(slot.Name)) // Mono
+            if (ignoreBlocked || !inventory.Comp.RelayBlockedSlots.Contains(slot.Name)) //Triad : fix the disguise issue
                 RaiseLocalEvent(item, ev);
         }
     }
