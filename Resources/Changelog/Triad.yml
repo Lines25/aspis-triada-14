@@ -6871,3 +6871,10 @@ Entries:
   id: 2797
   time: '2026-12-17T00:20:44.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/940
+- author: Nox38
+  changes:
+    - type: Fix
+      message: Disguises now actually work! Simply take off your ID and wear a mask.
+  id: 2798
+  time: '2026-12-17T21:27:36.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/946
