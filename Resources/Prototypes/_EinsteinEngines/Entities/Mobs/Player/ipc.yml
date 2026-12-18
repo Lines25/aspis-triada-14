@@ -78,7 +78,7 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      100: Dead # mono
+      120: Dead # Triad: slight buff to survivability, like pre Mono
     stateAlertDict:
       Alive: BorgHealth
       Critical: BorgCrit
