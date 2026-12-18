@@ -6887,3 +6887,12 @@ Entries:
   id: 2799
   time: '2026-12-18T16:49:53.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/950
+- author: asterisksoda
+  changes:
+    - type: Fix
+      message: >-
+        The description of the shortband encryption key now correctly states
+        that it has a range of 1500 meters.
+  id: 2800
+  time: '2026-12-18T17:17:49.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/951
