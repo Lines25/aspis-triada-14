@@ -6896,3 +6896,16 @@ Entries:
   id: 2800
   time: '2026-12-18T17:17:49.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/951
+- author: Earthspiritio
+  changes:
+    - type: Add
+      message: >-
+        more different types of security and Nanotrasen gear can be found in NT
+        Lootboxes
+    - type: Tweak
+      message: >-
+        You no longer feel cheated out of rare gear when gambling with NT
+        Lootboxes
+  id: 2801
+  time: '2026-12-18T23:48:04.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/952
