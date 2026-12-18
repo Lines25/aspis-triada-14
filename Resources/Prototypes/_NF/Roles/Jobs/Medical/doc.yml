@@ -6,7 +6,7 @@
   requirements:
     - !type:DepartmentTimeRequirement
       department: Medical
-      time: 72000 # Triad - 20 hours
+      time: 90000 # Triad - 25 hours
   alternateRequirementSets:
     longerPlaytimeLessMed:
     - !type:OverallPlaytimeRequirement
