@@ -6878,3 +6878,12 @@ Entries:
   id: 2798
   time: '2026-12-17T21:27:36.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/946
+- author: GhostC10
+  changes:
+    - type: Tweak
+      message: IPC max HP is now 120
+    - type: Tweak
+      message: IPC welding is now double healing from before
+  id: 2799
+  time: '2026-12-18T16:49:53.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/950
