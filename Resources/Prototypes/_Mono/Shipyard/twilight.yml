@@ -8,7 +8,7 @@
   id: Twilight
   parent: BaseVessel
   name: SKR Twilight
-  description: A small, fast jump-capable cargo transport with light rear-facing defensive armament.
+  description: "Невеликий швидкісний вантажний транспорт із легким захисним озброєнням, спрямованим назад."
   price: 50000
   category: Small
   group: Shipyard

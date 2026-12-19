@@ -1,0 +1,10 @@
+cmd-spawnplayer-desc = Створює вибраного гравця в ролі його поточного персонажа на позиції адміністратора.
+cmd-spawnplayer-help = Використання: spawnplayer [ім'я_гравця] [job_id] [transfer_mind?]
+cmd-spawnplayer-complete = Персонажа гравця створено.
+cmd-spawnplayer-arg-player = [ім'я гравця]
+cmd-spawnplayer-arg-job = [id посади]
+cmd-spawnplayer-arg-transfer-mind = [передати розум? (за замовчуванням: false)]
+cmd-spawnplayer-error-player = Гравця '{$player}' не знайдено.
+cmd-spawnplayer-error-job = Посада недійсна або не вказана. Вибрано пасажира.
+cmd-spawnplayer-error-args = Надано недостатньо аргументів.
+cmd-spawnplayer-info-mind-not-transferred = Розум не передано. Щоб передати розум, виконайте 'setmind {$entId} {$player}'

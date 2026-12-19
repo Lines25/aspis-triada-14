@@ -2,7 +2,7 @@
   id: Mercy
   parent: BaseVesselTdf
   name: TDF Mercy
-  description: Born in the need of sufficient armed medical ship for extraction of civilian from contested space, Mercy is armed with modest weapons and 2 Tovek to deter any assailant against it's precious patient cargo. It has increased armor to withstand direct attacks, but cannot survive without proper escort due to it's heavy mass and thrust to weight ratio.
+  description: "Народжений у потребі достатнього озброєного медичного корабля для вилучення цивільних із спірного простору, Мерсі озброєний скромною зброєю та 2 Товаками, щоб стримувати будь-якого нападника від його дорогоцінного вантажу пацієнтів. Він має підвищену броню, щоб протистояти прямим атакам, але не може вижити без належного супроводу через його велику масу та співвідношення тяги до ваги."
   price: 135000
   category: Medium
   group: Security

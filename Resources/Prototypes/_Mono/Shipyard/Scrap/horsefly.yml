@@ -8,7 +8,7 @@
   id: Horsefly
   parent: BaseVessel
   name: GSI Horsefly
-  description: A light artillery ship made of scrap fused by a deranged group of mercenaries, it's designed to fire a single shell then die. Isn't supplied with any form of atmosphere, bring your own suit.
+  description: "Легкий артилерійський корабель, зроблений із металобрухту, злитого божевільною групою найманців, він створений для того, щоб випустити один снаряд і загинути. Не надається будь-яка форма атмосфери, візьміть свій костюм."
   price: 32500 # it's a heap of scrap
   category: Small
   group: Scrap

@@ -6,7 +6,7 @@
   id: Siebel
   parent: BaseVessel
   name: MI Siebel
-  description: The Siebel is a militia owned and designed ship, designed with Chimera combat in mind, however; many use it for expeditionary exploration and combat.
+  description: "Siebel — це корабель, що належить ополченцям і розроблений для боротьби з Химерою; багато хто використовує його для експедиційних досліджень і бойових дій."
   price: 175000 #
   category: Medium
   group: Military

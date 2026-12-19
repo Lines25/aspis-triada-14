@@ -4,7 +4,7 @@
   id: Drakon
   parent: BaseVesselAntag
   name: NCS Drakon
-  description: A fast brawler with heavy armor and ballistic armaments.
+  description: "Швидкий бешкетник із важкою бронею та балістичною зброєю."
   price: 85290
   category: Medium
   group: BlackMarket

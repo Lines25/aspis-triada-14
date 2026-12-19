@@ -5,7 +5,7 @@
   id: Behir
   parent: BaseVessel
   name: DIRE Behir
-  description: What was once, an abandoned cargo shuttle, crashed and left for nothing, now the Serpentine beast that flies before you.
+  description: "Те, що колись було покинутим вантажним човником, який розбився і залишився нанівець, тепер звір Серпантин, який летить перед вами."
   price: 112000
   category: Medium
   group: Shipyard

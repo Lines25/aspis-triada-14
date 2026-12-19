@@ -4,7 +4,7 @@
   id: Remontnik
   parent: BaseVesselAntag
   name: PPU Remontnik
-  description: A USSP engineering and mining vessel designed by PPU. Comes with an FTL, potatoes with butter and alcohol in the fridge.
+  description: "Інженерно-гірниче судно УСГП конструкції ППУ. Поставляється з FTL, картоплею з маслом і алкоголем в холодильнику."
   price: 102000
   category: Medium
   group: BlackMarket

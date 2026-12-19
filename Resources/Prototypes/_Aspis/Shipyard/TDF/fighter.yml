@@ -2,7 +2,7 @@
   id: Fighter
   parent: BaseVesselTdf
   name: TDF Fighter
-  description: Micro attack vessel used for boarding and transport of prisoners.
+  description: "Мікросудно, що використовується для посадки та транспортування в'язнів."
   price: 18000
   category: Micro
   group: Security

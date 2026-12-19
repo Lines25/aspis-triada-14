@@ -4,7 +4,7 @@
   id: Ledokol
   parent: BaseVesselAntag
   name: BYP Ledokol
-  description: A massive shuttle originally made for ramming through compact debris fields. Trades off fire-power for thrust-power.
+  description: "Масивний човник, який спочатку створювався для тараня через компактні поля сміття. Замінює вогневу міць на потужність тяги."
   limit: 1
   price: 425000
   purchasable: false # voucher only
@@ -31,7 +31,7 @@
       stationProto: StandardFrontierVessel
       gridComponents:
       - type: VesselInfo
-        description: "Why did I come to this sector?"
+        description: "Чому я прийшов у цей сектор?"
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Ledokol MIL{1}'

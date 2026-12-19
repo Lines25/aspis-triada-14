@@ -5,7 +5,7 @@
   id: Adjutant
   parent: BaseVesselTdf
   name: TDF Adjutant
-  description: One of the first ships that can be traced back to the first proper warship of the original CDF when the sector was in full-out war. Now, it serves as a reminder of the struggle and many lives lost in the race to break the shackle of oppression. 2 TARNYX, 2 90mm Longbow, PDW, and flare system. This ship will ensure those who defile the sanctity of the sector independence will know the struggle of oppression.
+  description: "Один із перших кораблів, який можна простежити до першого справжнього військового корабля оригінального CDF, коли сектор був у повній війні. Тепер він служить нагадуванням про боротьбу та багато життів, втрачених у змаганнях, щоб розірвати кайдани гноблення. 2 TARNYX, 2 90-мм довгий лук, PDW і система ракет. Цей корабель гарантує, що ті, хто оскверняє святість незалежності сектору, знатимуть боротьбу гноблення."
   price: 145750
   category: Medium
   group: Security

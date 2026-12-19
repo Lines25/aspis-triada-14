@@ -1,6 +1,6 @@
-ship-repair-tool-insufficient-ammo = недостатньо зарядів
-ship-repair-tool-entity-exists = неможливо починити: оригінал існує
-ship-repair-tool-no-data = немає даних про місце починки
-ship-repair-tool-fail-whitelist = неможливо починити
+ship-repair-tool-insufficient-ammo = недостатньо зарядів: потрібно {$cost}
+ship-repair-tool-entity-exists = неможливо відремонтувати: оригінал існує
+ship-repair-tool-no-data = немає даних ремонту для сітки
+ship-repair-tool-fail-whitelist = неможливо відремонтувати сітку
 
-repair-ghost-name = repair ghost ({$proto})
+repair-ghost-name = привид ремонту ({$proto})

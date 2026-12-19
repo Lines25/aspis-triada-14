@@ -1,8 +1,8 @@
-research-technology-xenopsychology = Xenopsychology
-research-technology-bluespace-tethering = Bluespace Tethering
-research-technology-basic-parts = Basic Components
+research-technology-xenopsychology = Ксенопсихологія
+research-technology-bluespace-tethering = Блюспейс-прив'язь
+research-technology-basic-parts = Базові компоненти
 
-research-technology-data-farms = Data Farming
+research-technology-data-farms = Ферми даних
 
-research-technology-basic-research = Basic Research
-research-technology-advanced-research = Advanced Research
+research-technology-basic-research = Базові дослідження
+research-technology-advanced-research = Вдосконалені дослідження

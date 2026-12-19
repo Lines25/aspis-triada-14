@@ -1,0 +1,12 @@
+marking-HumanHairShortBedhead = Коротке розкуйовджене
+marking-HumanHairBobClassic = Класичне каре
+marking-HumanHairMessyClassic = Класичне неохайне
+marking-HumanHairClassicGentle = Класичне ніжне
+marking-HumanHairClassicNoFade = Виголення (немає, класичне)
+marking-HumanHairClassicLowFade = Виголення (низьке, класичне)
+marking-HumanHairClassicMedFade = Виголення (середнє, класичне)
+marking-HumanHairClassicOmbre = Класичне омбре
+marking-HumanHairClassicLong = Довге 1 (класичне)
+marking-HumanHairClassicBun = Класичний пучок
+marking-HumanHairLooseBun = Недбалий пучок
+marking-HumanHairLowPonytail = Низький хвіст

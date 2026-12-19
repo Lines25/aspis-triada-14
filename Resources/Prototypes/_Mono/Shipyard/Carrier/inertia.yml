@@ -9,7 +9,7 @@
   id: Inertia
   parent: BaseVessel
   name: IED Interceptor Drone 'Inertia'
-  description: A fighter equipped with high mobility and two RAC-30 Draupnirs for shooting down artillery fire.
+  description: "Винищувач, оснащений високою мобільністю та двома RAC-30 Draupnir для збиття вогнем артилерії."
   limit: 6
   price: 15000
   purchasable: false #voucher only

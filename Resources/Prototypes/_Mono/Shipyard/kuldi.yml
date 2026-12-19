@@ -10,7 +10,7 @@
   id: Kuldi
   parent: BaseVessel
   name: DWI Kuldi
-  description: Equipped with a full chemistry lab and cryogenics, this ship is Dornan-Weryl Industrial's solution to most medical care.
+  description: "Оснащений повною хімічною лабораторією та кріогенною лабораторією, це судно є рішенням Dornan-Weryl Industrial для більшості медичних послуг."
   price: 95000 # A bit higher than the grid appraisal +vendors
   category: Medium
   group: Medical

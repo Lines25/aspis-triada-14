@@ -1,0 +1,21 @@
+shuttle-records-console-window-title = Комп'ютер обліку шатлів
+shuttle-records-copy-deed-button = Копіювати право власності на картку ID
+shuttle-records-shuttle-name-label = Назва шатла: {$name}
+shuttle-records-shuttle-owner-label = Купив: {$owner}
+shuttle-records-shuttle-price-label = Ціна покупки: {$price}
+shuttle-records-shuttle-status = Статус шатла: {$status}
+shuttle-records-shuttle-status-active = Активний у секторі
+shuttle-records-shuttle-status-inactive = Проданий або видалений
+shuttle-records-transactions = Список транзакцій
+shuttle-records-detail-title = Деталі вибраного шатла
+shuttle-records-no-idcard = Картки ID немає.
+shuttle-records-no-record-found = Запису не знайдено.
+shuttle-records-no-bank-account = Станція не має банківського рахунку.
+shuttle-records-insufficient-funds = Станція не має достатньо коштів.
+shuttle-records-no-access = Доступ заборонено.
+shuttle-records-transaction-confirm = Ви впевнені?
+shuttle-records-transaction-cost = Вартість транзакції: {$cost}
+shuttle-records-search = Пошук судна або капітана
+shuttle-records-time-of-purchase = Час покупки: [color=white]{ $time }[/color]
+shuttle-records-show-active-only = Показувати лише активні судна
+shuttle-records-purchased-voucher = Шатл куплено за ваучером.

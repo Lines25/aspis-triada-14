@@ -1,0 +1,12 @@
+loadout-group-plant-belt = пояс
+loadout-group-plant-tools = інструменти
+loadout-group-plant-face = обличчя
+loadout-group-plant-gloves = рукавички
+loadout-group-plant-glasses = окуляри
+loadout-group-plant-ears = гарнітура
+loadout-group-plant-manager-jumpsuit = комбінезон
+loadout-group-plant-manager-backpack = рюкзак
+loadout-group-plant-technician-head = голова
+loadout-group-plant-technician-neck = шия
+loadout-group-plant-technician-jumpsuit = комбінезон
+loadout-group-plant-technician-backpack = рюкзак

@@ -8,7 +8,7 @@
   id: caracara
   parent: BaseVessel
   name: MI-COR Caracara
-  description: A Militia Ironworks salvage frigate fitted with an Apollo super‑mining laser. Its forward cockpit offers a clear view of the dig site. Includes an  ultra‑efficient pinch reactor, basic FTL, and a compact galley for long shifts in the belt. When paired with the Apollo, its three 20 mm mounts provide adequate defensive fire.
+  description: "Аварійний фрегат Militia Ironworks, оснащений лазером супермінування Apollo. Його передня кабіна забезпечує чіткий огляд місця розкопок. Включає надефективний пінч-реактор, базовий FTL і компактний камбуз для тривалих змін у стрічці. У парі з Apollo його три 20-мм кріплення забезпечують достатній оборонний вогонь."
   price: 71000
   category: Medium
   group: Shipyard

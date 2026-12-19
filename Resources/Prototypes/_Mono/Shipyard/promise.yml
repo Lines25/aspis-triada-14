@@ -8,7 +8,7 @@
   id: Promise
   parent: BaseVessel
   name: DFNT Promise
-  description: An old Medical Ship design dating back from the fracture era. It comes equipped with everything a hospital ship would want, as well as a spacious crew accomodations for long term shifts.
+  description: "Старий дизайн медичного корабля ще з епохи переломів. Він оснащений усім необхідним для госпітального корабля, а також просторими приміщеннями екіпажу для тривалих змін."
   price: 106500
   category: Medium
   group: Medical

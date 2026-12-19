@@ -10,7 +10,7 @@
   id: Ruchka
   parent: BaseVessel
   name: PDM Ruchka
-  description: A small sized shuttle fit with an office, waiting room, and personal bedroom. Perfect for on-the-go attorneys!
+  description: "Невеликий шатл вміщує офіс, зал очікування та особисту спальню. Ідеально підходить для адвокатів у дорозі!"
   price: 35640
   category: Small
   group: Shipyard

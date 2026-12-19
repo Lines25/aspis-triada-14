@@ -10,7 +10,7 @@
   id: Spessbite
   parent: BaseVessel
   name: PTI Spessbite
-  description: A food truck, equipped with all manners of amenities cramped into an almost claustrophobic interior. Very cozy, though.
+  description: "Фуд-вантажівка, обладнана всіма зручностями, тісниться в майже клаустрофобному салоні. Хоча дуже затишно."
   price: 35000
   category: Small
   group: Shipyard

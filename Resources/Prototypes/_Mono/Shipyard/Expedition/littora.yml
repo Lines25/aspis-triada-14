@@ -8,7 +8,7 @@
   id: Littora
   parent: BaseVessel
   name: SKR Littora
-  description: A medium-to-large sized expedition ship with salvage equipment.
+  description: "Експедиційне судно середнього та великого розміру з рятувальним обладнанням."
   price: 76000
   category: Large
   group: Shipyard

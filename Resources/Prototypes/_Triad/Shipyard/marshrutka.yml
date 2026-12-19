@@ -10,7 +10,7 @@
   id: Marshrutka
   parent: BaseVessel
   name: PDM Marshrutka
-  description: A small sized taxi shuttle. Zippy with a great acceleration, but be careful slowing down.
+  description: "Маленьке таксі. Стрімко з великим прискоренням, але будьте обережні при сповільненні."
   price: 16560
   category: Small
   group: Shipyard

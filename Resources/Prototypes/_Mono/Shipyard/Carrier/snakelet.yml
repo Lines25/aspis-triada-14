@@ -9,7 +9,7 @@
   id: Snakelet
   parent: BaseVessel
   name: IED Bomber Drone 'Snakelet'
-  description: A front-heavy fighter with a manually reloaded torpedo bay. Designed for hit-and-run bombardments.
+  description: "Передовий важкий винищувач з торпедним відсіком, що перезаряджається вручну. Призначений для бомбардування вдаром і втечею."
   limit: 4
   price: 20000
   purchasable: false #voucher only

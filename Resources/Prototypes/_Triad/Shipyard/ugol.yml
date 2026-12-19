@@ -10,7 +10,7 @@
   id: Ugol
   parent: BaseVessel
   name: PDM Ugol
-  description: A personal small sized shuttle. Personal space has a price tag.
+  description: "Персональний малогабаритний шатл. Особистий простір має цінник."
   price: 12700
   category: Small
   group: Shipyard

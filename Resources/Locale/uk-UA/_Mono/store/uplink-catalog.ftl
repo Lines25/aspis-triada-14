@@ -1,17 +1,17 @@
-uplink-hardsuit-syndie-medic-name = Syndicate Medic Hardsuit
-uplink-hardsuit-syndie-medic-desc = They syndicate's medical blood red hardsuit. More agile than the classic blood red and comes with a built-in medical HUD.
+uplink-hardsuit-syndie-medic-name = Медичний скафандр синдикату
+uplink-hardsuit-syndie-medic-desc = Криваво-червоний медичний скафандр синдикату. Спритніший за класичний криваво-червоний і має вбудований медичний HUD.
 
-uplink-Cash10000-name = 10,000 Credits
-uplink-Cash10000-desc = Generous payment from the syndicate.
+uplink-Cash10000-name = 10 000 кредитів
+uplink-Cash10000-desc = Щедра плата від синдикату.
 
-uplink-Cash100000-name = 100,000 Credits
-uplink-Cash100000-desc = Generous payment from the syndicate, in bulk.
+uplink-Cash100000-name = 100 000 кредитів
+uplink-Cash100000-desc = Щедра плата від синдикату, гуртом.
 
-uplink-faction-server-name = Faction R&D Server
-uplink-faction-server-desc = A R&D server outfitted for your faction's discipline, incase you lost yours or want to do independent research.
+uplink-faction-server-name = Сервер R&D фракції
+uplink-faction-server-desc = Сервер R&D, оснащений для дисципліни вашої фракції, якщо ви втратили свій або хочете проводити незалежні дослідження.
 
-uplink-faction-lathe-name = Military Multipurpose Assembler
-uplink-faction-lathe-desc = A lathe capable of assembling recipes researched from your faction's R&D server.
+uplink-faction-lathe-name = Військовий багатоцільовий складач
+uplink-faction-lathe-desc = Верстат, здатний виготовляти рецепти, досліджені на сервері R&D вашої фракції.
 
-uplink-letoferol-name = Letoferol Syringe
-uplink-letoferol-desc = One letoferol syringe can destroy an entire sector.
+uplink-letoferol-name = Шприц летоферолу
+uplink-letoferol-desc = Один шприц летоферолу може знищити цілий сектор.

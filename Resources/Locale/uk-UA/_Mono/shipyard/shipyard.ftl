@@ -1,3 +1,3 @@
-shipyard-direction-message = Your {$shipName} is relatively located {$distance} meter(s) to the {$direction}!
+shipyard-direction-message = Ваш {$shipName} розташований приблизно за {$distance} метр(ів) на {$direction}!
 
-ship-access-denied = You need the ship's deed to access this.
+ship-access-denied = Щоб отримати доступ, потрібен документ на власність корабля.

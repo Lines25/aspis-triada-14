@@ -1,0 +1,9 @@
+server-info-rules-button = Правила
+server-info-guidebook-button = Довідник
+server-info-discord-button = Discord
+server-info-website-button = Вебсайт
+server-info-wiki-button = Вікі
+server-info-forum-button = Форум
+server-info-telegram-button = Telegram
+server-info-report-button = Повідомити про помилку
+server-info-credits-button = Автори

@@ -7,7 +7,7 @@
   id: Peregrine
   parent: BaseVessel
   name: SKR Peregrine
-  description: A dedicated salvage vessel w/ 6 mining autopulsers. No defensive armaments outside of that. Comes with an FTL drive.
+  description: "Спеціальне рятувальне судно з 6 шахтними автопульсерами. Жодного оборонного озброєння, окрім цього. Поставляється з приводом FTL."
   price: 60000
   category: Medium
   group: Shipyard

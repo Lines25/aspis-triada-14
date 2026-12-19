@@ -4,7 +4,7 @@
   id: Sekunda
   parent: BaseVesselAntag
   name: PPU Sekunda
-  description: A USSP corpsman and fire support ship, comes with an FTL drive, tiny medical and chemical bay, light armament and a cramped interior. Produced by People's Production Union.
+  description: "Корабель військової та вогневої підтримки USSP оснащений приводом FTL, крихітним медичним і хімічним відділенням, легким озброєнням і тісним салоном. Виробництво НПП."
   price: 60000
   category: Medium
   group: BlackMarket

@@ -1,4 +1,4 @@
-comp-unremovable-clothing = This cannot be removed without specialized tools.
+comp-unremovable-clothing = Це не можна зняти без спеціальних інструментів.
 
-comp-unremovable-clothing-enabled = {$target} is now stuck on.
-comp-unremovable-clothing-disabled = {$target} is now removeable.
+comp-unremovable-clothing-enabled = {$target} тепер намертво закріплено.
+comp-unremovable-clothing-disabled = {$target} тепер можна зняти.

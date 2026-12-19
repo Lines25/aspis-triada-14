@@ -2,7 +2,7 @@
   id: Molotok
   parent: BaseVesselAntag
   name: BYP Molotok
-  description: A broad-headed ram made to fit the connection port of the Ledokol.
+  description: "Баран із широкою головою, зроблений відповідно до з’єднувального порту Ledokol."
   price: 60000
   purchasable: false # voucher only
   category: Large

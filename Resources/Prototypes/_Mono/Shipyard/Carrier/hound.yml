@@ -10,7 +10,7 @@
   id: Hound
   parent: BaseVessel
   name: Hound
-  description: A security drone equiped with a prometheus cannon. 
+  description: "Безпілотник безпеки, оснащений гарматою «Прометей»."
   price: 35000
   category: Small
   group: Custom

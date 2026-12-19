@@ -1,0 +1,1 @@
+marking-ThickEyebrows = Густі брови

@@ -6,7 +6,7 @@
   id: Phalanx
   parent: BaseVesselTdf
   name: TDF Phalanx
-  description: A relic of the UCA fleet, updated for the modern age to serve as a Mech Carrier for the TDF. The Phalanx will arrive at a point, and ensure the point remains within TDF control.
+  description: "Реліквія флоту UCA, оновлена ​​для сучасності, щоб служити мехоносцем для TDF. Фаланга прибуде до точки та переконається, що ця точка залишається під контролем TDF."
   price: 405000
   purchasable: false # voucher only
   category: Large

@@ -2,7 +2,7 @@
   id: Kupol
   parent: BaseVesselAntag
   name: BYP Kupol
-  description: A gunnery unit made to make up for the lacking fire-power of the Ledokol.
+  description: "Стрілецький підрозділ, створений, щоб компенсувати брак вогневої потужності Ледокола."
   limit: 1
   price: 90000
   category: Small

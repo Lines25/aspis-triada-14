@@ -1,257 +1,257 @@
 # MARK: Medical
 
-uplink-pirate-medical-bundle-name = Interdyne Medical Bundle
-uplink-pirate-medical-bundle-desc = An assortment of autoinjectors and premium medical equipment to cover for every possible situation. Contains an elite compact defibrillator that can be used as a weapon.
+uplink-pirate-medical-bundle-name = Медичний набір Interdyne
+uplink-pirate-medical-bundle-desc = Асортимент автоін'єкторів і преміального медичного обладнання на всі можливі ситуації. Містить елітний компактний дефібрилятор, який можна використовувати як зброю.
 
-uplink-pirate-interdyne-defibrillator-name = Interdyne Defibrillator
-uplink-pirate-interdyne-defibrillator-desc = An elite compact defibrillator that can be used as a weapon, now sold separately. Surprisingly deadly.
+uplink-pirate-interdyne-defibrillator-name = Дефібрилятор Interdyne
+uplink-pirate-interdyne-defibrillator-desc = Елітний компактний дефібрилятор, який можна використовувати як зброю, тепер продається окремо. Дивовижно смертоносний.
 
-uplink-pirate-chemical-synthesis-kit-name = Chemical Synthesis Kit
-uplink-pirate-chemical-synthesis-kit-desc = A starter kit for the aspiring chemist, includes toxin and vestine for all your criminal needs!
+uplink-pirate-chemical-synthesis-kit-name = Набір хімічного синтезу
+uplink-pirate-chemical-synthesis-kit-desc = Стартовий набір для хіміка-початківця: містить токсин і вестин на всі ваші злочинні потреби!
 
-uplink-pirate-anti-poison-pen-name = Poison auto-injector
-uplink-pirate-anti-poison-pen-desc = A rapid dose of anti-poison. Contains ultravasculine and epinephrine.
+uplink-pirate-anti-poison-pen-name = Автоін'єктор від отрути
+uplink-pirate-anti-poison-pen-desc = Швидка доза протиотрути. Містить ультраваскулін та епінефрин.
 
-uplink-pirate-puncturase-pen-name = Puncturase auto-injector
-uplink-pirate-puncturase-pen-desc = A rapid dose of puncturase and tranexamic acid, intended for combat applications.
+uplink-pirate-puncturase-pen-name = Автоін'єктор пунктурази
+uplink-pirate-puncturase-pen-desc = Швидка доза пунктурази та транексамової кислоти для бойового застосування.
 
-uplink-pirate-pyrazine-pen-name = Pyrzine auto-injector
-uplink-pirate-pyrazine-pen-desc = A rapid dose of pyrazine and dermaline, intended for combat applications.
+uplink-pirate-pyrazine-pen-name = Автоін'єктор піразину
+uplink-pirate-pyrazine-pen-desc = Швидка доза піразину та дермаліну для бойового застосування.
 
-uplink-pirate-rad-pen-name = Rad auto-injector
-uplink-pirate-rad-pen-desc = A rapid dose of anti-radiation. Contains arithrazine and bicaridine.
+uplink-pirate-rad-pen-name = Автоін'єктор від радіації
+uplink-pirate-rad-pen-desc = Швидка доза антирадіаційного засобу. Містить арітразін та бікаридин.
 
-uplink-pirate-combat-medkit-name = Combat Medkit
-uplink-pirate-combat-medkit-desc = A medkit containing the supplies to heal brute, bruise, and bloodloss.
+uplink-pirate-combat-medkit-name = Бойова аптечка
+uplink-pirate-combat-medkit-desc = Аптечка з запасами для лікування ударів, забоїв і крововтрати.
 
-uplink-pirate-combat-pen-name = Combat Medipen
-uplink-pirate-combat-pen-desc = A general use shot of omnizine, packaged in a autoinjector.
+uplink-pirate-combat-pen-name = Бойовий медпен
+uplink-pirate-combat-pen-desc = Універсальна доза омнізину в автоін'єкторі.
 
-uplink-pirate-syringe-case-name = Medipen Case
-uplink-pirate-syringe-case-desc = A pocket case filled with medipens for most combat scenarios.
+uplink-pirate-syringe-case-name = Футляр медпенів
+uplink-pirate-syringe-case-desc = Кишеньковий футляр із медпенами для більшості бойових ситуацій.
 
-uplink-pirate-hyperzine-name = Hyperzine Injector
-uplink-pirate-hyperzine-desc = Combat stimulants that prevent stuns and increase your movement capabilities. Lasts 30 seconds.
+uplink-pirate-hyperzine-name = Ін'єктор гіперзину
+uplink-pirate-hyperzine-desc = Бойові стимулятори, що запобігають оглушенню та підвищують рухливість. Діє 30 секунд.
 
-uplink-pirate-surgery-name = Surgical Kit
-uplink-pirate-surgery-desc = A surgical kit containing the required minimum to save your friends or chop apart your enemy.
+uplink-pirate-surgery-name = Хірургічний набір
+uplink-pirate-surgery-desc = Хірургічний набір із мінімумом потрібного, щоб врятувати друзів або порізати ворогів.
 
-uplink-pirate-omnizine-jug-name = Omnizine Jug
-uplink-pirate-omnizine-jug-desc = A jug of omnizine that can be used for making medipens and keeping your allies alive. Quietly imported from Harmony Medical Enterprises.
+uplink-pirate-omnizine-jug-name = Глечик омнізину
+uplink-pirate-omnizine-jug-desc = Глечик омнізину для виготовлення медпенів і підтримки союзників живими. Тихо імпортовано з Harmony Medical Enterprises.
 
-uplink-pirate-medical-assembler-name = Medical Assembler Flatpack
-uplink-pirate-medical-assembler-desc = An assembler that can be used to make useful medical supplies.
+uplink-pirate-medical-assembler-name = Плоский пакет медичного складача
+uplink-pirate-medical-assembler-desc = Складач, який можна використовувати для виготовлення корисних медичних засобів.
 
 # MARK: Utility
 
-uplink-pirate-romerol-name = Romerol Syringe
-uplink-pirate-romerol-desc = A bioweapon used in previous wars, and heavily outlawed. Its obviously taken some effort to smuggle this one. Reanimates the dead.
+uplink-pirate-romerol-name = Шприц ромеролу
+uplink-pirate-romerol-desc = Біологічна зброя з попередніх війн, суворо заборонена. Очевидно, довелося докласти зусиль, щоб провезти цей. Підіймає мертвих.
 
-uplink-pirate-empty-implanter-name = Empty Implanter
-uplink-pirate-empty-implanter-desc = A spare, empty implanter to remove implants with, including faction tracking implants. It does not backfire on you.
+uplink-pirate-empty-implanter-name = Порожній імплантер
+uplink-pirate-empty-implanter-desc = Запасний порожній імплантер для вилучення імплантів, зокрема трекінгових імплантів фракцій. Не шкодить вам.
 
-uplink-pirate-syndicate-magboots-name = Tactical Magboots
-uplink-pirate-syndicate-magboots-desc = A pair of boots that prevent slipping and, in zero gravity, allow you to move normally, at the cost of a slight slowdown. Additionally, they have jetpack functionality and come fueled, but don't last for long.
+uplink-pirate-syndicate-magboots-name = Тактичні магнітні чоботи
+uplink-pirate-syndicate-magboots-desc = Пара чобіт, що запобігають ковзанню і в невагомості дають змогу рухатися нормально ціною легкого сповільнення. Крім того, мають функціонал реактивного ранця і заправлені, але не надовго.
 
-uplink-pirate-syndicate-jetpack-name = Black Jetpack
-uplink-pirate-syndicate-jetpack-desc = A black jetpack. It allows you to fly around in space. Refills not included, use your fuel wisely.
+uplink-pirate-syndicate-jetpack-name = Чорний реактивний ранець
+uplink-pirate-syndicate-jetpack-desc = Чорний реактивний ранець. Дає змогу літати в космосі. Поповнення не входить, використовуйте паливо розумно.
 
-uplink-pirate-energy-shield-name = Energy Shield
-uplink-pirate-energy-shield-desc = Exotic energy shield that reflects almost all laser beams, as well as a little protection from bullets and other physical attacks.
+uplink-pirate-energy-shield-name = Енергощит
+uplink-pirate-energy-shield-desc = Екзотичний енергощит, що відбиває майже всі лазерні промені, а також дає трохи захисту від куль та інших фізичних атак.
 
-uplink-pirate-radio-jammer-name = Radio Jammer
-uplink-pirate-radio-jammer-desc = This device will disrupt any nearby outgoing radio communication as well as suit sensors when activated.
+uplink-pirate-radio-jammer-name = Радіоглушник
+uplink-pirate-radio-jammer-desc = Цей пристрій у разі активації порушує будь-який вихідний радіозв'язок поблизу, а також датчики костюма.
 
-uplink-pirate-hypopen-name = Hypopen
-uplink-pirate-hypopen-desc = A chemical hypospray disguised as a pen, capable of instantly injecting up to 10u of reagents. Starts empty.
+uplink-pirate-hypopen-name = Гіпоручка
+uplink-pirate-hypopen-desc = Хімічний гіпоспрей під виглядом ручки, здатний миттєво вприснути до 10u реагентів. Спочатку порожній.
 
-uplink-pirate-implanter-freelance-name = Vanguard Implanter
-uplink-pirate-implanter-freelance-desc = Implants an Vanguard radio, allowing covert communication without a headset.
+uplink-pirate-implanter-freelance-name = Імплантер Авангарду
+uplink-pirate-implanter-freelance-desc = Вживлює рацію Авангарду, що дає змогу таємного зв'язку без гарнітури.
 
-uplink-pirate-emag-name = Cryptographic Sequencer
-uplink-pirate-emag-desc = A multipurpose hacking device that can configure the ways some machines work.
+uplink-pirate-emag-name = Криптографічний секвенсер
+uplink-pirate-emag-desc = Багатоцільовий зламуючий пристрій, що може налаштовувати роботу деяких машин.
 
-uplink-pirate-access-breaker-name = Authentication Disruptor
-uplink-pirate-access-breaker-desc = A device that overrides the access reader on a machine or door, letting you access it freely.
+uplink-pirate-access-breaker-name = Деструктор автентифікації
+uplink-pirate-access-breaker-desc = Пристрій, що обходить зчитувач доступу машини або дверей, даючи вільний доступ.
 
-uplink-pirate-jaws-name = Advanced Jaws of Life
-uplink-pirate-jaws-desc = A normal jaws-of-life illegally modified past restrictions, capable of opening doors 2x as fast as normal JOL.
+uplink-pirate-jaws-name = Покращені щелепи життя
+uplink-pirate-jaws-desc = Звичайні щелепи життя, нелегально модифіковані понад обмеження, відкривають двері вдвічі швидше за звичайні.
 
-uplink-pirate-thruster-kit-name = Thruster Upgrade Kit
-uplink-pirate-thruster-kit-desc = Contains 32 super capaciters. Perfect for upgrading eight thrusters.
+uplink-pirate-thruster-kit-name = Набір покращення двигунів
+uplink-pirate-thruster-kit-desc = Містить 32 суперконденсатори. Ідеально для покращення восьми двигунів.
 
-uplink-pirate-comms-computer-circuitboard-name = PDV communications computer board
-uplink-pirate-comms-computer-circuitboard-desc = A computer printed circuit board for an PDV communications console.
+uplink-pirate-comms-computer-circuitboard-name = Плата комп'ютера зв'язку PDV
+uplink-pirate-comms-computer-circuitboard-desc = Плата комп'ютера для консолі зв'язку PDV.
 
-uplink-pirate-security-cyborg-module-name = Security Cyborg Module
-uplink-pirate-security-cyborg-module-desc = A machete, an energy gun, and a stun baton, made specifically for borgs. Wait, doesn't TFSMC have the same thing?
+uplink-pirate-security-cyborg-module-name = Модуль кіборга безпеки
+uplink-pirate-security-cyborg-module-desc = Мачете, енергетична гармата й електрошокер, зроблені спеціально для боргів. Стривайте, хіба у TFSMC немає того самого?
 
-uplink-pirate-cash10000-name = 10,000 credits
-uplink-pirate-cash10000-desc = That's my boy, you made my day.
+uplink-pirate-cash10000-name = 10 000 кредитів
+uplink-pirate-cash10000-desc = Молодець, ти зробив мій день.
 
-uplink-pirate-cash100000-name = 100,000 credits
-uplink-pirate-cash100000-desc = That's my boy, you really made my day.
+uplink-pirate-cash100000-name = 100 000 кредитів
+uplink-pirate-cash100000-desc = Молодець, ти справді зробив мій день.
 # desc is quote
 
-uplink-syndicate-applicator-name = Advanced Nanite Applicator
-uplink-syndicate-applicator-desc = Advanced nanite applicator with a heavily upgraded nanite capacity capable of self-nanite generation.
+uplink-syndicate-applicator-name = Покращений аплікатор нанітів
+uplink-syndicate-applicator-desc = Покращений аплікатор нанітів із сильно збільшеною ємністю, здатний до самогенерації нанітів.
 
 # MARK: Weapons
 
-uplink-pirate-energy-cutlass-name = Energy Cutlass
-uplink-pirate-energy-cutlass-desc = An exotic energy weapon.
+uplink-pirate-energy-cutlass-name = Енергетична шабля
+uplink-pirate-energy-cutlass-desc = Екзотична енергетична зброя.
 
-uplink-pirate-energy-sword-name = Energy Sword
-uplink-pirate-energy-sword-desc = Courtesy of the Gorlex Marauders. Make your mark, leave no witnesses.
+uplink-pirate-energy-sword-name = Енергобагнет
+uplink-pirate-energy-sword-desc = Лізолобків. Залиш свій слід, не залишай свідків.
 
 uplink-pirate-python-name = Python
-uplink-pirate-python-desc = A brutally simple, effective, and loud revolver. Comes loaded with .45 magnum rounds.
+uplink-pirate-python-desc = Жорстоко простий, ефективний і гучний револьвер. Заряджений патронами .45 magnum.
 
 uplink-pirate-viper-name = Viper
-uplink-pirate-viper-desc = A small, easily concealable, but somewhat underpowered gun. Retrofitted with a fully automatic receiver. Uses pistol magazines (9x19mm FMJ).
+uplink-pirate-viper-desc = Невеликий, легко приховуваний, але дещо слабкий пістолет. Переобладнаний повністю автоматичною ствольною коробкою. Використовує пістолетні магазини (9x19 мм FMJ).
 
-uplink-pirate-kanabou-name = Kanabou
-uplink-pirate-kanabou-desc = A weapon for those who wish to forgo subtlety. Particularly suited to oni.
+uplink-pirate-kanabou-name = Канабо
+uplink-pirate-kanabou-desc = Зброя для тих, хто хоче відмовитися від тонкощів. Особливо добре підходить оні.
 
 uplink-pirate-ak-name = AKM
-uplink-pirate-ak-desc = An iconic weapon of war. Uses 7.62x39mm ammo.
+uplink-pirate-ak-desc = Культова зброя війни. Використовує набої 7,62x39 мм.
 
-uplink-pirate-laser-gun-name = Retro laser blaster
-uplink-pirate-laser-gun-desc = A civilian grade weapon using light amplified by the stimulated emission of radiation.
+uplink-pirate-laser-gun-name = Ретро-лазерний бластер
+uplink-pirate-laser-gun-desc = Цивільна зброя, що використовує світло, підсилене вимушеним випромінюванням.
 
-uplink-pirate-c20-name = C-20r Bundle
-uplink-pirate-c20-desc = A 9x19mm light SMG, packaged with a few mags.
+uplink-pirate-c20-name = Набір C-20r
+uplink-pirate-c20-desc = Легкий пістолет-кулемет 9x19 мм у комплекті з кількома магазинами.
 
-uplink-pirate-atreides-name = Atreides bundle
-uplink-pirate-atreides-desc = A .35 one-handed light SMG, packaged with some magazines.
+uplink-pirate-atreides-name = Набір Atreides
+uplink-pirate-atreides-desc = Одноручний легкий пістолет-кулемет .35 у комплекті з кількома магазинами.
 
-uplink-pirate-bulldog-name = Bulldog Bundle
-uplink-pirate-bulldog-desc = A automatic 12 gauge shotgun, packaged with a few drums.
+uplink-pirate-bulldog-name = Набір Bulldog
+uplink-pirate-bulldog-desc = Автоматична рушниця 12 калібру в комплекті з кількома барабанами.
 
-uplink-pirate-vt7-name = VT7 HF Blade
-uplink-pirate-vt7-desc = A high quality HF blade.
+uplink-pirate-vt7-name = VT7 HF-клинок
+uplink-pirate-vt7-desc = Високоякісний HF-клинок.
 
-uplink-pirate-desword-name = Double-Bladed Energy Sword
-uplink-pirate-desword-desc = A two-handed variant of the Energy Sword.
+uplink-pirate-desword-name = Двосторонній енергобагнет
+uplink-pirate-desword-desc = Дворучна версія енергобагнета.
 
 uplink-pirate-anaconda-name = Anaconda
-uplink-pirate-anaconda-desc = The pride of Cybersun engineers. A handheld, compact, self-recharging ballistic firearm.
+uplink-pirate-anaconda-desc = Гордість інженерів Cybersun. Ручна компактна самозарядна балістична зброя.
 
 uplink-pirate-wspr-name = WSPR
-uplink-pirate-wspr-desc = A counter to the TSFMC's Annie. Uses the same 7.62x39mm ammo.
+uplink-pirate-wspr-desc = Відповідь на Annie від TSFMC. Використовує ті самі набої 7,62x39 мм.
 
-uplink-pirate-burner-name = Burner Heavy Rifle
-uplink-pirate-burner-desc = A destructive 12.7x99mm rifle. Supports HE ammo. Horribly destructive.
+uplink-pirate-burner-name = Важка гвинтівка Burner
+uplink-pirate-burner-desc = Руйнівна гвинтівка 12,7x99 мм. Підтримує фугасні набої. Жахливо руйнівна.
 
-uplink-pirate-blueprint-launcher-rocket-name = RPG-7 Blueprint
-uplink-pirate-blueprint-launcher-rocket-desc = A blueprint for RPG-7 and the ammo for it. Good for long term terrorism!
+uplink-pirate-blueprint-launcher-rocket-name = Креслення RPG-7
+uplink-pirate-blueprint-launcher-rocket-desc = Креслення RPG-7 і боєприпасів до нього. Добре для довгострокового тероризму!
 
-uplink-pirate-grenade-launcher-bundle-name = China Lake Bundle
-uplink-pirate-grenade-launcher-bundle-desc = PLOOP!
+uplink-pirate-grenade-launcher-bundle-name = Набір China Lake
+uplink-pirate-grenade-launcher-bundle-desc = ПУУУФ!
 
 # MARK: Ammo
 
-uplink-pirate-box-magazine-pistol-name = Box of pistol 9x19mm magazines
-uplink-pirate-box-magazine-pistol-desc = A box filled with 4 9x19mm pistol magazines.
+uplink-pirate-box-magazine-pistol-name = Коробка пістолетних магазинів 9x19 мм
+uplink-pirate-box-magazine-pistol-desc = Коробка з 4 пістолетними магазинами 9x19 мм.
 
-uplink-pirate-box-magazine-light-rifle-name = Box of 7.62x39mm magazines
-uplink-pirate-box-magazine-light-rifle-desc = A box filled with 4 7.62x39mm magazines.
+uplink-pirate-box-magazine-light-rifle-name = Коробка магазинів 7,62x39 мм
+uplink-pirate-box-magazine-light-rifle-desc = Коробка з 4 магазинами 7,62x39 мм.
 
-uplink-pirate-magazine-box-45_magnum-name = Box of .45 magnum speedloaders
-uplink-pirate-magazine-box-45_magnum-desc = A box containing 4 .45 magnum speedloaders.
+uplink-pirate-magazine-box-45_magnum-name = Коробка швидкозарядів .45 magnum
+uplink-pirate-magazine-box-45_magnum-desc = Коробка з 4 швидкозарядами .45 magnum.
 
-uplink-pirate-light-rifle-magazine-box-big-name = Ammunition box (7.62x39mm FMJ)
-uplink-pirate-light-rifle-magazine-box-big-desc = A box containing 200 7.62x39mm catridges.
+uplink-pirate-light-rifle-magazine-box-big-name = Ящик боєприпасів (7,62x39 мм FMJ)
+uplink-pirate-light-rifle-magazine-box-big-desc = Коробка з 200 патронами 7,62x39 мм.
 
-uplink-pirate-shell-box-lethal-name = Shell box (lethal)
-uplink-pirate-shell-box-lethal-desc = A box containing 16, 12 gauge shotgun shells.
+uplink-pirate-shell-box-lethal-name = Коробка набоїв (бойові)
+uplink-pirate-shell-box-lethal-desc = Коробка з 16 набоями 12 калібру для рушниці.
 
-uplink-pirate-smg-ammo-box-name = Ammunition box (9x19mm FMJ)
-uplink-pirate-smg-ammo-box-desc = A box containing 60 9x19mm pistol catridges. Can be used to load SMG magazines.
+uplink-pirate-smg-ammo-box-name = Ящик боєприпасів (9x19 мм FMJ)
+uplink-pirate-smg-ammo-box-desc = Коробка з 60 патронами 9x19 мм. Можна використовувати для заряджання магазинів ПП.
 
-uplink-pirate-box-bulldog-ammo-name = Box of 12 gauge buckshot drums
-uplink-pirate-box-bulldog-ammo-desc = A box containing 4 12 gauge buckshot shotgun drums.
+uplink-pirate-box-bulldog-ammo-name = Коробка барабанів з картеччю 12 калібру
+uplink-pirate-box-bulldog-ammo-desc = Коробка з 4 барабанами з картеччю 12 калібру.
 
-uplink-pirate-box-bulldog-slug-ammo-name = Box of 12 gauge slug drums
-uplink-pirate-box-bulldog-slug-ammo-desc = A box containing 4 12 gauge slug shotgun drums.
+uplink-pirate-box-bulldog-slug-ammo-name = Коробка барабанів кулевих набоїв 12 калібру
+uplink-pirate-box-bulldog-slug-ammo-desc = Коробка з 4 барабанами кулевих набоїв 12 калібру.
 
-uplink-pirate-box-smg-magazine-name = Box of 9x19mm SMG magazines
-uplink-pirate-box-smg-magazine-desc = A box filled with 3 9x19mm smg magazines.
+uplink-pirate-box-smg-magazine-name = Коробка магазинів ПП 9x19 мм
+uplink-pirate-box-smg-magazine-desc = Коробка з 3 магазинами ПП 9x19 мм.
 
-uplink-subsonic-mag-name = 7.62x39mm subsonic rifle mag
-uplink-subsonic-mag-desc = Supports the WSPR.
+uplink-subsonic-mag-name = Дозвуковий магазин 7,62x39 мм
+uplink-subsonic-mag-desc = Підходить для WSPR.
 
-uplink-subsonic-box-name = 7.62x39mm subsonic rifle box
-uplink-subsonic-box-desc = A box of ammo for the WSPR.
+uplink-subsonic-box-name = Коробка дозвукових набоїв 7,62x39 мм
+uplink-subsonic-box-desc = Коробка набоїв для WSPR.
 
-uplink-pirate-box-highcal-name = 12.7x99mm box
-uplink-pirate-box-highcal-desc = A box of general-purpose ammunition for the Burner heavy rifle.
+uplink-pirate-box-highcal-name = Коробка 12,7x99 мм
+uplink-pirate-box-highcal-desc = Коробка універсальних набоїв для важкої гвинтівки Burner.
 
-uplink-pirate-box-highcal-he-name = HE 12.7x99mm box
-uplink-pirate-box-highcal-he-desc = A box of explosive ammunition for the Burner heavy rifle.
+uplink-pirate-box-highcal-he-name = Коробка фугасних 12,7x99 мм
+uplink-pirate-box-highcal-he-desc = Коробка вибухових набоїв для важкої гвинтівки Burner.
 
-uplink-pirate-sniper-ammo-name = 14.5x114mm box
-uplink-pirate-sniper-ammo-desc = A box of high caliber sniper rounds for the Hristov.
+uplink-pirate-sniper-ammo-name = Коробка 14,5x114 мм
+uplink-pirate-sniper-ammo-desc = Коробка великокаліберних снайперських набоїв для Hristov.
 
-uplink-pirate-emp-rocket-name = RPG-7 EMP Rocket
-uplink-pirate-emp-rocket-desc = A rocket with vengeance against anything electrical. Disables and drains electrical items in it's radius.
+uplink-pirate-emp-rocket-name = ЕМІ-ракета RPG-7
+uplink-pirate-emp-rocket-desc = Ракета для помсти всьому електричному. Вимикає та розряджає електричні предмети в радіусі дії.
 
-uplink-pirate-frag-grenade-name = Frag Grenade
-uplink-pirate-frag-grenade-desc = A widely destructive 40mm fragmentation grenade for the China Lake. Destroys everything a wide area.
+uplink-pirate-frag-grenade-name = Уламкова граната
+uplink-pirate-frag-grenade-desc = Широко руйнівна 40-мм уламкова граната для China Lake. Знищує все на великій площі.
 
-uplink-pirate-blast-grenade-name = Blast Grenade
-uplink-pirate-blast-grenade-desc = A highly lethal 40mm thermobaric grenade for the China Lake. Highly destructive in a pinpoint radius.
+uplink-pirate-blast-grenade-name = Фугасна граната
+uplink-pirate-blast-grenade-desc = Високоефективна 40-мм термобарична граната для China Lake. Дуже руйнівна в точковому радіусі.
 
 # MARK: Equipment
 
-uplink-pirate-combat-hardsuit-name = SCAF Tacsuit
-uplink-pirate-combat-hardsuit-desc = Basic protective gear of PDV military groups.
+uplink-pirate-combat-hardsuit-name = Тактичний костюм SCAF
+uplink-pirate-combat-hardsuit-desc = Базове захисне спорядження військових груп PDV.
 
-uplink-pirate-viper-group-standard-hardsuit-name = Viper Group JACKAL Hardsuit
-uplink-pirate-viper-group-standard-hardsuit-desc = A heavy hardsuit adorned with signature markings of the Viper Group. The armor is remarkably flexible for its protection and has a built-in nightvision system.
+uplink-pirate-viper-group-standard-hardsuit-name = Скафандр Viper Group JACKAL
+uplink-pirate-viper-group-standard-hardsuit-desc = Важкий скафандр із характерними знаками Viper Group. Броня напрочуд гнучка для свого захисту і має вбудовану систему нічного бачення.
 
-uplink-pirate-viper-group-medic-hardsuit-name = Viper Group IMP Hardsuit
-uplink-pirate-viper-group-medic-hardsuit-desc = A light hardsuit adorned with signature markings of the Viper Group. The armor features various reinforced plating in vital areas and a medical HUD complemented by thermal pulse systems.
+uplink-pirate-viper-group-medic-hardsuit-name = Скафандр Viper Group IMP
+uplink-pirate-viper-group-medic-hardsuit-desc = Легкий скафандр із характерними знаками Viper Group. Броня має посилені пластини на життєво важливих ділянках і медичний HUD із термальними імпульсними системами.
 
-uplink-pirate-webvest-name = Webvest
-uplink-pirate-webvest-desc = A webvest smuggled into the sector that hasn't been downgraded like ones utilized by civilian contractors. Great pierce resist, poor heat resist.
+uplink-pirate-webvest-name = Сітчастий жилет
+uplink-pirate-webvest-desc = Сітчастий жилет, провезений у сектор, який не погіршили, як ті, що використовують цивільні підрядники. Хороший захист від пробивання, поганий від жару.
 
-uplink-pirate-syndie-mask-name = Syndicate Gas Mask
-uplink-pirate-syndie-mask-desc = A tactical flash resistant gas mask that can be connected to an air supply.
+uplink-pirate-syndie-mask-name = Протигаз синдикату
+uplink-pirate-syndie-mask-desc = Тактичний світлозахисний протигаз, який можна під'єднати до джерела повітря.
 
-uplink-pirate-modsuit-name = RX-01 PDV Modsuit
-uplink-pirate-modsuit-desc = An experimental modsuit prototype developed by Ullman Industries. When powered it provides enhanced agility and boosted sensors. "The original client died so uh, go nuts" - Felix Ullman
+uplink-pirate-modsuit-name = Модсьют PDV RX-01
+uplink-pirate-modsuit-desc = Експериментальний прототип модсьюта від Ullman Industries. У разі живлення дає підвищену спритність і посилені датчики. «Оригінальний клієнт помер, тож ну, розважайся» — Фелікс Уллман
 
 # MARK: Explosives
 
-uplink-pirate-flashbanggrenade-box-name = Flashbang Grenade Box
-uplink-pirate-flashbanggrenade-box-desc = A box containing 4 flashbang grenades.
+uplink-pirate-flashbanggrenade-box-name = Коробка світлошумових гранат
+uplink-pirate-flashbanggrenade-box-desc = Коробка з 4 світлошумовими гранатами.
 
-uplink-pirate-smokegrenade-box-name = Smoke Grenade Box
-uplink-pirate-smokegrenade-box-desc = A box containing 4 smoke grenades.
+uplink-pirate-smokegrenade-box-name = Коробка димових гранат
+uplink-pirate-smokegrenade-box-desc = Коробка з 4 димовими гранатами.
 
 uplink-pirate-c4-name = C-4
-uplink-pirate-c4-desc = Use it to breach walls, dispose of bodies, break equipment or attach it to that pet you dislike. Comes with modifiable timer with minimum of 10 second setting.
+uplink-pirate-c4-desc = Використовуйте, щоб пробивати стіни, позбуватися тіл, ламати обладнання або причепити до улюбленця, який вам не подобається. Має змінний таймер із мінімумом 10 секунд.
 
-uplink-pirate-c4-bundle-name = C-4 Bundle
-uplink-pirate-c4-bundle-desc = Enough C-4 to blow your way into a vault and out through the back.
+uplink-pirate-c4-bundle-name = Набір C-4
+uplink-pirate-c4-bundle-desc = Достатньо C-4, щоб підірвати собі шлях у сховище і вийти через задні двері.
 
-uplink-pirate-empgrenade-box-name = EMP Grenade Box
-uplink-pirate-empgrenade-box-desc = A box containing 4 EMP grenades.
+uplink-pirate-empgrenade-box-name = Коробка ЕМІ-гранат
+uplink-pirate-empgrenade-box-desc = Коробка з 4 ЕМІ-гранатами.
 
-uplink-pirate-incendiarygrenade-box-name = Incendiary Grenade Box
-uplink-pirate-incendiarygrenade-box-desc = A box containing 4 incendiary grenades.
+uplink-pirate-incendiarygrenade-box-name = Коробка запалювальних гранат
+uplink-pirate-incendiarygrenade-box-desc = Коробка з 4 запалювальними гранатами.
 
-uplink-pirate-shrapnelgrenade-box-name = Shrapnel Grenade Box
-uplink-pirate-shrapnelgrenade-box-desc = A box containing 4 shrapnel grenades.
+uplink-pirate-shrapnelgrenade-box-name = Коробка осколкових гранат
+uplink-pirate-shrapnelgrenade-box-desc = Коробка з 4 осколковими гранатами.
 
-uplink-pirate-explosivegrenade-box-name = Explosive Grenade Box
-uplink-pirate-explosivegrenade-box-desc = A box containing 4 explosive grenades.
+uplink-pirate-explosivegrenade-box-name = Коробка вибухових гранат
+uplink-pirate-explosivegrenade-box-desc = Коробка з 4 вибуховими гранатами.
 
 # MARK: $Gambling$
 
-uplink-pirate-syndisurplus-name = Surplus Crate
-uplink-pirate-syndisurplus-desc = Contains a large amount of imported good from a company backing the Phaethon Dynasty. This item is non-refundable, don't argue with our lawyers.
+uplink-pirate-syndisurplus-name = Ящик лишків
+uplink-pirate-syndisurplus-desc = Містить багато імпортних товарів від компанії, що підтримує династію Фаетон. Цей товар не підлягає поверненню, не сперечайтеся з нашими юристами.
 
-uplink-pirate-syndisupersurplus-name = Super Surplus Crate
-uplink-pirate-syndisupersurplus-desc = Contains a huge amount of imported good from a company backing the Phaethon Dynasty. This item is non-refundable, don't argue with our lawyers.
+uplink-pirate-syndisupersurplus-name = Ящик суперлишків
+uplink-pirate-syndisupersurplus-desc = Містить величезну кількість імпортних товарів від компанії, що підтримує династію Фаетон. Цей товар не підлягає поверненню, не сперечайтеся з нашими юристами.

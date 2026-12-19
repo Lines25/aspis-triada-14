@@ -4,7 +4,7 @@
   id: Veska
   parent: BaseVesselAntag
   name: RG Veska
-  description: A modified Ample that tears out the mining equipment and installs a light autocannon.
+  description: "Модифікований Ампл, який вириває майнінгове обладнання та встановлює легку автоматичну гармату."
   price: 6500
   category: Micro
   group: Custom

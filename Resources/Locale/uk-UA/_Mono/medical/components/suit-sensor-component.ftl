@@ -1,9 +1,9 @@
-suit-sensor-signature-toggle = {$status} radar signature
-suit-sensor-signature-toggled-off = Radar signature disabled!
-suit-sensor-signature-toggled-on = Radar signature enabled!
+suit-sensor-signature-toggle = {$status} радарний підпис
+suit-sensor-signature-toggled-off = Радарний підпис вимкнено!
+suit-sensor-signature-toggled-on = Радарний підпис увімкнено!
 
-suit-sensor-signature-examine-off = Its radar signature is toggled off.
-suit-sensor-signature-examine-on = Its radar signature is toggled on.
+suit-sensor-signature-examine-off = Радарний підпис вимкнено.
+suit-sensor-signature-examine-on = Радарний підпис увімкнено.
 
-suit-sensor-signature-verb-disable = Disable
-suit-sensor-signature-verb-enable = Enable
+suit-sensor-signature-verb-disable = Вимкнути
+suit-sensor-signature-verb-enable = Увімкнути

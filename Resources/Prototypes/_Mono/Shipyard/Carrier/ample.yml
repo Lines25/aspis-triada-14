@@ -2,7 +2,7 @@
   id: Ample
   parent: BaseVessel
   name: SKR Ample
-  description: A very light mining shuttle equipped with a PTK-1500e
+  description: "Дуже легкий шахтарський човник, оснащений ПТК-1500е"
   price: 6250
   category: Micro
   group: Custom

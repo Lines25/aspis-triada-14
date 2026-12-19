@@ -1,1 +1,1 @@
-shipyard-menu-flavor-left = SKR-OS Standard Shipyard Distribution System
+shipyard-menu-flavor-left = Стандартна система розподілу корабельних верфей SKR-OS

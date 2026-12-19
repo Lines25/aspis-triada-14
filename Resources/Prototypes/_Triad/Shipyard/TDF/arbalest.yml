@@ -5,7 +5,7 @@
   id: Arbalest
   parent: BaseVessel
   name: TDF Arbalest
-  description: To answer the need of firepower, the Arbalest brings heavy fire support into TDF combat operations. Equipped with Charon and Dravon, it houses an ample amount of empty space due to the hull being refit from a civilian vessel.
+  description: "Щоб задовольнити потребу у вогневій потужності, Арбалет надає потужну вогневу підтримку бойовим операціям TDF. Оснащений Charon і Dravon, він містить достатньо порожнього простору через переробку корпусу з цивільного судна."
   price: 118000
   category: Medium
   group: Security

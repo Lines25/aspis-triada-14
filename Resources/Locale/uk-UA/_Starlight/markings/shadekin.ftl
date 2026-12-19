@@ -1,0 +1,66 @@
+# Ears
+marking-EarsShadekin = Звичайні
+marking-EarsShadekinStriped = Смугасті
+marking-EarsShadekinMotley = Строкаті
+marking-EarsShadekinShady = Темні
+marking-EarsShadekinPiercingAll = Пірсинг
+marking-EarsShadekinPiercingLeft = Пірсинг (л.)
+marking-EarsShadekinPiercingRight = Пірсинг (пр.)
+marking-EarsShadekinRingedAll = Кільця
+marking-EarsShadekinRingedLeft = Кільце (л.)
+marking-EarsShadekinRingedRight = Кільце (пр.)
+marking-EarsShadekinGauzedAll = Бинти
+marking-EarsShadekinGauzedLeft = Бинт (л.)
+marking-EarsShadekinGauzedRight = Бинт (пр.)
+marking-EarsShadekinFluffy = Пухнасті
+marking-EarsShadekinFluffyButterfly = Пухнасті, метелик
+marking-EarsShadekinFluffyCowling = Пухнасті, плямисті
+marking-EarsShadekinFluffyCrow = Пухнасті, ворона
+marking-EarsShadekinFluffyMotley = Пухнасті, яскраві
+marking-EarsShadekinFluffySpidy = Пухнасті, павук
+marking-EarsShadekinFluffyRingedAll = Пухнасті, з кільцями
+marking-EarsShadekinFluffyRingedLeft = Пухнасті, з кільцем (л.)
+marking-EarsShadekinFluffyRingedRight = Пухнасті, з кільцем (пр.)
+marking-EarsShadekinSaggy = Обвислі
+marking-EarsShadekinSaggyBrawly = Обвислі, візерунок
+marking-EarsShadekinSaggyZebra = Обвислі, смугасті
+marking-EarsShadekinSaggyGradient = Обвислі, градієнт
+marking-EarsShadekinSaggyGauzedAll = Обвислі, бинти
+marking-EarsShadekinSaggyGauzedLeft = Обвислі, бинт (л.)
+marking-EarsShadekinSaggyGauzedRight = Обвислі, бинт (пр.)
+marking-EarsShadekinShort = Короткі
+marking-EarsShadekinShortButterfly = Короткі, оздоблені
+marking-EarsShadekinShortRingedAll = Короткі, з кільцями
+marking-EarsShadekinShortRingedLeft = Короткі, з кільцем (л.)
+marking-EarsShadekinShortRingedRight = Короткі, з кільцем (пр.)
+marking-EarsShadekinBull = Прямі
+marking-EarsShadekinBullSmooth = Прямі, з контуром
+marking-EarsShadekinAqua = Аква
+marking-EarsShadekinAquaIncolor = Аква, кольорові
+
+# Tails
+marking-TailShadekin = Звичайний
+marking-TailShadekinBig = Великий
+marking-TailShadekinBigFluff = Великий і пухнастий
+marking-TailShadekinShorter = Короткий
+marking-TailShadekinShorterBrush = Короткий, пухнастий
+marking-TailShadekinMedium = Середній
+marking-TailShadekinMediumTwoColored = Середній, двоколірний
+
+# Overlays
+marking-BodyShadekinArrow = Відмітка-стріла
+marking-BodyShadekinBlackHole = Відмітка-чорна діра
+marking-BodyShadekinBrace = Відмітка-браслет
+marking-BodyShadekinBrawly = Бойова відмітка
+marking-BodyShadekinHeart = Відмітка-серце
+marking-BodyShadekinInk = Чорнильна відмітка
+marking-BodyShadekinInk2 = Чорнильна відмітка 2
+marking-BodyShadekinInk3 = Чорнильна відмітка 3
+marking-BodyShadekinInk4 = Чорнильна відмітка 4
+marking-BodyShadekinInk5 = Чорнильна відмітка 5
+marking-BodyShadekinInk6 = Духовна чорнильна відмітка
+marking-BodyShadekinInkAnim = Спіральна чорнильна відмітка
+marking-BodyShadekinLines = Відмітка-лінії
+marking-BodyShadekinNeck = Відмітка на шиї
+marking-BodyShadekinShield = Захисна відмітка
+marking-BodyShadekinVacuum = Відкрита відмітка

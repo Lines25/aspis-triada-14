@@ -2,7 +2,7 @@
   id: Empress
   parent: BaseVesselTdf
   name: TDF Empress Mothership
-  description: A large patrol vessel capable of carrying up to 4 smaller faster attack ships. The flagship vessel of the TDF.
+  description: "Велике патрульне судно, здатне нести до 4 менших швидкісних кораблів. Флагманське судно TDF."
   price: 365000
   purchasable: false # voucher only
   category: Large

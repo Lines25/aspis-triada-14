@@ -10,7 +10,7 @@
   id: Rook
   parent: BaseVessel
   name: Rook
-  description: Micro-fighter equipped with two dravons and a single 30mm chaingun.
+  description: "Мікровинищувач, оснащений двома драконами та одним 30-мм ланцюгом."
   price: 15000
   category: Small
   group: Custom

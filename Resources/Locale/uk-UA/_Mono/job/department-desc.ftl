@@ -1,2 +1,2 @@
-﻿department-PMC-description = Combat focused contractors, who have less restrictions on gear they can carry.
-department-Medical-description = Emergency medical responders, deployed across space for rapid aid and rescue.
+department-PMC-description = Бойові підрядники, які мають менше обмежень на спорядження, яке можуть носити.
+department-Medical-description = Медики швидкої допомоги, розгорнуті в космосі для швидкої допомоги та порятунку.

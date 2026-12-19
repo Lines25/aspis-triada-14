@@ -8,7 +8,7 @@
   id: Kestrel
   parent: BaseVessel
   name: SKR Kestrel
-  description: A small jump-capable science vessel meant for long-term missions. Comes with a living suite and a decent defensive armament for its size, though it is without much maneuvering performance.
+  description: "Невелике наукове судно, здатне стрибати, призначене для довгострокових місій. Поставляється з кімнатою для відпочинку та пристойним захисним озброєнням для свого розміру, хоча він і не має особливих маневрених характеристик."
   price: 57500
   category: Small
   group: Shipyard

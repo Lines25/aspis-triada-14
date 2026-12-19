@@ -1,5 +1,5 @@
 # weapons cases
 
-lathe-recipe-WeaponCaseHeavyAmmo-name = ammo case (heavy, empty)
+lathe-recipe-WeaponCaseHeavyAmmo-name = ящик боєприпасів (важкий, порожній)
 
 # The poor lone ammo case. D:

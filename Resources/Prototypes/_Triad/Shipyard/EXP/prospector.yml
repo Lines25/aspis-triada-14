@@ -9,7 +9,7 @@
   id: Prospector
   parent: BaseVessel
   name: NSC Prospector
-  description: A Large expedition Vessel powered by a Double Core AME. 5-7 crewmembers is recommended for operation.
+  description: "Велике експедиційне судно, оснащене двоядерним AME. Для роботи рекомендується 5-7 чоловік екіпажу."
   price: 236400
   category: Large
   group: Shipyard

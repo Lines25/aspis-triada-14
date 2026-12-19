@@ -5,7 +5,7 @@
   id: Knight
   parent: BaseVesselTdf
   name: TDF Knight
-  description: "The modern 'squad car' of the TDF, the Knight class is a retrofitted frigate intended as a jack of all trades. In combat, it plugs the gaps in large formations and supports larger vessels with its lasers, TOVEK missiles, and flare countermeasures."
+  description: "Сучасний «патрульний автомобіль» TDF класу Knight — це модернізований фрегат, призначений як майстер на всі руки. Під час бою він закриває прогалини у великих формуваннях і підтримує більші кораблі своїми лазерами, ракетами TOVEK і засобами протидії ракетам."
   price: 165000
   category: Medium
   group: Security

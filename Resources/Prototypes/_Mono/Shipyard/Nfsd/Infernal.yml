@@ -4,7 +4,7 @@
   id: Infernal
   parent: BaseVesselAntag
   name: TSF-PIN Infernal
-  description: Attack ship with the main armament of CHARON and 220 guns.
+  description: "Штурмовий корабель з основним озброєнням ХАРОН і 220 гарматами."
   limit: 6
   price: 265000
   category: Medium
@@ -27,7 +27,7 @@
       stationProto: StandardFrontierSecurityVessel
       gridComponents:
       - type: VesselInfo
-        description: "Enough guns to destroy enemy ships."
+        description: "Гармат достатньо, щоб знищити ворожі кораблі."
       components:
       - type: StationNameSetup
         mapNameTemplate: 'Infernal TSF{1}'

@@ -7,7 +7,7 @@
   id: Betelgeuse
   parent: BaseVessel
   name: Betelgeuse
-  description: Cramped salvage vessel that is ran on hopes and dreams, but includes one of the most powerful mining-grade shipguns in this sector.
+  description: "Тісне рятувальне судно, яке керується надіями та мріями, але містить одну з найпотужніших корабельних гармат гірничого класу в цьому секторі."
   price: 43500
   category: Small
   group: Scrap

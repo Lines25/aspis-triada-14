@@ -10,7 +10,7 @@
   id: Povest
   parent: BaseVessel
   name: PDM Povest
-  description: A medium sized library shuttle, some books included.
+  description: "Трансфер до бібліотеки середнього розміру, деякі книги включені."
   price: 49920
   category: Medium
   group: Shipyard

@@ -1,25 +1,25 @@
-book-text-tea-guide = "How 2 Make Tea 4 Dorks
+book-text-tea-guide = «Як заварити чай для чайників
 
-    Quick Explanation in 3 easy steps: 3 items needed, all available in the BarristaVend,
+    Коротке пояснення у 3 простих кроки: потрібно 3 предмети, усі є в BarristaVend,
 
-        - Tea Bag of choice
-        - Liquid Container
-        - Heat Plate
+        - чайний пакетик на вибір
+        - посудина для рідини
+        - нагрівальна плита
 
-    Step 1. Measurements.
+    Крок 1. Вимірювання.
 
-        Each 1u of tea powder is 5u of drink, and the powder is consumed upon drink creation.
+        Кожен 1u чайного порошку — це 5u напою, і порошок витрачається під час створення напою.
 
-        You can either pour 5u of it directly from the bag, or use a Tea Spoon to move 1u measurements.
+        Ви можете налити 5u прямо з пакетика або скористатися чайною ложкою для порцій по 1u.
 
-        Normal non-decaff coffee does not fall under this category and uses a different recipy.
+        Звичайна кава без кофеїну не належить до цієї категорії та має інший рецепт.
 
-    Step 2. Boil Water and add Powder
+    Крок 2. Закип'ятіть воду та додайте порошок
 
-        Put the water boiling for 20-30 seconds on the Heat Plate. Then, add appropriate ammount of Tea Powder, a chemical mixing sound being heard if done correctly.
+        Тримайте воду на нагрівальній плиті 20–30 секунд. Потім додайте потрібну кількість чайного порошку; якщо все зроблено правильно, почуєте звук хімічного змішування.
 
-        Alternatively powder and water can be put on the hot plate together for quicker tea.
+        Або ж порошок і воду можна покласти на плиту разом, щоб швидше отримати чай.
 
-    Step 3. Enjoy!
+    Крок 3. Насолоджуйтесь!
 
-        Your tea should be ready! If you put too much powder, and if the container is straight off the Heat Plate alongside has space, you can add water and tea will keep mixing."
+        Ваш чай має бути готовий! Якщо поклали занадто багато порошку і посудина щойно знята з плити та має місце, ви можете додати води, і чай продовжить змішуватися.»

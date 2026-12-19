@@ -1,5 +1,3 @@
-battery-examinable-verb-message = Examine EMP shielding
-battery-examine-emp = EMP shielding can handle [color=teal]{POWERJOULES($energy)}[/color] of energy absorption until full battery discharge
-battery-examine-emp-null = [color=cyan]EMP shielding can handle any amount of energy absorption, making battery immune to EMPs[/color]
-
-
+battery-examinable-verb-message = Оглянути ЕМІ-захист
+battery-examine-emp = ЕМІ-захист витримає [color=teal]{POWERJOULES($energy)}[/color] енергії поглинання до повного розряду батареї
+battery-examine-emp-null = [color=cyan]ЕМІ-захист витримає будь-яку кількість енергії поглинання, тож батарея несприйнятлива до ЕМІ[/color]

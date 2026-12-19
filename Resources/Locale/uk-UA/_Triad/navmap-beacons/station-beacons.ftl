@@ -1,0 +1,12 @@
+station-beacon-tdf-chief = CE
+station-beacon-tdf-lieutenant = Лейтенант
+station-beacon-tdf-patrol-lead = Квартири PTL
+station-beacon-overseer = Наглядач
+station-beacon-briefing = Брифінг
+station-beacon-locker-room = Роздягальня
+station-beacon-restaurant = Ресторан
+station-beacon-nuclear-reactor = Ядерний реактор
+station-beacon-receptionist = Рецепція
+station-beacon-vault-checkpoint = КПП сховища
+station-beacon-salvage-drone-bay = Ангар утилізаційних дронів
+station-beacon-freezer = Морозилка

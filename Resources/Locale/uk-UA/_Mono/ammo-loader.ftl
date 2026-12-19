@@ -1,23 +1,22 @@
 # Ammo Loader
-ammo-loader-flush-verb = Flush
-ammo-loader-eject-verb = Eject contents
-ammo-loader-insert-success = Ammunition inserted.
-ammo-loader-not-anchored = The loader must be anchored to flush!
-ammo-loader-empty = The loader is empty!
-ammo-loader-flushed = Ammo flushed!
-ammo-loader-no-artillery = No ship artillery linked to this loader.
-ammo-loader-transfer-failed = Failed to transfer ammunition to any linked ship artillery.
-ammo-loader-insert-fail = Loader is full.
+ammo-loader-flush-verb = Змити
+ammo-loader-eject-verb = Викинути вміст
+ammo-loader-insert-success = Боєприпаси вставлено.
+ammo-loader-not-anchored = Завантажувач треба закріпити, щоб змити!
+ammo-loader-empty = Завантажувач порожній!
+ammo-loader-flushed = Боєприпаси змито!
+ammo-loader-no-artillery = До цього завантажувача не під'єднано корабельної артилерії.
+ammo-loader-transfer-failed = Не вдалося передати боєприпаси до жодної під'єднаної корабельної артилерії.
+ammo-loader-insert-fail = Завантажувач повний.
 
 # Artillery Flush Verbs
-ammo-loader-flush-to-artillery-with-ammo-and-id = Flush to { $artillery } ({ $ammo }/{ $capacity }) [{ $id }]
-ammo-loader-flushed-to-artillery = Ammunition flushed to { $artillery }!
-ammo-loader-transfer-failed-to-artillery = Failed to transfer ammunition to { $artillery }!
+ammo-loader-flush-to-artillery-with-ammo-and-id = Змити до { $artillery } ({ $ammo }/{ $capacity }) [{ $id }]
+ammo-loader-flushed-to-artillery = Боєприпаси змито до { $artillery }!
+ammo-loader-transfer-failed-to-artillery = Не вдалося передати боєприпаси до { $artillery }!
 
 # Device Link Ports
-signal-port-name-ammo-loader-load = Load Ammo
-signal-port-description-ammo-loader-load = Transfers loaded ammunition to linked ship artillery.
+signal-port-name-ammo-loader-load = Завантажити боєприпаси
+signal-port-description-ammo-loader-load = Передає завантажені боєприпаси до під'єднаної корабельної артилерії.
 
-signal-port-name-space-artillery-load = Receive Ammo
-signal-port-description-space-artillery-load = Receives ammunition from a linked loader.
-
+signal-port-name-space-artillery-load = Отримати боєприпаси
+signal-port-description-space-artillery-load = Отримує боєприпаси від під'єднаного завантажувача.

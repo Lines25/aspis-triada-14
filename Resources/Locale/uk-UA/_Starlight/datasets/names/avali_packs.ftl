@@ -1,0 +1,14 @@
+names-avali-packs-dataset-1 = Зграя Авіатора
+names-avali-packs-dataset-2 = Зграя Дзьоба-екрана
+names-avali-packs-dataset-3 = Зграя Вартового корпусу
+names-avali-packs-dataset-4 = Зграя Залізного кігтя
+names-avali-packs-dataset-5 = Зграя Вартового люка
+names-avali-packs-dataset-6 = Зграя Спринтера
+names-avali-packs-dataset-7 = Зграя Плазмового кігтя
+names-avali-packs-dataset-8 = Зграя Залізного кігтя
+names-avali-packs-dataset-9 = Зграя Сталевого гнізда
+names-avali-packs-dataset-10 = Зграя Срібного пера
+names-avali-packs-dataset-11 = Зграя Шахтарського кігтя
+names-avali-packs-dataset-12 = Зграя Мисливця
+names-avali-packs-dataset-13 = Зграя Темного пера
+names-avali-packs-dataset-14 = Зграя Технічного гнізда

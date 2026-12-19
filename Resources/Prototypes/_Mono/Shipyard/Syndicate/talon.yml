@@ -2,7 +2,7 @@
   id: Talon
   parent: BaseVesselAntag
   name: Talon
-  description: A heavy syndicate interceptor, with 4 forward facing Fang autocannons and 2 sidemounted Adder scatter cannons
+  description: "Важкий синдикатний перехоплювач із 4 спрямованими вперед автоматичними гарматами Fang і 2 бічними гарматами розсіювання Adder"
   price: 45000
   category: Small
   group: Syndicate

@@ -1,2 +1,2 @@
-metabolizer-type-chimera = Chimera
-metabolizer-type-hydrakin = Hydrakin
+metabolizer-type-chimera = Химера
+metabolizer-type-hydrakin = Гідракін

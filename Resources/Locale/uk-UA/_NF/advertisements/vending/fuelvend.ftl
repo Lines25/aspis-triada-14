@@ -1,0 +1,20 @@
+advertisement-fuelvend-1 = ЗАПРАВТЕ КОРАБЕЛЬ РАКЕТНИМ ПАЛИВОМ!
+advertisement-fuelvend-2 = Поспішаєте? Візьміть палива!
+advertisement-fuelvend-3 = У нас тарифи, що ви не повірите, що вони законні!
+advertisement-fuelvend-4 = Перевіряли насоси останнім часом?
+advertisement-fuelvend-5 = Вирушаєте? Заправтеся!
+advertisement-fuelvend-6 = Заправтеся! Без вугілля з 2520 року.
+advertisement-fuelvend-7 = ГАЗ, ГАЗ, ГАЗ!
+advertisement-fuelvend-8 = Плазма? Уран? AME? Усе є.
+advertisement-fuelvend-9 = Потрібна енергія? Немає часу? Купіть палива!
+advertisement-fuelvend-10 = Місцеве виробництво? Ха. Візьміть палива.
+advertisement-fuelvend-11 = Ваш генератор працює? Краще йдіть та заправте його!
+advertisement-fuelvend-12 = Що таке антиматерія? Немає палива?
+
+goodbye-fuelvend-1 = Ще один незадоволений клієнт.
+goodbye-fuelvend-2 = Ви ще повернетеся.
+goodbye-fuelvend-3 = Ідіть, ви забираєте мій час.
+goodbye-fuelvend-4 = Нехай шлюз не вдарить вас на виході.
+goodbye-fuelvend-5 = Хай щастить там, бовдуре.
+goodbye-fuelvend-6 = Так, так, ідіть.
+goodbye-fuelvend-7 = Ти ще тут? Ого.

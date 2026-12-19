@@ -1,1 +1,1 @@
-reagent-grinder-component-storage-full-message = The grinder is full.
+reagent-grinder-component-storage-full-message = Млин повний.
