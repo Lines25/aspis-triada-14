@@ -6861,7 +6861,7 @@ Entries:
 - author: G-Spawn
   changes:
     - type: Add
-      message: Added LAPC, APC, and Shuttle Wall to RCD!
+      message: Added APC and Shuttle Wall to RCD!
     - type: Tweak
       message: >-
         Tweaked the RCD entity list for 'walls and flooring' to look cleaner and
