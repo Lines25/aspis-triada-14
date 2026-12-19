@@ -9,7 +9,7 @@ job-name-tdf-station-ai = TDF AI
 
 # Infrastructure
 job-name-plant-manager = Director of Infrastructure
-job-name-plant-technician = Sector Technician
+job-name-plant-technician = District Technician
 
 # TFA High Command
 job-name-tfa-high-command = High Command Official
