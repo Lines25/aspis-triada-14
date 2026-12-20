@@ -6914,3 +6914,14 @@ Entries:
   id: 2802
   time: '2026-12-19T16:54:22.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/953
+- author: Malfaltto
+  changes:
+    - type: Remove
+      message: >-
+        The restriction on carrying people who weigh more than you has been
+        removed. The time to lift has not changed.
+    - type: Fix
+      message: Entering space no longer drops the person you are carrying.
+  id: 2803
+  time: '2026-12-20T21:43:50.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/944
