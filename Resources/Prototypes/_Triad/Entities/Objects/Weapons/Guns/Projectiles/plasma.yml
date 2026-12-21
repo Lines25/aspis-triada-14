@@ -39,6 +39,8 @@
         Heat: 5
         Caustic: 5
         Structural: 35
+    soundHit:
+      collection: MeatLaserImpact
     color: "#fffff0"
     duration: 17
     armorPenetration: 0.65
