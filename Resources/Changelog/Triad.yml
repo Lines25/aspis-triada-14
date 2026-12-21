@@ -7011,3 +7011,28 @@ Entries:
   id: 2805
   time: '2026-12-21T17:57:26.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/757
+- author: Nox38
+  changes:
+    - type: Tweak
+      message: >-
+        Redid weapon grid shapes from the ground up. SMGs are 3x2 or 4x2, ARs
+        are 5x2, and BRs/DMRs are 6x2!
+    - type: Tweak
+      message: Modsuits now use the backpack's 7x4 grid by default.
+    - type: Tweak
+      message: Overseer's belt-modsuit now has a standard belt 8x2 inventory.
+    - type: Tweak
+      message: >-
+        Advanced tactical backpack now has a 10% speed penalty and a rebuilt
+        storage grid.
+    - type: Fix
+      message: Sawn off shotgun sprite no longer appears sideways.
+    - type: Tweak
+      message: Pistol magazines are now 1x1. extended mags are still 1x2.
+    - type: Tweak
+      message: >-
+        All bags are now 4x4 ginormous items which you can store in a military
+        stash or a deposit box.
+  id: 2806
+  time: '2026-12-21T21:56:51.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/885
