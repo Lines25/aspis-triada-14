@@ -16,6 +16,13 @@
     tags:
     - HideContextMenu
   - type: AnimationPlayer
+  # Moffstation - Start - More sparks
+  - type: ESSparkOnTrigger
+    sparkPrototype: EffectSparksWelding
+  - type: RepeatingTrigger
+    delay: 2
+  - type: TriggerOnSpawn
+  # Moffstation - End
 
 - type: entity
   parent: EffectRCDBase
@@ -104,6 +111,8 @@
     state: deconstruct6
   - type: TimedDespawn
     lifetime: 7.2
+  - type: RepeatingTrigger
+    delay: 3
 
 - type: entity
   parent: EffectRCDBase
@@ -114,3 +123,5 @@
     state: deconstruct8
   - type: TimedDespawn
     lifetime: 9.2
+  - type: RepeatingTrigger
+    delay: 3

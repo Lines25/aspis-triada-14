@@ -23,6 +23,7 @@ using Robust.Shared.GameObjects;
 using Robust.Shared.Map;
 using Robust.Shared.Map.Components;
 using Robust.Shared.Network;
+using Content.Shared._ES.Sparks;
 using Robust.Shared.Physics;
 using Robust.Shared.Physics.Collision.Shapes;
 using Robust.Shared.Physics.Dynamics;
@@ -61,6 +62,7 @@ public partial class RCDSystem : EntitySystem
     [Dependency] private SharedMapSystem _mapSystem = default!;
     [Dependency] private SharedTransformSystem _transform = default!;
     [Dependency] private TagSystem _tags = default!;
+    [Dependency] private ESSparksSystem _esSparks = default!; // ES
     [Dependency] private SharedHandsSystem _hands = default!; // Triad
 
     private readonly int _instantConstructionDelay = 0;
@@ -138,6 +140,7 @@ public partial class RCDSystem : EntitySystem
 
         // Set the current RCD prototype to the one supplied
         component.ProtoId = args.ProtoId;
+        _esSparks.DoSparks(uid, 1, user: args.Actor); // ES
         Dirty(uid, component);
     }
 
@@ -277,7 +280,9 @@ public partial class RCDSystem : EntitySystem
         // Try to start the do after
         // <Mono>
         var gridData = mapGridData.Value;
-        var effect = Spawn(effectPrototype, new EntityCoordinates(gridData.GridUid, Vector2.Zero));
+        // Triad - spawn directly on the target tile; spawning at the grid origin and moving it after made
+        // TriggerOnSpawn effects (RCD sparks) fire at the grid origin, several tiles away.
+        var effect = Spawn(effectPrototype, new EntityCoordinates(gridData.GridUid, gridData.Position + new Vector2(0.5f, 0.5f)));
         _transform.SetParent(effect, gridData.GridUid);
         _transform.SetLocalPositionNoLerp(effect, gridData.Position + new Vector2(0.5f, 0.5f));
         // </Mono>

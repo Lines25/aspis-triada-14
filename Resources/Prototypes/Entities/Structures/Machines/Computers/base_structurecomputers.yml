@@ -81,6 +81,11 @@
   - type: Wires
     boardName: wires-board-name-computer
     layoutId: Computer
+  # ES START
+  - type: ESSparkOnHit
+    prob: 0.25
+    count: 2
+  # ES END
   # Einstein Engines - Language begin
   - type: LanguageSpeaker
   - type: LanguageKnowledge

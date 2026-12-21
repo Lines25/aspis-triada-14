@@ -252,6 +252,10 @@ namespace Content.IntegrationTests.Tests
                 "TimedDespawnDetailed", // DeltaV
                 // makes an announcement on mapInit.
                 "AnnounceOnSpawn",
+                // ES start
+                "ESTimedDespawn",
+                "ESSparkOnTrigger",
+                // ES end
             };
 
             Assert.That(server.CfgMan.GetCVar(CVars.NetPVS), Is.False);
