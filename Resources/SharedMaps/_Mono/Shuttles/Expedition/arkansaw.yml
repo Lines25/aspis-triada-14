@@ -21745,8 +21745,6 @@ entities:
     - type: Transform
       pos: -3.5,11.5
       parent: 1
-    - type: Advertise
-      nextAdvertisementTime: 2352.998157
 - proto: VendingMachineCoffee
   entities:
   - uid: 3088
@@ -21754,8 +21752,6 @@ entities:
     - type: Transform
       pos: -2.5,11.5
       parent: 1
-    - type: Advertise
-      nextAdvertisementTime: 2525.9980569
 - proto: VendingMachineTankDispenserEVA
   entities:
   - uid: 3089

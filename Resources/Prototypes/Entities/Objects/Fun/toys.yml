@@ -41,6 +41,7 @@
   #    Cloth: 100
   - type: StaticPrice
     price: 5
+  - type: KeepOnShipSaveCleanup
   - type: Food
     requiresSpecialDigestion: true
     useSound:
@@ -71,7 +72,6 @@
     openToolQualityNeeded: Slicing
     closeToolQualityNeeded: Slicing # Should probably be stitching or something if that gets added
     name: secret-stash-plushie
-  - type: HLPersistOnShipSave # Triad, plushies will save
 
 - type: entity
   parent: BasePlushie
@@ -1050,6 +1050,7 @@
   - type: PhysicalComposition
     materialComposition:
       Plastic: 100
+  - type: KeepOnShipSaveCleanup
   - type: StaticPrice
     price: 25
   - type: Tag
@@ -1096,7 +1097,6 @@
       params:
         volume: -5
         maxDistance: 10
-  - type: HLPersistOnShipSave #Triad
 
 - type: entity
   parent: BasePlushie
@@ -1396,7 +1396,6 @@
     size: Normal
     sprite: Objects/Fun/toys.rsi
     heldPrefix: singularitytoy
-  - type: HLPersistOnShipSave #Triad
 
 - type: entity
   parent: BaseItem
@@ -1423,7 +1422,6 @@
       params:
         variation: 0.65
         volume: -10
-  - type: HLPersistOnShipSave #Triad
 
 - type: entity
   parent: BaseItem
@@ -1442,6 +1440,7 @@
     size: Normal
     sprite: Objects/Fun/toys.rsi
     heldPrefix: orb
+  - type: KeepOnShipSaveCleanup
   - type: TileFrictionModifier
     modifier: 0.001
 
@@ -1815,7 +1814,6 @@
       params:
         volume: -9
         maxDistance: 3
-  - type: HLPersistOnShipSave #Triad
 
 - type: entity
   parent: BasePlushie

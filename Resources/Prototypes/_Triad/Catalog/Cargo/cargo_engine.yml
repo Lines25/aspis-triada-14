@@ -1,0 +1,9 @@
+- type: cargoProduct
+  id: EngineTeslaCoilBulk
+  icon:
+    sprite: Structures/Power/Generation/Tesla/coil.rsi
+    state: coil
+  product: CrateEngineeringTeslaCoilBulk
+  cost: 10000
+  category: cargoproduct-category-name-engineering
+  group: market

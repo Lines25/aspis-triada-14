@@ -30,7 +30,7 @@
 #  minPlayers: 0
 #  stations:
 #    Ethereal:
-#      stationProto: StandardFrontierVessel
+#      stationProto: StandardTriadExpedVessel
 #      components:
 #        - type: StationNameSetup
 #          mapNameTemplate: 'Ethereal CIV{1}'

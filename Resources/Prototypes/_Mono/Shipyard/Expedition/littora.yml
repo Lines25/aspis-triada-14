@@ -10,7 +10,7 @@
   name: SKR Littora
   description: A medium-to-large sized expedition ship with salvage equipment.
   price: 76000
-  category: Large
+  category: Cruiser
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/Expedition/littora.yml
   guidebookPage: null
@@ -26,7 +26,7 @@
   minPlayers: 0
   stations:
     Littora:
-      stationProto: StandardFrontierExpeditionVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Littora EXP{1}'

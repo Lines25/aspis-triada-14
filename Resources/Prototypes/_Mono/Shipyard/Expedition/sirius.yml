@@ -10,7 +10,7 @@
   name: SKR Sirius
   description: An expedition ship outfitted with 4 57mms, 2 90mms, and a full chemistry setup.
   price: 80750
-  category: Medium
+  category: Frigate
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/Expedition/sirius.yml
   guidebookPage: null
@@ -27,7 +27,7 @@
   minPlayers: 0
   stations:
     Sirius:
-      stationProto: StandardFrontierExpeditionVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Sirius EXP{1}'

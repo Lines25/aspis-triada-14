@@ -9,7 +9,7 @@
   name: SKR Mudskipper
   description: A heavily modified Peregrine for combat usage. The inner bays have had the outermost layers collapsed for an additional layer of armor, the interior has been rearranged for a shield generator, and the weapon mounts now carry 4 Draupnir rotary cannons.
   price: 75000
-  category: Medium
+  category: Frigate
   group: Scrap
   shuttlePath: /SharedMaps/_Mono/Shuttles/Scrap/mudskipper.yml
   guidebookPage: Null
@@ -26,7 +26,7 @@
   minPlayers: 0
   stations:
     Mudskipper:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Mudskipper SRP{1}'

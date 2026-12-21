@@ -101,6 +101,9 @@
   id: IgnoreThrusterDamage
 
 - type: Tag
+  id: RechargerBlacklist
+
+- type: Tag
   id: Grille
 
 # Emotes

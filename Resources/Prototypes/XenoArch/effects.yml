@@ -14,8 +14,7 @@
       weight: 4.0
     - id: XenoArtifactSpeedUp
       weight: 4.0
-    # Triad: removed, no mind on a non-mob entity. ShipSaveYamlSanitizer strips Mind/MindContainer but not
-    # GhostRole/GhostTakeoverAvailable, so a sentient artifact disagrees with itself across a ship save.
+    # Triad - Removed, bad with ship saves
     #- id: XenoArtifactGhost
     #  weight: 2.0
     - id: XenoArtifactEffectBadFeeling
@@ -88,14 +87,12 @@
       weight: 2.0
     - id: XenoArtifactEmp
       weight: 2.0
-    # Triad: removed. Forced polymorph of every humanoid in range with no timer, only crit or death
-    # reverts it. Not a puzzle hazard, a griefing tool.
-    #- id: XenoArtifactPolyMonkey
-    #  weight: 2.0
-    #- id: XenoArtifactPolyLuminous
-    #  weight: 2.0
-    #- id: XenoArtifactPolyLizard
-    #  weight: 2.0
+    - id: XenoArtifactPolyMonkey
+      weight: 2.0
+    - id: XenoArtifactPolyLuminous
+      weight: 2.0
+    - id: XenoArtifactPolyLizard
+      weight: 2.0
     - id: XenoArtifactRadioactiveStrong
       weight: 3.0
     - id: XenoArtifactMaterialSpawnGlass
@@ -553,23 +550,18 @@
   components:
   - type: XenoArtifactNode
     danger: 2 # Triad
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:GroupSelector
-        rolls: !type:RangeNumberSelector
-          range: 1, 4
+  - type: XAESpawnEntityTable
+    table: !type:GroupSelector
+      rolls: !type:RangeNumberSelector
+        range: 1, 4
+      children:
+      - !type:NestedSelector
+        tableId: GenericTrashItems
+        weight: 35
+      - !type:AllSelector
+        weight: 1
         children:
-        - !type:NestedSelector
-          tableId: GenericTrashItems
-          weight: 35
-        - !type:AllSelector
-          weight: 1
-          children:
-          - id: ToySpawner
+        - id: ToySpawner
 
 - type: entity
   id: XenoArtifactEffectLightFlicker
@@ -589,18 +581,13 @@
   components:
   - type: XenoArtifactNode
     danger: 4 # Triad
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:AllSelector
-        children:
-        - id: FoodBanana
-          rolls: !type:ConstantNumberSelector
-            value: 6
-          prob: 0.5
+  - type: XAESpawnEntityTable
+    table: !type:AllSelector
+      children:
+      - id: FoodBanana
+        rolls: !type:ConstantNumberSelector
+          value: 6
+        prob: 0.5
   - type: XAECreatePuddle
     chemAmount:
       min: 1
@@ -619,15 +606,10 @@
   components:
   - type: XenoArtifactNode
     danger: 2 # Triad
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:AllSelector
-        children:
-        - id: RandomFloraTree
+  - type: XAESpawnEntityTable
+    table: !type:AllSelector
+      children:
+      - id: RandomFloraTree
 
 - type: entity
   id: XenoArtifactChemicalPuddle
@@ -735,21 +717,16 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 1
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      # Triad: spawn from the instrument table directly (#586). RandomInstruments is a
-      # mapping marker with anchored: true; when a prior effect has knocked the artifact
-      # off-grid (eating the tile under it), the marker's anchor-on-spawn errors against
-      # the grid it is no longer on.
-      # table: !type:AllSelector
-      #   children:
-      #   - id: RandomInstruments
-      table: !type:NestedSelector
-        tableId: RandomInstrumentTable
+  - type: XAESpawnEntityTable
+    # Triad: spawn from the instrument table directly (#586). RandomInstruments is a
+    # mapping marker with anchored: true; when a prior effect has knocked the artifact
+    # off-grid (eating the tile under it), the marker's anchor-on-spawn errors against
+    # the grid it is no longer on.
+    # table: !type:AllSelector
+    #   children:
+    #   - id: RandomInstruments
+    table: !type:NestedSelector
+      tableId: RandomInstrumentTable
 
 - type: entity
   id: XenoArtifactMonkeySpawn
@@ -763,18 +740,13 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 2
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:GroupSelector
-        children:
-        - id: MobMonkey
-          weight: 95.0
-        - id: MobGorilla
-          weight: 5.0
+  - type: XAESpawnEntityTable
+    table: !type:GroupSelector
+      children:
+      - id: MobMonkey
+        weight: 95.0
+      - id: MobGorilla
+        weight: 5.0
 
 - type: entity
   id: XenoArtifactRadioactive
@@ -874,30 +846,25 @@
   components:
   - type: XenoArtifactNode
     danger: 1 # Triad
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:AllSelector
-        children:
-        - id: SilverOre1
-          rolls: !type:ConstantNumberSelector
-            value: 6
-          prob: 0.3
-        - id: PlasmaOre1
-          rolls: !type:ConstantNumberSelector
-            value: 6
-          prob: 0.3
-        - id: GoldOre1
-          rolls: !type:ConstantNumberSelector
-            value: 6
-          prob: 0.3
-        - id: UraniumOre1
-          rolls: !type:ConstantNumberSelector
-            value: 6
-          prob: 0.3
+  - type: XAESpawnEntityTable
+    table: !type:AllSelector
+      children:
+      - id: SilverOre1
+        rolls: !type:ConstantNumberSelector
+          value: 6
+        prob: 0.3
+      - id: PlasmaOre1
+        rolls: !type:ConstantNumberSelector
+          value: 6
+        prob: 0.3
+      - id: GoldOre1
+        rolls: !type:ConstantNumberSelector
+          value: 6
+        prob: 0.3
+      - id: UraniumOre1
+        rolls: !type:ConstantNumberSelector
+          value: 6
+        prob: 0.3
 
 - type: entity
   id: XenoArtifactRareMaterialSpawnSilver
@@ -911,18 +878,13 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 2
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:AllSelector
-        children:
-        - id: SilverOre1
-          rolls: !type:ConstantNumberSelector
-            value: 6
-          prob: 0.3
+  - type: XAESpawnEntityTable
+    table: !type:AllSelector
+      children:
+      - id: SilverOre1
+        rolls: !type:ConstantNumberSelector
+          value: 6
+        prob: 0.3
 
 - type: entity
   id: XenoArtifactRareMaterialSpawnPlasma
@@ -936,18 +898,13 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 2
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:AllSelector
-        children:
-        - id: PlasmaOre1
-          rolls: !type:ConstantNumberSelector
-            value: 6
-          prob: 0.3
+  - type: XAESpawnEntityTable
+    table: !type:AllSelector
+      children:
+      - id: PlasmaOre1
+        rolls: !type:ConstantNumberSelector
+          value: 6
+        prob: 0.3
 
 - type: entity
   id: XenoArtifactRareMaterialSpawnGold
@@ -961,18 +918,13 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 1
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:AllSelector
-        children:
-        - id: GoldOre1
-          rolls: !type:ConstantNumberSelector
-            value: 6
-          prob: 0.3
+  - type: XAESpawnEntityTable
+    table: !type:AllSelector
+      children:
+      - id: GoldOre1
+        rolls: !type:ConstantNumberSelector
+          value: 6
+        prob: 0.3
 
 - type: entity
   id: XenoArtifactRareMaterialSpawnUranium
@@ -986,18 +938,13 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 2
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:AllSelector
-        children:
-        - id: UraniumOre1
-          rolls: !type:ConstantNumberSelector
-            value: 3
-          prob: 0.3
+  - type: XAESpawnEntityTable
+    table: !type:AllSelector
+      children:
+      - id: UraniumOre1
+        rolls: !type:ConstantNumberSelector
+          value: 3
+        prob: 0.3
 
 - type: entity
   id: XenoArtifactAngryCarpSpawn
@@ -1011,18 +958,13 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 2
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:GroupSelector
-        children:
-        - id: MobCarpMagic
-          weight: 1.0
-        - id: MobCarpHolo
-          weight: 1.0
+  - type: XAESpawnEntityTable
+    table: !type:GroupSelector
+      children:
+      - id: MobCarpMagic
+        weight: 1.0
+      - id: MobCarpHolo
+        weight: 1.0
 
 - type: entity
   id: XenoArtifactFaunaSpawn
@@ -1036,45 +978,40 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 3
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:GroupSelector
-        children:
-        # Triad: this table used to open with the whole hostile roster, so "friendly fauna" at
-        # danger 2 could deal you a space bear, a xeno ravager or an angry bee. That is what the
-        # hostile table at danger 4 is for; the severity curve cannot rate a node whose outcome
-        # ranges from a kitten to a ravager. Removed: MobAdultSlimesYellowAngry, MobAngryBee,
-        # MobBearSpace, MobXenoRavager, MobTick, MobSpiderSpace, MobPurpleSnake, MobKangarooSpace.
-        - id: MobMouse
-        - id: MobPig
-        - id: MobParrot
-        - id: MobKangaroo
-        - id: MobFox
-        - id: MobPenguin
-          amount: !type:RangeNumberSelector
-            range: 1, 2
-        - id: MobMothroach
-          amount: !type:RangeNumberSelector
-            range: 1, 2
-        - id: MobCorgiPuppy
-          amount: !type:RangeNumberSelector
-            range: 1, 2
-        - id: MobCatKitten
-          amount: !type:RangeNumberSelector
-            range: 1, 2
-        - id: MobCat
-          amount: !type:RangeNumberSelector
-            range: 1, 2
-        - id: MobBee
-          amount: !type:RangeNumberSelector
-            range: 2, 5
-        - id: MobGoat
-          amount: !type:RangeNumberSelector
-            range: 1, 3
+  - type: XAESpawnEntityTable
+    table: !type:GroupSelector
+      children:
+      # Triad: this table used to open with the whole hostile roster, so "friendly fauna" at
+      # danger 2 could deal you a space bear, a xeno ravager or an angry bee. That is what the
+      # hostile table at danger 4 is for; the severity curve cannot rate a node whose outcome
+      # ranges from a kitten to a ravager. Removed: MobAdultSlimesYellowAngry, MobAngryBee,
+      # MobBearSpace, MobXenoRavager, MobTick, MobSpiderSpace, MobPurpleSnake, MobKangarooSpace.
+      - id: MobMouse
+      - id: MobPig
+      - id: MobParrot
+      - id: MobKangaroo
+      - id: MobFox
+      - id: MobPenguin
+        amount: !type:RangeNumberSelector
+          range: 1, 2
+      - id: MobMothroach
+        amount: !type:RangeNumberSelector
+          range: 1, 2
+      - id: MobCorgiPuppy
+        amount: !type:RangeNumberSelector
+          range: 1, 2
+      - id: MobCatKitten
+        amount: !type:RangeNumberSelector
+          range: 1, 2
+      - id: MobCat
+        amount: !type:RangeNumberSelector
+          range: 1, 2
+      - id: MobBee
+        amount: !type:RangeNumberSelector
+          range: 2, 5
+      - id: MobGoat
+        amount: !type:RangeNumberSelector
+          range: 1, 3
         # - id: MobMonkeySyndicateAgent #so lucky # Frontier
         #   prob: 0.03 # Frontier
 
@@ -1090,24 +1027,19 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 1
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:GroupSelector
-        rolls: !type:RangeNumberSelector
-          range: 2, 4
-        children:
-        - id: SpaceCash10
-          weight: 0.75
-        - id: SpaceCash100
-          weight: 0.5
-        - id: SpaceCash500
-          weight: 0.25
-        - id: SpaceCash1000
-          weight: 0.1
+  - type: XAESpawnEntityTable
+    table: !type:GroupSelector
+      rolls: !type:RangeNumberSelector
+        range: 2, 4
+      children:
+      - id: SpaceCash10
+        weight: 0.75
+      - id: SpaceCash100
+        weight: 0.5
+      - id: SpaceCash500
+        weight: 0.25
+      - id: SpaceCash1000
+        weight: 0.1
 
 - type: entity
   id: XenoArtifactShatterWindows
@@ -1219,15 +1151,11 @@
   components:
   - type: XenoArtifactNode
     danger: 5 # Triad
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:AllSelector
-        children:
-        - id: RandomAnomalySpawner
+  - type: XAESpawnEntityTable
+    offset: 0
+    table: !type:AllSelector
+      children:
+      - id: RandomAnomalySpawner
 
 - type: entity
   id: XenoArtifactIgnite
@@ -1323,15 +1251,10 @@
   components:
   - type: XenoArtifactNode
     danger: 1 # Triad
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:GroupSelector
-        children:
-        - id: SheetGlass
+  - type: XAESpawnEntityTable
+    table: !type:GroupSelector
+      children:
+      - id: SheetGlass
 
 - type: entity
   id: XenoArtifactMaterialSpawnSteel
@@ -1341,15 +1264,10 @@
   components:
   - type: XenoArtifactNode
     danger: 1 # Triad
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:GroupSelector
-        children:
-        - id: SheetSteel
+  - type: XAESpawnEntityTable
+    table: !type:GroupSelector
+      children:
+      - id: SheetSteel
 
 - type: entity
   id: XenoArtifactMaterialSpawnPlastic
@@ -1359,15 +1277,10 @@
   components:
   - type: XenoArtifactNode
     danger: 1 # Triad
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:GroupSelector
-        children:
-        - id: SheetPlastic
+  - type: XAESpawnEntityTable
+    table: !type:GroupSelector
+      children:
+      - id: SheetPlastic
 
 - type: entity
   id: XenoArtifactPortal
@@ -1391,15 +1304,10 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 1
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:AllSelector
-        children:
-        - id: RandomArtifactSpawner
+  - type: XAESpawnEntityTable
+    table: !type:AllSelector
+      children:
+      - id: RandomArtifactSpawner
 
 - type: entity
   id: XenoArtifactShuffle
@@ -1442,15 +1350,10 @@
   components:
   - type: XenoArtifactNode
     danger: 5 # Triad
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:AllSelector
-        children:
-        - id: Singularity
+  - type: XAESpawnEntityTable
+    table: !type:AllSelector
+      children:
+      - id: Singularity
 
 - type: entity
   id: XenoArtifactSingularity
@@ -1460,15 +1363,10 @@
   components:
   - type: XenoArtifactNode
     danger: 5 # Triad
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:AllSelector
-        children:
-        - id: TeslaEnergyBall
+  - type: XAESpawnEntityTable
+    table: !type:AllSelector
+      children:
+      - id: TeslaEnergyBall
 
 - type: entity
   id: XenoArtifactExplosionScary
@@ -1618,19 +1516,14 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 3
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:GroupSelector
-        children:
-        - id: MobAdultSlimesYellowAngry
-        - id: MobAngryBee
-        - id: MobBearSpace
-        - id: MobXenoRavager
-        - id: MobTick
-        - id: MobSpiderSpace
-        - id: MobPurpleSnake
-        - id: MobKangarooSpace
+  - type: XAESpawnEntityTable
+    table: !type:GroupSelector
+      children:
+      - id: MobAdultSlimesYellowAngry
+      - id: MobAngryBee
+      - id: MobBearSpace
+      - id: MobXenoRavager
+      - id: MobTick
+      - id: MobSpiderSpace
+      - id: MobPurpleSnake
+      - id: MobKangarooSpace

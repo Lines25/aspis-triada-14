@@ -12,7 +12,7 @@
   name: PDM Davay
   description: A medium sized armored science shuttle. What once was a strong combat vessel has now been refitted for recovering lost technologies.
   price: 55320
-  category: Medium
+  category: Frigate
   group: Shipyard
   shuttlePath: /SharedMaps/_Triad/Shuttles/davay.yml
   #guidebookPage: null
@@ -28,7 +28,7 @@
   minPlayers: 0
   stations:
     Davay:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Davay CIV{1}'

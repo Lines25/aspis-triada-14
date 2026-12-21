@@ -1,0 +1,38 @@
+<Document>
+	# Impound Lot
+
+	<Box Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+		<ColorBox OutlineColor="#a4885c" OutlineThickness="3" Margin="12" VerticalAlignment="Center">
+			<Box HorizontalAlignment="Center" VerticalAlignment="Center" Margin="4">
+				<GuideEntityEmbed Entity="ComputerShipyard" Caption=""/>
+			</Box>
+		</ColorBox>
+	</Box>
+
+	A ship impounded by the authorities sit in this lot until you reclaim it or give it up.
+    Each impounded ship of yours shows as its own card above your berth list on the [textlink="Drydock" link="Drydock"] tab.
+
+	[color=#897236][mono]──── [color=#ffdd33][bold]HOW SHIPS GET HERE[/bold][/color] ──────────────────────────────[/mono][/color]
+
+	- A ship still out when the round ends is impounded for [color=#a4885c][bold]50%[/bold][/color] of its appraisal.
+	- An admin can impound any ship mid-round, at a set fee.
+
+	[color=#897236][mono]──── [color=lime][bold]RECLAIMING[/bold][/color] ─────────────────────────────────────────[/mono][/color]
+
+	Pick a berth from the card and press [color=lime]Reclaim[/color].
+    The fee is paid and the ship is seated into that berth. If the reclaim cannot go through, the payment is refunded.
+
+	[color=#897236][mono]──── [color=#cc3333][bold]ABANDONING[/bold][/color] ─────────────────────────────────────────[/mono][/color]
+
+	[color=red][bold]▲ Warning:[/bold][/color] Abandon relinquishes the ship instead of paying the fee. You are paid nothing for it, and it does not return to a berth. This cannot be undone.
+
+	[color=#897236][mono]──── [color=#ffa500][bold]LOCKED[/bold][/color] ──────────────────────────────────────────[/mono][/color]
+
+	A card marked [color=#ffa500][bold]LOCKED[/bold][/color] prevents reclaiming or abandoning. An admin is holding that ship pending a decision. Ahelp to ask about it.
+
+	[color=#897236][mono]──── [color=#aa88cc][bold]SIDENOTES[/bold][/color] ───────────────────────────────────────[/mono][/color]
+
+	- Ships in the impound lot do not expire. An unreclaimed ship keeps its card indefinitely.
+	- An impounded ship does not take up a berth slot.
+
+</Document>

@@ -8,7 +8,7 @@
   name: AVM Martyr
   description: A compact heavy hitting brawler, The AVM Martyr is a medium-class, FTL capable combat vessel designed for close quarter engagements. Lightly armored, and sporting heavy firepower, it's the first choice from the Argent Vessel Matrix for upstart drone hunters. Comes outfitted with 2 220mm cannons, and 2 90mm autocannons.
   price: 110000
-  category: Medium
+  category: Frigate
   group: Military
   shuttlePath: /SharedMaps/_Triad/Shuttles/MIL/martyr.yml
   guidebookPage: Null

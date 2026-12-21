@@ -1,12 +1,6 @@
 - type: entity
   id: BaseXenoArtifact
-  # Triad: removed the BaseMob parent. Its stated reason was "can technically get inhabited" and the
-  # Ghost effect was the only inhabitant; nothing on a ship should attach a mind to a non-mob entity
-  # because the ship-save pipeline strips Mind/MindContainer but not GhostRole, so the halves disagree
-  # across a save. The load-bearing pieces BaseMob provided are re-declared below.
-  # parent: BaseMob # we use this since it can technically get inhabited
   name: artifact
-  # description: A strange artifact from time unknown. Looks like a good time. # Frontier
   description: A strange artifact of unknown origin. Its shape is bizarre and alien. # Frontier
   abstract: true
   noSpawn: true
@@ -27,7 +21,6 @@
   - type: GuideHelp
     guides:
     - Xenoarchaeology
-  # Triad: what BaseMob used to supply. Clickable and DoAfter back tool-use and consume triggers;
   # RequireProjectileTarget off so an untargeted shot still counts as an attack on the artifact.
   - type: Clickable
   - type: DoAfter
@@ -66,3 +59,5 @@
       Flammable: [Touch]
       Extinguish: [Touch]
       Acidic: [Touch]
+  - type: SafetyDepositBoxBlacklist # Triad
+    printOut: PaperTfaDepositBoxNoticeArtifacts

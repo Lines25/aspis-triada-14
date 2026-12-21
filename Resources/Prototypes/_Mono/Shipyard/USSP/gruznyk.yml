@@ -6,7 +6,7 @@
   name: PPU Gruznyk
   description: A cramped USSP cargo shuttle, used for transporting legal or illicit goods. Comes with light arnament and armor, aswell as an FTL. Recommended crew size is 1-3 people. Produced by People's Production Union.
   price: 64200
-  category: Medium
+  category: Frigate
   group: BlackMarket
   access: Mercenary
   shuttlePath: /SharedMaps/_Mono/Shuttles/USSP/gruznyk.yml
@@ -24,7 +24,7 @@
   minPlayers: 0
   stations:
     Gruznyk:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Gruznyk MIL{1}'

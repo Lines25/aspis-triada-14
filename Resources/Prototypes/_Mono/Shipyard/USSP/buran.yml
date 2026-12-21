@@ -6,13 +6,13 @@
   name: VEF Buran
   description: USSP capital-sized frigate with tremendous broadside firepower and thick armor. Glory to commissariat.
   price: 320000
-  category: Large
+  category: Capital
   group: BlackMarket
   access: Mercenary
   shuttlePath: /SharedMaps/_Mono/Shuttles/USSP/buran.yml
   guidebookPage: Null
   class:
-  - Frigate
+  - Combat
   engine:
   - AME
 
@@ -23,7 +23,7 @@
   minPlayers: 0
   stations:
     Buran:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       gridComponents:
       - type: VesselInfo
         description: "Outdated, yet still reliable."

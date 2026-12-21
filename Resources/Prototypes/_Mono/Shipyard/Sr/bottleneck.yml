@@ -31,7 +31,7 @@
   # minPlayers: 0
   # stations:
     # Bottleneck:
-      # stationProto: StandardFrontierVessel
+      # stationProto: StandardTriadExpedVessel
       # components:
         # - type: StationNameSetup
           # mapNameTemplate: 'Bottleneck CO{1}'

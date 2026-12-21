@@ -9,7 +9,7 @@
   description: A relic of the UCA fleet, updated for the modern age to serve as a Mech Carrier for the TDF. The Phalanx will arrive at a point, and ensure the point remains within TDF control.
   price: 405000
   purchasable: false # voucher only
-  category: Large
+  category: Capital
   group: Security
   access: Security # Shouldn't be buyable with sec voucher.
   mapchecker_group_override: Security

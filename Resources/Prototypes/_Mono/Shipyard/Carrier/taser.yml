@@ -12,7 +12,7 @@
   name: Taser
   description: Micro-fighter equipped with EMP Launcher. Drone server included.
   price: 12500
-  category: Small
+  category: Cutter
   group: Custom
   access: Brig
   mapchecker_group_override: Security
@@ -30,7 +30,7 @@
   minPlayers: 0
   stations:
     Taser:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'Taser SEC{1}'

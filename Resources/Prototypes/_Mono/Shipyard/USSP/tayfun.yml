@@ -6,7 +6,7 @@
   name: NCS Tayfun
   description: An armored gunship with 4 90mms, 2 30mms, and 2 VESPERA missile pods.
   price: 74200
-  category: Medium
+  category: Frigate
   group: BlackMarket
   access: Mercenary
   shuttlePath: /SharedMaps/_Mono/Shuttles/USSP/tayfun.yml
@@ -14,7 +14,7 @@
   class:
   - Pursuit
   - Patrol
-  - Corvette
+  - Combat
   engine:
   - AME
 
@@ -25,7 +25,7 @@
   minPlayers: 0
   stations:
     Tayfun:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Tayfun MIL{1}'

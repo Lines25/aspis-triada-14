@@ -11,7 +11,7 @@
   name: DRD Erudite
   description: A high-tech research platform by DRD. Originally designed as a Shipmind vessel, each Erudite includes an AI core, the experimental CTLA-160 Bluespace FTL drive, and a lightly over-taxed Z-Pinch reactor.
   price: 94000
-  category: Small
+  category: Frigate
   group: Shipyard
   shuttlePath: /SharedMaps/_Triad/Shuttles/CIV/erudite.yml
   #guidebookPage: ShipyardErudite
@@ -27,7 +27,7 @@
   minPlayers: 0
   stations:
     Erudite:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'Erudite SCI{1}'

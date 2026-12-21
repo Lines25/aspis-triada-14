@@ -6,7 +6,7 @@
   name: GS QJ-340 Support Fighter
   description: A frontloaded fighter with 2 L1 Phalanxes, a Vanyk Missile pod and a Rubicon EMP launcher.
   price: 33600 #Rounded up to 28K, with a 20% tax
-  category: Small
+  category: Cutter
   group: Custom
   mapchecker_group_override: Shipyard  # Treat this as a Shipyard vessel for mapchecker purposes
   shuttlePath: /SharedMaps/_Mono/Shuttles/Carrier/qj340.yml
@@ -24,7 +24,7 @@
   minPlayers: 0
   stations:
     QJ340:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'QJ-340 TSF{1}'

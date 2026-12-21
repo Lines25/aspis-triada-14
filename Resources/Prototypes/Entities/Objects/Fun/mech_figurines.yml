@@ -12,12 +12,13 @@
   - type: PhysicalComposition
     materialComposition:
       Plastic: 100
+  - type: KeepOnShipSaveCleanup
   - type: StaticPrice
     price: 75
   - type: Tag
     tags:
     - Figurine
-    
+
 #Ripley APLU
 - type: entity
   parent: BaseFigurineMech

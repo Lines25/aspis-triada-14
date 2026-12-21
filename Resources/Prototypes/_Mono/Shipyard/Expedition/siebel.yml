@@ -8,7 +8,7 @@
   name: MI Siebel
   description: The Siebel is a militia owned and designed ship, designed with Chimera combat in mind, however; many use it for expeditionary exploration and combat.
   price: 175000 #
-  category: Medium
+  category: Cruiser
   group: Military
   shuttlePath: /SharedMaps/_Mono/Shuttles/Expedition/siebel.yml
   guidebookPage: null
@@ -25,7 +25,7 @@
   minPlayers: 0
   stations:
     Siebel:
-      stationProto: StandardFrontierExpeditionVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Siebel MIL{1}'

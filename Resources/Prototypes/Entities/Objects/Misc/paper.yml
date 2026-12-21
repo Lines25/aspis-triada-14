@@ -19,6 +19,7 @@
   - type: ActivatableUI
     key: enum.PaperUiKey.Key
     requiresComplex: false
+  - type: KeepOnShipSaveCleanup
   - type: UserInterface
     interfaces:
       enum.PaperUiKey.Key:
@@ -362,6 +363,7 @@
     sprite: Objects/Misc/bureaucracy.rsi
     size: Small
     shape: null
+  - type: KeepOnShipSaveCleanup
   - type: Storage
     maxItemSize: Small
     grid:

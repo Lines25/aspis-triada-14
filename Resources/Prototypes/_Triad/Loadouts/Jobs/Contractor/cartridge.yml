@@ -1,0 +1,9 @@
+- type: loadout
+  id: ContractorShuttleStatisticsCartridge
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 0
+  storage:
+    back:
+    - ShuttleStatisticsCartridge

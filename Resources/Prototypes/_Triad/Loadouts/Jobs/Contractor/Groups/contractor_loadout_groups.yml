@@ -1124,6 +1124,7 @@
   - ContractorMedTekCartridge
   - ContractorNetProbeCartridge
   - ContractorLogProbeCartridge
+  - ContractorShuttleStatisticsCartridge
 
 - type: loadoutGroup
   id: ContractorImplanter

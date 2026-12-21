@@ -89,3 +89,15 @@
     - state: supply_lathe
   - type: StaticPrice
     price: 800
+
+- type: entity
+  parent: BaseNFFlatpack
+  id: ComputerShipyardCarrierFlatpack
+  name: carrier console flatpack
+  description: A flatpack used for constructing a carrier console.
+  components:
+  - type: Flatpack
+    entity: ComputerShipyardCarrier
+  - type: Sprite
+    layers:
+    - state: engineering_lathe

@@ -29,6 +29,7 @@
       stamp: # Frontier
         length: 1.0 # Frontier: 1 second between stampings, avoid spam for reapplied stamps
     delay: 1.5
+  - type: KeepOnShipSaveCleanup
   - type: Stamp # Frontier
     stampedColor: "#333333" # Frontier
     stampState: "paper_stamp-nf-signature" # Frontier

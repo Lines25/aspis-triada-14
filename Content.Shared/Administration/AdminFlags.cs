@@ -130,6 +130,11 @@ namespace Content.Shared.Administration
         Whitelist = 1 << 25,
 
         /// <summary>
+        ///     Triad - The ability to access higher-level drydock admin permissions, such as deleting ship records.
+        /// </summary>
+        DrydockAdmin = 1 << 26,
+
+        /// <summary>
         ///     Dangerous host permissions like scsi.
         /// </summary>
         Host = 1u << 31,

@@ -10,7 +10,7 @@
   name: SKR Sakuratsu
   description: A xenoarcheology ship with a dedicated, reinforced chamber. Contains mining equipment too.
   price: 58250
-  category: Medium
+  category: Frigate
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/sakuratsu.yml
   guidebookPage: null
@@ -27,7 +27,7 @@
   minPlayers: 0
   stations:
     Sakuratsu:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Sakuratsu CIV{1}'

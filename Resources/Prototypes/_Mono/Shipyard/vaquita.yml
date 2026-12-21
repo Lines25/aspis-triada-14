@@ -10,7 +10,7 @@
   name: DIS Vaquita
   description: A small craft equipped with all the necessary gear for optimal lone salvaging. Including camera mounted mining pulsers and a large thrusters for those quick getaways. "Mine from the cockpit without lifting a finger !" or at least, that's how the DIS advertises it.
   price: 37900
-  category: Small
+  category: Corvette
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/vaquita.yml
   guidebookPage: Null
@@ -26,7 +26,7 @@
   minPlayers: 0
   stations:
     Vaquita:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Vaquita CIV{1}'

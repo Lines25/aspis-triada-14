@@ -172,7 +172,7 @@
                     HorizontalExpand="True"
                     Margin="0 0 4 0" />
 
-                <TextureRect StyleClasses="NTLogoDark"
+                <TextureRect StyleClasses="AdvancedEngineeringEnterprisesLogo"
                     Stretch="KeepAspectCentered"
                     VerticalAlignment="Center"
                     HorizontalAlignment="Right"

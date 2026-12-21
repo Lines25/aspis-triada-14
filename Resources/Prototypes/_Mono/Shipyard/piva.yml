@@ -10,7 +10,7 @@
   name: PB Piva
   description: A small yet agile cargo shuttle, sporting a sideway shutter in order to facilitate the exchange of cargo in space without docking.
   price: 18500 # its got no ftl, barely any cargo space, its THE cheapest cargo ship you can buy.
-  category: Small
+  category: Cutter
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/piva.yml
   guidebookPage: Null
@@ -26,7 +26,7 @@
   minPlayers: 0
   stations:
     Piva:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Piva CIV{1}'

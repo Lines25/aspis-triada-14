@@ -7,7 +7,7 @@
   name: DIRE Behir
   description: What was once, an abandoned cargo shuttle, crashed and left for nothing, now the Serpentine beast that flies before you.
   price: 112000
-  category: Medium
+  category: Cruiser
   group: Shipyard
   shuttlePath: /SharedMaps/_Triad/Shuttles/EXP/behir.yml
   guidebookPage: ShipyardBehir
@@ -24,7 +24,7 @@
   minPlayers: 0
   stations:
     Behir:
-      stationProto: StandardFrontierExpeditionVessel
+      stationProto: StandardTriadExpedVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'Behir EXP{1}'

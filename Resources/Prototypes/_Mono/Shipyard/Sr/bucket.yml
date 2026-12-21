@@ -4,7 +4,7 @@
   name: Bucket
   description: The janitorial wing of the combined service ship.
   price: 18000
-  category: Micro
+  category: Cutter
   group: Sr
   access: Janitor
   shuttlePath: /SharedMaps/_Mono/Shuttles/bucket.yml
@@ -21,7 +21,7 @@
   minPlayers: 0
   stations:
     Bucket:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Bucket SRV{1}'

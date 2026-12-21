@@ -5,7 +5,7 @@
   description: A thin, pointed ram made to fit the connection port of the Ledokol.
   price: 45000
   purchasable: false # voucher only
-  category: Large
+  category: Frigate
   group: Custom
   access: USSP
   shuttlePath: /SharedMaps/_Mono/Shuttles/USSP/Ledokol/Attatchments/kopye.yml
@@ -18,7 +18,7 @@
   minPlayers: 0
   stations:
     Kopye:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Kopye MIL Ram{1}'

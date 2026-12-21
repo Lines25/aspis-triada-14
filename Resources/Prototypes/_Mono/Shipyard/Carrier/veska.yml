@@ -6,7 +6,7 @@
   name: RG Veska
   description: A modified Ample that tears out the mining equipment and installs a light autocannon.
   price: 6500
-  category: Micro
+  category: Cutter
   group: Custom
   mapchecker_group_override: BlackMarket  # Treat this as a BlackMarket vessel for mapchecker purposes
   shuttlePath: /SharedMaps/_Mono/Shuttles/Carrier/veska.yml
@@ -24,7 +24,7 @@
   minPlayers: 0
   stations:
     Veska:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'Veska MIL{1}'

@@ -54,6 +54,11 @@
     #   openOnActivation: true # Frontier
     #   guides: # Frontier
     #   - Defusal # Frontier
+    - type: DrydockTaxed # Triad
+      flatFee: 100000
+      minimumThreshold: 1
+      taxId: HardBomb
+      taxType: Explosive
 
 - type: entity
   parent: BaseHardBomb
@@ -96,6 +101,11 @@
       canCreateVacuum: false
     - type: Defusable
       disposable: false
+    - type: DrydockTaxed # Triad
+      flatFee: 50
+      minimumThreshold: 5 # This is here because of parenting but it's funny
+      taxId: TrainingBomb
+      taxType: Explosive
 
 - type: entity
   parent: BaseHardBomb
@@ -143,7 +153,7 @@
         - !type:ExplodeBehavior
     - type: Anchorable
       delay: 300 # Triad, try to unanchor this chucklenuts
-        
+
 - type: entity
   parent: SyndicateBomb
   id: SyndicateBombFake

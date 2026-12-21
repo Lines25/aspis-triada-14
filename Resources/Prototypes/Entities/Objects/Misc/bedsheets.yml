@@ -18,12 +18,12 @@
     quickEquip: true
     slots:
     - neck
+  - type: KeepOnShipSaveCleanup
   - type: StaticPrice
     price: 100
   - type: Tag
     tags:
     - Bedsheet
-  - type: HLPersistOnShipSave # Triad, bedsheets will save
 
 - type: entity
   id: BedsheetBlack

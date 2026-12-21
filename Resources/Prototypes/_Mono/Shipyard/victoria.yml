@@ -10,7 +10,7 @@
   name: IHR Victoria
   description: A reworked hull from an unknown salvage ship manufacturer refitted for xenoarcheology that still holds onto some of its mining and salvaging capabilities.
   price: 45000
-  category: Medium
+  category: Corvette
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/victoria.yml
   guidebookPage: null
@@ -27,7 +27,7 @@
   minPlayers: 0
   stations:
     Victoria:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Victoria CIV{1}'

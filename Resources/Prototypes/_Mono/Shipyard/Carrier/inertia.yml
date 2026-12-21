@@ -13,7 +13,7 @@
   limit: 6
   price: 15000
   purchasable: false #voucher only
-  category: Small
+  category: Cutter
   group: Custom
   mapchecker_group_override: Shipyard  # Treat this as a Shipyard vessel for mapchecker purposes
   shuttlePath: /SharedMaps/_Mono/Shuttles/Carrier/inertia.yml
@@ -31,7 +31,7 @@
   minPlayers: 0
   stations:
     Inertia:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'Inertia PDV{1}'

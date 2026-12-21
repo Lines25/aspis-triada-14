@@ -1,5 +1,5 @@
 # Base entries
-guide-entry-nf14 = Frontier Guide
+guide-entry-nf14 = Auric District Handbook
 guide-entry-bank = Andromeda Central Bank
 guide-entry-safety-deposit-box = Safety Deposit Box System
 guide-entry-piloting = Piloting

@@ -68,11 +68,12 @@ public sealed partial class AutoEmoteSystem : EntitySystem
 
     private void OnUnpaused(EntityUid uid, AutoEmoteComponent autoEmote, ref EntityUnpausedEvent args)
     {
-        foreach (var key in autoEmote.EmoteTimers.Keys)
+        // Triad - reworked this to reset instead of add back the paused time
+        // It causes timespan overflow errors and eviscerates the server
+        foreach (var autoEmotePrototypeId in autoEmote.Emotes)
         {
-            autoEmote.EmoteTimers[key] += args.PausedTime;
+            ResetTimer(uid, autoEmotePrototypeId, autoEmote);
         }
-        autoEmote.NextEmoteTime += args.PausedTime;
     }
 
     /// <summary>

@@ -8,7 +8,7 @@
   name: SRA Duran
   description: A general-purpose expeditionary vessel with a complementary kitchen. Cheap, slow, and has the structural integrity of a crunchy autumn leaf, but by god does it have soul.
   price: 50000
-  category: Medium
+  category: Frigate
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/Expedition/duran.yml
   guidebookPage: null
@@ -24,7 +24,7 @@
   minPlayers: 0
   stations:
     Duran:
-      stationProto: StandardFrontierExpeditionVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Duran EXP{1}'

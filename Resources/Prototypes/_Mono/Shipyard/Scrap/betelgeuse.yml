@@ -9,7 +9,7 @@
   name: Betelgeuse
   description: Cramped salvage vessel that is ran on hopes and dreams, but includes one of the most powerful mining-grade shipguns in this sector.
   price: 43500
-  category: Small
+  category: Corvette
   group: Scrap
   shuttlePath: /SharedMaps/_Mono/Shuttles/betelgeuse.yml
   guidebookPage: Null
@@ -25,7 +25,7 @@
   minPlayers: 0
   stations:
     Betelgeuse:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Betelgeuse CIV{1}'

@@ -8,10 +8,10 @@
 - type: vessel
   id: Commercant
   parent: BaseVessel
-  name: NSC Commerçant
-  description: A moderately armored large cargo freighter equipped with a top-of-the-line FTL drive, powered by an AME and armed with multiple close-in weapon systems designed to stop any boarding party. The Commerçant's cargo bay is able to store up to 328 cargo crates for both short and long range transportation.
+  name: NSC Commercant
+  description: The Commerçant is a moderately armored large cargo freighter equipped with a top-of-the-line FTL drive, powered by an AME and armed with multiple close-in weapon systems designed to stop any boarding party. The Commerçant's cargo bay is able to store up to 328 cargo crates for both short and long range transportation.
   price: 193000
-  category: Large
+  category: Supercapital
   group: Shipyard
   shuttlePath: /SharedMaps/_Triad/Shuttles/CIV/commercant.yml
   #guidebookPage: ShipyardCommerçant
@@ -28,10 +28,10 @@
   minPlayers: 0
   stations:
     Commercant:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
       - type: StationNameSetup
-        mapNameTemplate: 'Commerçant CIV{1}'
+        mapNameTemplate: 'Commercant CIV{1}'
         nameGenerator:
           !type:NanotrasenNameGenerator
           prefixCreator: '14'

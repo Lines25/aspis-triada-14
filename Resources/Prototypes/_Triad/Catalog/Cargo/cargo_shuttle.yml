@@ -1,0 +1,9 @@
+- type: cargoProduct
+  id: ShuttleCarrierConsole
+  icon:
+    sprite: _NF/Structures/Machines/computers.rsi
+    state: computer_blackmarket
+  product: CrateEngineeringComputerShipyardCarrier
+  cost: 50000
+  category: cargoproduct-category-name-shuttle
+  group: market

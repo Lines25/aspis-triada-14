@@ -10,7 +10,7 @@
   name: SKR Picses
   description: A compact but capable expedition ship, with durable hull plating too. This ship has a military IFF designation.
   price: 77150
-  category: Medium
+  category: Frigate
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/Expedition/picses.yml
   guidebookPage: null
@@ -26,7 +26,7 @@
   minPlayers: 0
   stations:
     Picses:
-      stationProto: StandardFrontierExpeditionVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Picses EXP{1}'

@@ -31,7 +31,7 @@
   # minPlayers: 0
   # stations:
     # Broom:
-      # stationProto: StandardFrontierVessel
+      # stationProto: StandardTriadExpedVessel
       # components:
         # - type: StationNameSetup
           # mapNameTemplate: 'Broom CO{1}'

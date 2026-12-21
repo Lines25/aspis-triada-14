@@ -6,14 +6,14 @@
   name: NCS Sulak
   description: A medium sized destroyer armed with a Charon Massdriver for taking down large targets.
   price: 142500
-  category: Medium
+  category: Cruiser
   group: BlackMarket
   access: Mercenary
   shuttlePath: /SharedMaps/_Mono/Shuttles/USSP/sulak.yml
   guidebookPage: Null
   class:
   - Pursuit
-  - Corvette
+  - Combat
   engine:
   - AME
 
@@ -24,7 +24,7 @@
   minPlayers: 0
   stations:
     Sulak:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Sulak MIL{1}'

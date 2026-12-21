@@ -387,6 +387,9 @@ Magazine57x28mmSubMachineGunPlasteelAP: null
 Bullet46x30mmPlasteelAP : null
 Bullet57x28mmPlasteelAP : null
 
+# 2026-10-24
+AmeControllerFilledAndActive: AmeController
+
 # 2026-11-29
 ValyrianStandardTranslator: null
 
@@ -404,6 +407,9 @@ ClothingBeltMecranaryTier3Medic: ClothingBeltMercenaryTier3Medic
 ClothingBackpackDuffelMecranaryTier3Assault: ClothingBackpackDuffelMercenaryTier3Assault
 ClothingBeltMecranaryTier3Assault: ClothingBeltMercenaryTier3Assault
 ClothingBackpackDuffelMecranaryTier4Captain: ClothingBackpackDuffelMercenaryTier4Captain
+
+# 2026-12-15
+SellOnlyCarrierComputer: null
 
 # 2026-12-17
 WeaponEnergyGun: null

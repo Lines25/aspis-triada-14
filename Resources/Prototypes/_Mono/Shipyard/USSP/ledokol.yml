@@ -8,14 +8,13 @@
   limit: 1
   price: 425000
   purchasable: false # voucher only
-  category: Large
+  category: Capital
   group: BlackMarket
   access: Mercenary
   shuttlePath: /SharedMaps/_Mono/Shuttles/USSP/Ledokol/ledokol.yml
   guidebookPage: Null
   class:
-  - Capital
-  - Frigate
+  - Combat
   - Medical
   - Chemistry
   engine:
@@ -28,7 +27,7 @@
   minPlayers: 0
   stations:
     Ledokol:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       gridComponents:
       - type: VesselInfo
         description: "Why did I come to this sector?"

@@ -3,18 +3,18 @@
 
 - type: vessel
   id: Arbalest
-  parent: BaseVessel
+  parent: BaseVesselTdf
   name: TDF Arbalest
   description: To answer the need of firepower, the Arbalest brings heavy fire support into TDF combat operations. Equipped with Charon and Dravon, it houses an ample amount of empty space due to the hull being refit from a civilian vessel.
   price: 118000
-  category: Medium
+  category: Frigate
   group: Security
   access: Security
   shuttlePath: /SharedMaps/_Triad/Shuttles/TDF/arbalest.yml
   guidebookPage: Null
   class:
   - Patrol
-  - Corvette
+  - Combat
   engine:
   - AME
 
@@ -25,7 +25,7 @@
   minPlayers: 0
   stations:
     Arbalest:
-      stationProto: StandardFrontierSecurityVessel
+      stationProto: StandardTriadTdfVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'Arbalest TDF{1}'

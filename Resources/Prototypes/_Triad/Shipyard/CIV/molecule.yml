@@ -11,7 +11,7 @@
   name: DRD Molecule
   description: A small and oddly shaped research vessel, built with space and power efficiency in mind. Comes with a Z-pinch fusion generator.
   price: 42000
-  category: Small
+  category: Corvette
   group: Shipyard
   shuttlePath: /SharedMaps/_Triad/Shuttles/CIV/molecule.yml
   #guidebookPage: ShipyardMolecule
@@ -27,7 +27,7 @@
   minPlayers: 0
   stations:
     Molecule:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'Molecule SCI{1}'

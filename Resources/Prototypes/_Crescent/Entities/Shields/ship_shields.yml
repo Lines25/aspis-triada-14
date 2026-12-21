@@ -2,6 +2,7 @@
   id: ShipShield
   name: ship shield
   categories: [ HideSpawnMenu ]
+  save: false
   components:
   - type: ShipShield
   - type: ShipShieldVisuals

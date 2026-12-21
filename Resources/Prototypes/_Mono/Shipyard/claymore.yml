@@ -29,7 +29,7 @@
 #  minPlayers: 0
 #  stations:
 #    Claymore:
-#      stationProto: StandardFrontierVessel
+#      stationProto: StandardTriadExpedVessel
 #      components:
 #        - type: StationNameSetup
 #          mapNameTemplate: 'Claymore MIL{1}'

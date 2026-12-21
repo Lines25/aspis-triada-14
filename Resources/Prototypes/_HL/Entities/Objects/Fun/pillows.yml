@@ -34,6 +34,7 @@
     useSound:
       collection: ToyFall
     delay: 2
+  - type: KeepOnShipSaveCleanup
   - type: SolutionContainerManager
     solutions:
       food:
@@ -59,7 +60,6 @@
     openToolQualityNeeded: Slicing
     closeToolQualityNeeded: Slicing # Should probably be stitching or something if that gets added
     name: secret-stash-pillow #Triad (secret stash rename)
-  - type: HLPersistOnShipSave # Triad (ship saving here)
 
 - type: entity
   id: PillowLongWhite

@@ -4,7 +4,7 @@
   name: HES Strato-Rat
   description: A extremley basic, cost cutting gas mining vessel. Features a 120 KMol gas chamber, and single M25 Mining Pulser.
   price: 15000
-  category: Micro
+  category: Cutter
   group: Custom
   mapchecker_group_override: Shipyard  # Treat this as a Shipyard vessel for mapchecker purposes
   shuttlePath: /SharedMaps/_Mono/Shuttles/Carrier/stratorat.yml
@@ -21,7 +21,7 @@
   minPlayers: 0
   stations:
     StratoRat:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'Strato-Rat SNB{1}'

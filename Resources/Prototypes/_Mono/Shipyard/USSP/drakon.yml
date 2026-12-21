@@ -6,14 +6,14 @@
   name: NCS Drakon
   description: A fast brawler with heavy armor and ballistic armaments.
   price: 85290
-  category: Medium
+  category: Frigate
   group: BlackMarket
   access: Mercenary
   shuttlePath: /SharedMaps/_Mono/Shuttles/USSP/drakon.yml
   guidebookPage: Null
   class:
   - Pursuit
-  - Corvette
+  - Combat
   engine:
   - AME
 
@@ -24,7 +24,7 @@
   minPlayers: 0
   stations:
     Drakon:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Drakon MIL{1}'

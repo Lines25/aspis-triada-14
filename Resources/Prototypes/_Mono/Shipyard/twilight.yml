@@ -10,7 +10,7 @@
   name: SKR Twilight
   description: A small, fast jump-capable cargo transport with light rear-facing defensive armament.
   price: 50000
-  category: Small
+  category: Frigate
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/twilight.yml
   guidebookPage: Null
@@ -26,7 +26,7 @@
   minPlayers: 0
   stations:
     Twilight:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Twilight CIV{1}'

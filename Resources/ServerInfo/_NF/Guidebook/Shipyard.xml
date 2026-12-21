@@ -1,47 +1,46 @@
 <Document>
-  # Triad Frontier Association Shipyards
+	# Shipyard
 
-To assist in developing the Triad Sector, shuttles from the TFA or various corporations can be rented for use.
-All rentals last for one shift. Rented shuttles return to the corporate parent company at the end of shift.
-The value of shuttles is returned to the purchaser when ended through a ship console.
-To avoid losses, [bold]make sure you end your rental before ending your shift[/bold].
+	<Box Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+		<ColorBox OutlineColor="#a4885c" OutlineThickness="3" Margin="12" VerticalAlignment="Center">
+			<Box HorizontalAlignment="Center" VerticalAlignment="Center" Margin="4">
+				<GuideEntityEmbed Entity="ComputerShipyard" Caption=""/>
+			</Box>
+		</ColorBox>
+	</Box>
 
-## Shipyard Console
-  <Box>
-    <GuideEntityEmbed Entity="PassengerIDCard"/>
-    <GuideEntityEmbed Entity="SpaceCash1000"/>
-    <GuideEntityEmbed Entity="ComputerShipyard"/>
-  </Box>
-  To rent a ship:
-- Eject the ID card from your PDA.
-- Insert the ID card into an unused [color=#cccc00]shipyard console[/color].
-- Use the shipyard console to bring up its interface.
-- Select the ship you would like to rent.
-- Press the Purchase button on the console.
-- Press the Eject button to remove your ID from the console.
-- Reinsert your ID card into your PDA.
+	The shipyard console is where you buy ships, sell ships, and transfer ship deeds onto your ID card.
+    For storing ships, see the [textlink="Drydock" link="Drydock"] page.
 
-Congratulations, you're now the Captain of your own ship!
+	[color=#897236][mono]──── [color=cyan][bold]BUYING[/bold][/color] ──────────────────────────────────────────[/mono][/color]
 
-To end your rental:
-- Make sure your rented ship is docked with Colonial Outpost.
-- Make sure nobody is aboard the ship.
-- Eject the ID card [bold]used to purchase the ship[/bold] from your PDA.
-- Insert the ID card into an unused [color=#cccc00]shipyard console[/color].
-- Use the shipyard console to bring up its interface.
-- Press the Sell button on the console. The value will be deposited into your bank account.
-- Press the Eject button to remove your ID from the console.
-- Reinsert your ID card into your PDA.
+	<Box>
+		<GuideEntityEmbed Entity="PassengerIDCard"/>
+		<GuideEntityEmbed Entity="SpaceCash1000"/>
+		<GuideEntityEmbed Entity="ComputerShipyard"/>
+	</Box>
 
-## Provisions
-  <Box>
-    <GuideEntityEmbed Entity="LockerCaptain"/>
-    <GuideEntityEmbed Entity="SuitStorageBase"/>
-    <GuideEntityEmbed Entity="LockerParamedic"/>
-  </Box>
-  Ships come equipped with the tools and supplies needed to perform one or more tasks in the Triad Sector (e.g. mining, research, medical, food services).
+	- Insert an ID card into a shipyard console and pick a shuttle from the list.
+	- The listed price includes a [color=#a4885c][bold]berth[/bold][/color] of that hull's class, and the berth is created with the purchase. Berths are used for ship storage.
+	- Voucher ships are not able to be stored in the drydock.
 
-Ships, especially larger ones, work best with a crew. Refer to the [bold]Hiring[/bold] section for more info.
-Space is a lonely, dangerous place, and you'll have a much better time when you work with a crew.
+	[color=#897236][mono]──── [color=lime][bold]YOUR SHIP[/bold][/color] ───────────────────────────────────────[/mono][/color]
+
+	- Your deed is on your ID card. You can transfer deeds onto a new card by inserting the new one and pressing [color=lime]Transfer deed[/color] on the Drydock tab to transfer the deed across to the new card.
+	- You can grant guest access to crewmembers by having them swipe their ID on the ship's shuttle console. Make sure the shuttle console is unlocked!
+	- A single bank account can only have two ships active in space at a time, per TFA traffic code.
+    - You can see extra information about your ship with the [bold]Shuttle Statistics[/bold] PDA application.
+    - [color=red][bold]▲ Warning:[/bold][/color] Freshly purchased ships must be stored at least once in order to be added to the drydock system. Rented ships are [bold]not[/bold] impounded during cycle end, and are instead sold back.
+
+	[color=#897236][mono]──── [color=#ffdd33][bold]PROVISIONS[/bold][/color] ──────────────────────────────────────[/mono][/color]
+
+	<Box>
+		<GuideEntityEmbed Entity="LockerCaptain"/>
+		<GuideEntityEmbed Entity="SuitStorageBase"/>
+		<GuideEntityEmbed Entity="LockerParamedic"/>
+        <GuideEntityEmbed Entity="LockerChiefEngineer"/>
+	</Box>
+
+	Ships come equipped with the tools and supplies for one or more tasks in the Triad Sector: mining, research, medical, food service. Larger ones work best with a crew. Buy the ship that best suits your needs.
 
 </Document>

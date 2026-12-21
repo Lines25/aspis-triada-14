@@ -13,7 +13,7 @@
   limit: 4
   price: 20000
   purchasable: false #voucher only
-  category: Small
+  category: Cutter
   group: Custom
   mapchecker_group_override: Shipyard  # Treat this as a Shipyard vessel for mapchecker purposes
   shuttlePath: /SharedMaps/_Mono/Shuttles/Carrier/snakelet.yml
@@ -31,7 +31,7 @@
   minPlayers: 0
   stations:
     Snakelet:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'Snakelet PDV{1}'

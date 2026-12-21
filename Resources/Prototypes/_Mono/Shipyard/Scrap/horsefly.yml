@@ -10,7 +10,7 @@
   name: GSI Horsefly
   description: A light artillery ship made of scrap fused by a deranged group of mercenaries, it's designed to fire a single shell then die. Isn't supplied with any form of atmosphere, bring your own suit.
   price: 32500 # it's a heap of scrap
-  category: Small
+  category: Cutter
   group: Scrap
   shuttlePath: /SharedMaps/_Mono/Shuttles/Scrap/horsefly.yml
   guidebookPage: Null
@@ -27,7 +27,7 @@
   minPlayers: 0
   stations:
     Horsefly:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Horsefly SRP-MIL{1}'

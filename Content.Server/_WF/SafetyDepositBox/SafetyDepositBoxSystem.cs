@@ -8,6 +8,7 @@ using Content.Server.Hands.Systems;
 using Content.Server.Popups;
 using Content.Server.Preferences.Managers;
 using Content.Shared._NF.Bank.Components;
+using Content.Shared._NF.Shipyard.Components;
 using Content.Shared._Triad.ContrabandPermit;
 using Content.Shared._Triad.Shipyard.Save.Contraband;
 using Content.Shared._Triad.Storage;
@@ -30,8 +31,8 @@ using Robust.Shared.Containers;
 using Robust.Shared.EntitySerialization.Systems;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
-using Content.Server.Chat.Managers; // triad admin logging for lost items
-using static Content.Shared.Administration.Notes.AdminMessageEuiState;
+using Content.Server.Chat.Managers;
+using Content.Shared._Triad.SafetyDepositBox.Components; // triad admin logging for lost items
 
 namespace Content.Server._WF.SafetyDepositBox;
 
@@ -463,7 +464,7 @@ public sealed partial class SafetyDepositBoxSystem : EntitySystem
         ref List<string> invalidItems
     )
     {
-        foreach (var (item, location) in storageItemComp.StoredItems)
+        foreach (var (item, _) in storageItemComp.StoredItems)
         {
             CheckItemContrabandRecursive(player, item, ref invalidItems);
         }
@@ -478,6 +479,10 @@ public sealed partial class SafetyDepositBoxSystem : EntitySystem
         if (HasComp<SavingContrabandComponent>(item) && permitComp == null)
             invalidItems.Add(itemName);
         else if (permitComp != null && _contrabandPermit.IsInvalidPermit((item, permitComp), player))
+            invalidItems.Add(itemName);
+        else if (TryComp<ShipyardSellConditionComponent>(item, out var sellCondition) && sellCondition.PreserveOnSale)
+            invalidItems.Add(itemName);
+        else if (HasComp<SafetyDepositBoxBlacklistComponent>(item))
             invalidItems.Add(itemName);
 
         if (_containerManagerQuery.TryComp(item, out var containerManager))
@@ -510,6 +515,41 @@ public sealed partial class SafetyDepositBoxSystem : EntitySystem
                 RecursiveItemInitialization(player, storedItem);
             }
         }
+    }
+
+    private void PrintBlacklistedItemSlips(StorageComponent boxStorage, Entity<SafetyDepositConsoleComponent> console)
+    {
+        var toPrint = new HashSet<EntProtoId>();
+
+        void CheckItem(EntityUid item)
+        {
+            if (TryComp<SafetyDepositBoxBlacklistComponent>(item, out var slip) && slip.PrintOut != null)
+                toPrint.Add(slip.PrintOut.Value);
+
+            if (!_containerManagerQuery.TryComp(item, out var containerManager))
+                return;
+
+            foreach (var (_, container) in containerManager.Containers)
+            {
+                foreach (var contained in container.ContainedEntities)
+                {
+                    CheckItem(contained);
+                }
+            }
+        }
+
+        foreach ((var item, _) in boxStorage.StoredItems)
+        {
+            CheckItem(item);
+        }
+
+        foreach (var protoId in toPrint)
+        {
+            SpawnAtPosition(protoId, console.Owner.ToCoordinates());
+        }
+
+        if (toPrint.Count > 0)
+            _audio.PlayPvs(console.Comp.PrintSound, console.Owner);
     }
     // Triad end
 
@@ -823,6 +863,8 @@ public sealed partial class SafetyDepositBoxSystem : EntitySystem
                     Log.Error($"Failed to deserialize item from safety deposit box {boxId}: {ex}");
                 }
             }
+
+            PrintBlacklistedItemSlips(storageComp, (consoleUid, component)); // Triad
         }
         else
         {

@@ -27,7 +27,7 @@
   minPlayers: 0
   stations:
     flashpoint:
-      stationProto: StandardFrontierExpeditionVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Flashpoint MIL{1}'

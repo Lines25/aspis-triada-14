@@ -5,7 +5,7 @@
   description: A gunnery unit made to make up for the lacking fire-power of the Ledokol.
   limit: 1
   price: 90000
-  category: Small
+  category: Corvette
   group: Custom
   access: USSP
   shuttlePath: /SharedMaps/_Mono/Shuttles/USSP/Ledokol/Attatchments/kupol.yml
@@ -18,7 +18,7 @@
   minPlayers: 0
   stations:
     Kupol:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Kupol MIL Ram{1}'

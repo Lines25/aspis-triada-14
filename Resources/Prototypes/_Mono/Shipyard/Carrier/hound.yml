@@ -10,9 +10,9 @@
   id: Hound
   parent: BaseVessel
   name: Hound
-  description: A security drone equiped with a prometheus cannon. 
+  description: A security drone equiped with a prometheus cannon.
   price: 35000
-  category: Small
+  category: Cutter
   group: Custom
   access: Brig
   mapchecker_group_override: Security
@@ -30,7 +30,7 @@
   minPlayers: 0
   stations:
     Hound:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'Hound SEC{1}'

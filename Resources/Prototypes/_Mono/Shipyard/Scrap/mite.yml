@@ -10,7 +10,7 @@
   name: Mite
   description: A heap of scrap of unknown origin, seemingly retrofitted by salvagers into a military ship using salvage weaponry. Was found as a derelict in space and now is being resold without even as much as a cleanup.
   price: 45000 # it's a heap of scrap
-  category: Small
+  category: Frigate
   group: Scrap
   shuttlePath: /SharedMaps/_Mono/Shuttles/Scrap/mite.yml
   guidebookPage: Null
@@ -27,7 +27,7 @@
   minPlayers: 0
   stations:
     Mite:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Mite MIL{1}'

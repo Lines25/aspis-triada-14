@@ -10,7 +10,7 @@
   name: SHM Judiciary
   description: A refitted research vessel armed with expedition-rated combat equipment.
   price: 70001 # ~20,000$ markup
-  category: Medium
+  category: Frigate
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/Expedition/judiciary.yml
   guidebookPage: ShipyardJudiciary
@@ -26,7 +26,7 @@
   minPlayers: 0
   stations:
     Judiciary:
-      stationProto: StandardFrontierExpeditionVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Judiciary EXP{1}'

@@ -10,7 +10,7 @@
   name: GSI Tick
   description: A hyperlight bomber made of scrap, fitted with a GPOB-L fighter bay and 2 57mms, it has no will to live.
   price: 15000 # it's a heap of scrap
-  category: Small
+  category: Cutter
   group: Scrap
   shuttlePath: /SharedMaps/_Mono/Shuttles/Scrap/tick.yml
   guidebookPage: Null
@@ -27,7 +27,7 @@
   minPlayers: 0
   stations:
     Tick:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Tick SRP-MIL{1}'

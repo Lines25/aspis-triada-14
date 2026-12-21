@@ -8,7 +8,7 @@
   name: JH-DIRE Sleipnir
   description: A Goblin, one day, handed a blueprint to a DIRE engineer. This is the result.
   price: 20000
-  category: Small
+  category: Cutter
   group: Scrap
   shuttlePath: /SharedMaps/_Triad/Shuttles/SCRAP/sleipnir.yml
 # guidebookPage: Null
@@ -24,7 +24,7 @@
   minPlayers: 0
   stations:
     Sleipnir:
-      stationProto: StandardFrontierExpeditionVessel
+      stationProto: StandardTriadExpedVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'Sleipnir SCAV{1}'

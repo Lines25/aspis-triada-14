@@ -91,6 +91,9 @@
   recognizable: true
   boilingPoint: 290.0 # Glycerin
   meltingPoint: 18.2
+  drydockTaxFeePerUnit: 100
+  drydockTaxMinQuantity: 5
+  drydockTaxType: SlippingHazard
   tileReactions:
   - !type:SpillTileReaction
   friction: 0.0
@@ -104,6 +107,8 @@
   color: "#ffffff"
   boilingPoint: 250.0
   meltingPoint: 380.0
+  drydockTaxFeePerUnit: 75
+  drydockTaxMinQuantity: 10
   tileReactions:
   - !type:SpillTileReaction
   viscosity: 0.5

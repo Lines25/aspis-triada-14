@@ -6,7 +6,7 @@
   name: NCS Strayk
   description: A poorly equipped and cramped strike craft. Outfitted with 2 torpedo launchers and 1 30mm chaingun, and capable of detecting invisible targets.
   price: 45820
-  category: Small
+  category: Corvette
   group: BlackMarket
   access: Mercenary
   shuttlePath: /SharedMaps/_Mono/Shuttles/USSP/strayk.yml
@@ -24,7 +24,7 @@
   minPlayers: 0
   stations:
     Strayk:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Strayk MIL{1}'

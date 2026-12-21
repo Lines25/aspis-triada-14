@@ -1,0 +1,48 @@
+# What a drydock retrieve deletes from a ship.
+
+- type: drydockStrip
+  id: Mechs
+  components:
+  - Mech
+  - MechEquipment
+  parents:
+  - BaseMechPart
+  - BaseExosuitParts
+  prototypes:
+  # Boards: their parent is shared with every other circuit board.
+  - RipleyCentralElectronics
+  - RipleyPeripheralsElectronics
+  - HonkerCentralElectronics
+  - HonkerPeripheralsElectronics
+  - HonkerTargetingElectronics
+  - HamtrCentralElectronics
+  - HamtrPeripheralsElectronics
+  - ClarkeCentralElectronics
+  - ClarkePeripheralsElectronics
+  - GygaxCentralElectronics
+  - GygaxPeripheralsElectronics
+  - GygaxTargetingElectronics
+  - DurandCentralElectronics
+  - DurandPeripheralsElectronics
+  - DurandTargetingElectronics
+  - BroadswordCentralElectronics
+  - BroadswordPeripheralsElectronics
+  - BroadswordTargetingElectronics
+  - FlailCentralElectronics
+  - FlailPeripheralsElectronics
+  - FlailTargetingElectronics
+  # Tech disks: their parent is shared with every other tech disk.
+  - TechDiskMechCiv
+  - TechDiskMechHeavyIndustrial
+  - TechDiskMechGygax
+  - TechDiskMechMissiles
+  - TechDiskMechBallistics
+  - TechDiskMechEWAR
+  - TechDiskMechS4Base
+  - TechDiskMechS4Spec
+  - TechDiskMechS2Base
+  - TechDiskMechS2Spec
+  - TechDiskMechIFF
+  - TechDiskMechWeaponsLight
+  - TechDiskMechWeaponsMedium
+  - TechDiskMechWeaponsHeavy

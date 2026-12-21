@@ -1,3 +1,4 @@
+using Content.Shared._Triad.ShipSize;
 using Content.Shared.Guidebook;
 using Content.Shared.Tag;
 using Robust.Shared.Prototypes;
@@ -49,10 +50,10 @@ public sealed partial class VesselPrototype : IPrototype, IInheritingPrototype
     public bool RequireCrew;
 
     /// <summary>
-    ///     The size of the vessel. (e.g. Small, Medium, Large etc.)
+    ///     The size of the vessel. (e.g. Cutter, Corvette, Frigate etc.)
     /// </summary>
     [DataField(required: true)]
-    public VesselSize Category = VesselSize.Small;
+    public ShipSizeClass Category = ShipSizeClass.Cutter;
 
     /// <summary>
     ///     The shipyard listing that the vessel should be in. (e.g. Civilian, Syndicate, Contraband etc.)
@@ -144,26 +145,27 @@ public sealed partial class VesselPrototype : IPrototype, IInheritingPrototype
 
 public enum VesselSize : byte
 {
-    All, // Should not be used by ships, intended as a placeholder value to represent everything
-    Micro,
-    Small,
-    Medium,
-    Large
+    Cutter, // Mirrors shipsizeclass
+    Corvette,
+    Frigate,
+    Cruiser,
+    Capital,
+    Supercapital,
+    All = 255, // Should not be used by ships, intended as a placeholder value to represent everything
 }
 
 public enum VesselClass : byte
 {
     All, // Should not be used by ships, intended as a placeholder value to represent everything
-    // NFSD-specific categories
-    Capital,
+    // TDF-specific categories
     Detainment,
-    Detective,
     Fighter,
     Patrol,
     Pursuit,
     // Capabilities
     Expedition,
     Scrapyard,
+    Crewed,
     // General
     Salvage,
     Science,
@@ -176,15 +178,11 @@ public enum VesselClass : byte
     Medical,
     Civilian, // Service catch-all - reporter, legal, entertainment, misc. ships
     Kitchen,
-    // Antag ships
+    // Antag/combat stuff
     Syndicate,
     Pirate,
-    // Mono - combat factions
-    Corvette,
-    Frigate,
     Destroyer,
-    Cruiser,
-    // i doubt we'll ever get to cruisers
+    Combat
 }
 
 public enum VesselEngine : byte

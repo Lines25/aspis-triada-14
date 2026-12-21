@@ -12,12 +12,9 @@
       enum.ShipyardConsoleUiKey.Custom:
         type: ShipyardConsoleBoundUserInterface
   - type: ShipyardListing
-
-# The empty console
-- type: entity
-  id: SellOnlyCarrierComputer
-  parent: BaseCarrierComputer
-  name: sell only shipyard console
+  - type: DrydockCarrierConsole # Triad
+  - type: ShipyardConsole
+    canTransferDeed: false
 
 # EXAMPLE LISTING - DO NOT UNCOMMENT
 #- type: entity

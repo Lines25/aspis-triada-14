@@ -14,7 +14,7 @@
   name: UNJ Framework
   description: The cheapest hunk of junk this side of the Rogue. Not meant to last, but has the potential to be anything.
   price: 10000
-  category: Small
+  category: Cutter
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/framework.yml
   guidebookPage: null
@@ -31,7 +31,7 @@
   minPlayers: 0
   stations:
     Framework:
-      stationProto: StandardFrontierExpeditionVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Framework CIV{1}'

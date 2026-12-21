@@ -4,13 +4,15 @@
   name: TDF Shepherd
   description: A modified mining vessel retrofitted to fill the need for a TDF interceptor. Equipped with 2 Draupnirs, 2 AK-570s, and 2 RUBICONs to quickly disable small targets or chip away at larger ones. Highly maneuverable and affordable.
   price: 120000
-  category: Small
+  category: Frigate
   group: Security
   access: Security
   shuttlePath: /SharedMaps/_Triad/Shuttles/TDF/shepherd.yml
   guidebookPage: Null
   class:
-  - Frigate
+  - Combat
+  - Salvage
+  - Fighter
   engine:
   - Bananium
 
@@ -21,7 +23,7 @@
   minPlayers: 0
   stations:
     Shepherd:
-      stationProto: StandardFrontierSecurityVessel
+      stationProto: StandardTriadTdfVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'Shepherd TDF{1}'

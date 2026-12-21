@@ -4,7 +4,7 @@
   name: DIS Antlion
   description: A mining drone commissioned by Horizon Energy to the DIS. Basically a chunk of metal with a mining pulser slapped onto it. EVA suit and oxygen not included.
   price: 7250
-  category: Micro
+  category: Cutter
   group: Custom
   mapchecker_group_override: Shipyard  # Treat this as a Shipyard vessel for mapchecker purposes
   shuttlePath: /SharedMaps/_Mono/Shuttles/Carrier/antlion.yml
@@ -22,7 +22,7 @@
   minPlayers: 0
   stations:
     Antlion:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'Antlion DIS{1}'

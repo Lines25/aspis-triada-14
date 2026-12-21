@@ -12,7 +12,7 @@
   name: PDM Marshrutka
   description: A small sized taxi shuttle. Zippy with a great acceleration, but be careful slowing down.
   price: 16560
-  category: Small
+  category: Cutter
   group: Shipyard
   shuttlePath: /SharedMaps/_Triad/Shuttles/marshrutka.yml
   #guidebookPage: null
@@ -28,7 +28,7 @@
   minPlayers: 0
   stations:
     Marshrutka:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Marshrutka CIV{1}'

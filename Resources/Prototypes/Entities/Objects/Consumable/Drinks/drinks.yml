@@ -54,6 +54,7 @@
     sound:
       path: /Audio/_Goobstation/Items/handling/drinkglass_drop.ogg
   # Goobstation edit end
+  - type: KeepOnShipSaveCleanup
   - type: Damageable
     damageContainer: Inorganic
     damageModifierSet: Glass
@@ -92,7 +93,6 @@
   - type: Tag
     tags:
       - DrinkGlass
-  - type: HLPersistOnShipSave # Triad
 
 # Transformable container - normal glass
 - type: entity

@@ -4,7 +4,7 @@
   name: Hermes
   description: The mailing segment of the combined service ship, designed for speed above all. This one is designed and produced by The Pantheon Collective.
   price: 37500
-  category: Small
+  category: Corvette
   group: Sr
   access: Mail
   shuttlePath: /SharedMaps/_Mono/Shuttles/hermes.yml
@@ -21,7 +21,7 @@
   minPlayers: 0
   stations:
     Hermes:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Hermes SRV{1}'

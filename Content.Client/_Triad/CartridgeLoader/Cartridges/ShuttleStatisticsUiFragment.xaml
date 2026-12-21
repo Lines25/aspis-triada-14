@@ -1,0 +1,45 @@
+<cartridges:ShuttleStatisticsUiFragment xmlns="https://spacestation14.io"
+                                       xmlns:cartridges="clr-namespace:Content.Client._Triad.CartridgeLoader.Cartridges"
+                                       xmlns:customControls="clr-namespace:Content.Client.Administration.UI.CustomControls"
+                                       Orientation="Vertical"
+                                       HorizontalExpand="True"
+                                       VerticalExpand="True"
+                                       Margin="1 0 2 0">
+    <ScrollContainer HorizontalExpand="True" VerticalExpand="True" HScrollEnabled="False">
+        <BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="4">
+            <BoxContainer Orientation="Horizontal">
+                <Label Text="{Loc 'shuttle-statistics-active-header'}" StyleClasses="LabelHeading" HorizontalExpand="True"/>
+                <Label Name="ActiveCountLabel" StyleClasses="LabelSubText" VerticalAlignment="Center"/>
+            </BoxContainer>
+            <Label Name="MaxTilesLabel" StyleClasses="LabelSubText"/>
+            <GridContainer Name="ActiveContainer" Columns="2" HorizontalExpand="True" Margin="0 4 0 0"/>
+            <Label Name="NoActiveLabel" Text="{Loc 'shuttle-statistics-no-active'}" StyleClasses="LabelSubText" Visible="False"/>
+
+            <customControls:HSeparator Margin="0 8"/>
+
+            <BoxContainer Orientation="Horizontal">
+                <Label Text="{Loc 'shuttle-statistics-stored-header'}" StyleClasses="LabelHeading" HorizontalExpand="True"/>
+                <Label Name="BerthsLabel" StyleClasses="LabelSubText" VerticalAlignment="Center"/>
+            </BoxContainer>
+            <PanelContainer Name="StoredHeaderPanel" Margin="0 4 0 0">
+                <BoxContainer Orientation="Horizontal" Margin="4">
+                    <Label Text="{Loc 'shuttle-statistics-column-ship'}" HorizontalExpand="True" ClipText="True"/>
+                    <Label Text="{Loc 'shuttle-statistics-column-class'}" SetWidth="100" ClipText="True"/>
+                    <Label Text="{Loc 'shuttle-statistics-column-status'}" SetWidth="110" ClipText="True"/>
+                    <Label Text="{Loc 'shuttle-statistics-column-berth'}" SetWidth="44" ClipText="True"/>
+                </BoxContainer>
+            </PanelContainer>
+            <BoxContainer Name="StoredContainer" Orientation="Vertical" HorizontalExpand="True"/>
+            <Label Name="NoStoredLabel" StyleClasses="LabelSubText" Margin="4" Visible="False"/>
+
+            <customControls:HSeparator Margin="0 8"/>
+
+            <BoxContainer Orientation="Horizontal">
+                <Label Text="{Loc 'shuttle-statistics-classes-header'}" StyleClasses="LabelHeading"/>
+                <Label Text="{Loc 'shuttle-statistics-classes-sub'}" StyleClasses="LabelSubText" VerticalAlignment="Center" Margin="6 0 0 0"/>
+            </BoxContainer>
+            <BoxContainer Name="ClassContainer" Orientation="Horizontal" HorizontalExpand="True" Margin="0 4 0 0"/>
+            <BoxContainer Name="ClassLimitContainer" Orientation="Vertical" Margin="0 4 0 0"/>
+        </BoxContainer>
+    </ScrollContainer>
+</cartridges:ShuttleStatisticsUiFragment>

@@ -44,6 +44,7 @@
     solution: drink
     heldOnly: true
     examinableWhileClosed: false
+  - type: KeepOnShipSaveCleanup
 
 - type: entity
   parent: DrinkGlassBase
@@ -136,6 +137,7 @@
     interfaces:
       enum.TransferAmountUiKey.Key:
         type: TransferAmountBoundUserInterface
+  - type: KeepOnShipSaveCleanup
 
 - type: entity
   parent: [BaseItem, BartenderMixer]

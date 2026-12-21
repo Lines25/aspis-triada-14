@@ -10,7 +10,7 @@
   name: MI Triage
   description: A extremely compact medical ship that packs a punch.
   price: 49200 #Approx 41K with a 20% tax.
-  category: Small
+  category: Cutter
   group: Medical
   shuttlePath: /SharedMaps/_Mono/Shuttles/triage.yml
   guidebookPage: null
@@ -26,7 +26,7 @@
   minPlayers: 0
   stations:
     Triage:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Triage MIL{1}'

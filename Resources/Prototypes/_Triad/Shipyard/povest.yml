@@ -12,7 +12,7 @@
   name: PDM Povest
   description: A medium sized library shuttle, some books included.
   price: 49920
-  category: Medium
+  category: Frigate
   group: Shipyard
   shuttlePath: /SharedMaps/_Triad/Shuttles/povest.yml
   #guidebookPage: null
@@ -28,7 +28,7 @@
   minPlayers: 0
   stations:
     Povest:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Povest CIV{1}'

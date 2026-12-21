@@ -31,7 +31,7 @@
 #  minPlayers: 0
 #  stations:
 #    Intermission:
-#      stationProto: StandardFrontierVessel
+#      stationProto: StandardTriadExpedVessel
 #      components:
 #       - type: StationNameSetup
 #          mapNameTemplate: 'Intermission MED{1}'

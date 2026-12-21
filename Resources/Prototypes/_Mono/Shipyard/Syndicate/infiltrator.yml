@@ -4,7 +4,7 @@
   name: Infiltrator
   description: A light syndicate frigate meant for raiding enemy stations. Armed to the teeth with missiles and Hydras.
   price: 275000
-  category: Large
+  category: Cruiser
   group: Syndicate
   shuttlePath: /SharedMaps/_Mono/Shuttles/Syndicate/infiltrator.yml
   guidebookPage: Null
@@ -20,7 +20,7 @@
   minPlayers: 0
   stations:
     Infiltrator:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Infiltrator SYN{1}'

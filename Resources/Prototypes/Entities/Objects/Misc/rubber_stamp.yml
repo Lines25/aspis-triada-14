@@ -17,6 +17,7 @@
   - type: Sprite
     sprite: Objects/Misc/stamps.rsi
     state: stamp-mime
+  - type: KeepOnShipSaveCleanup
   - type: Item
     size: Tiny
   - type: StealTarget

@@ -4,7 +4,7 @@
   name: CDF Comet # Triad, name and description change
   description: An old de-militarized, jack-of-all-trades, utility vessel that saw service when the Civilian Defense Force was still around.
   price: 135000
-  category: Large
+  category: Cruiser
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/Expedition/comet.yml
   guidebookPage: null
@@ -22,7 +22,7 @@
   minPlayers: 0
   stations:
     Comet:
-      stationProto: StandardFrontierExpeditionVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Comet EXP{1}'

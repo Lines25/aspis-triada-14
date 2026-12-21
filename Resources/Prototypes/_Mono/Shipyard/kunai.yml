@@ -10,7 +10,7 @@
   name: MI-COR Kunai
   description: A high-end Martian Corvette, legitimately salvaged by Militia Ironworks. Armed with 4 30mms, 2 20mms, 1 torpedo tube and 1 AK 50mm cannon. Includes a small medical bay and crew quarters with a galley for long patrols.  FTL capable.
   price: 130700 # 71K base + 40K for torps and 26K for medical bay with nanomed.
-  category: medium
+  category: Frigate
   group: Military
   shuttlePath: /SharedMaps/_Mono/Shuttles/kunai.yml
   guidebookPage: Null
@@ -26,7 +26,7 @@
   minPlayers: 0
   stations:
     Kunai:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Kunai MIL{1}'

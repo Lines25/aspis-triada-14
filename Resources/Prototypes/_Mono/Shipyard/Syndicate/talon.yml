@@ -4,7 +4,7 @@
   name: Talon
   description: A heavy syndicate interceptor, with 4 forward facing Fang autocannons and 2 sidemounted Adder scatter cannons
   price: 45000
-  category: Small
+  category: Corvette
   group: Syndicate
   shuttlePath: /SharedMaps/_Mono/Shuttles/Syndicate/talon.yml
   guidebookPage: Null
@@ -20,7 +20,7 @@
   minPlayers: 0
   stations:
     Talon:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Talon SYN{1}'
