@@ -45,7 +45,7 @@
         shader: unshaded
   - type: Storage
     grid:
-    - 0,0,6,3
+    - 0,0,6,3 # 7x4
     whitelist:
       tags:
         - Document
