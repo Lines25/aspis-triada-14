@@ -72,7 +72,7 @@ public sealed class TriadCCVars
     /// means no limit. Per-class limits are set by maxPerCharacter on drydockBerthClass.
     /// </summary>
     public static readonly CVarDef<int> DrydockBerthLimit =
-        CVarDef.Create("triad.drydock.berth_limit", 7, CVar.REPLICATED);
+        CVarDef.Create("triad.drydock.berth_limit", 8, CVar.REPLICATED);
 
     /// <summary>
     /// The amount of saved ships a player can have out in space at once. 0 means unlimited.
