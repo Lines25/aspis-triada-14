@@ -47,7 +47,7 @@ shipyard-console-store-not-docked-note = Not docked at this station.
 shipyard-console-store-not-docked-ship-note = Not docked to this carrier ship.
 shipyard-console-carrier-banner = Carrier ship - This can store and retrieve {$max}-class hulls only.
 shipyard-console-carrier-host-note = This ship is too small to act as a carrier: it needs to be a {$min}-class hull or larger.
-shipyard-console-carrier-too-large-note = A carrier drydock only takes {$max}-class hulls.
+shipyard-console-carrier-too-large-note = A carrier ship can only take {$max}-class hulls.
 
 shipyard-console-deed-ship = · {$class}
 shipyard-console-deed-ship-new = · {$class} · never stored
