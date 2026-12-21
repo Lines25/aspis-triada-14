@@ -1,10 +1,10 @@
 # FMC->TCC. TCC cost 5x - Triad
 
 - type: listing
-  id: UplinkSecurityEg4
-  name:  uplink-security-eg4-name
-  description: uplink-security-eg4-desc
-  productEntity: WeaponEnergyRevolver
+  id: UplinkSecurityPeashooter
+  name:  uplink-security-peashooter-name
+  description: uplink-security-peashooter-desc
+  productEntity: WeaponPlasmaPeashooter
   cost:
     TriadCommerceCredit: 35
   categories:

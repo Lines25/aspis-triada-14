@@ -1,0 +1,53 @@
+﻿- type: latheRecipe
+  id: PlasmaCartridgeCarbine
+  result: PlasmaCartridgeCarbine
+  categories:
+  - Ammo
+  - Energy
+  materials:
+    Steel: 500
+    Plasteel: 300
+    Plastic: 200
+    Copper: 200
+
+- type: latheRecipe
+  id: PlasmaCartridgeMagnum
+  result: PlasmaCartridgeMagnum
+  categories:
+  - Ammo
+  - Energy
+  materials:
+    Steel: 500
+    Plasteel: 300
+    Plastic: 200
+    Copper: 200
+
+# Unstable Cartridges
+
+- type: latheRecipe
+  id: PlasmaCartridgeCarbineUnstable
+  result: PlasmaCartridgeCarbineUnstable
+  categories:
+  - Ammo
+  - Energy
+  materials:
+    Steel: 500
+    Plasteel: 300
+    Plastic: 200
+    Copper: 200
+    Plasma: 300
+    Uranium: 200
+
+- type: latheRecipe
+  id: PlasmaCartridgeMagnumUnstable
+  result: PlasmaCartridgeMagnumUnstable
+  categories:
+  - Ammo
+  - Energy
+  materials:
+    Steel: 500
+    Plasteel: 300
+    Plastic: 200
+    Copper: 200
+    Plasma: 300
+    Uranium: 200

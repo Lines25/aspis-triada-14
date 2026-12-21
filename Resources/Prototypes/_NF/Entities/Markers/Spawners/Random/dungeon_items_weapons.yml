@@ -244,7 +244,7 @@
     - WeaponCaseLongLecterExpedition
     - WeaponCaseLongLaserCarbineExpedition
     - WeaponCaseShortAdvancedLaserExpedition
-    - WeaponCaseShortEg4 # Mono
+#    - WeaponCaseShortEg4 # Triad: Removes the EG4 from loot pools
     - WeaponCaseShortAnaconda # Mono
     - WeaponCaseLongM90Expedition
     - WeaponCaseLongC20r

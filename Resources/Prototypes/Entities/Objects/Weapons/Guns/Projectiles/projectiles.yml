@@ -1220,7 +1220,7 @@
           None:
             visible: false
           Burning:
-            sprite: _Triad/Effects/greyscale_plasma_burns.rsi
+            sprite: _Triad/Effects/plasma_burns.rsi
             state: plasma-non-humanoid
             visible: true
 
@@ -1236,7 +1236,7 @@
           None:
             visible: false
           Burning:
-            sprite: _Triad/Effects/greyscale_plasma_burns.rsi
+            sprite: _Triad/Effects/plasma_burns.rsi
             state: plasma-turret
             visible: true
 
@@ -1252,7 +1252,7 @@
           None:
             visible: false
           Burning:
-            sprite: _Triad/Effects/greyscale_plasma_burns.rsi
+            sprite: _Triad/Effects/plasma_burns.rsi
             state: plasma-humanoid
             visible: true
 

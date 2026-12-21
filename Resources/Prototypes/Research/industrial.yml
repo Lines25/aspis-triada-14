@@ -74,6 +74,7 @@
   - FlatpackerMachineCircuitboard
   - RPED
   - NFBlueprintRped
+  - ModificationStationMachineCircuitboard # Triad
   technologyPrerequisites:
   - AdvancedParts
   position: -1, 8

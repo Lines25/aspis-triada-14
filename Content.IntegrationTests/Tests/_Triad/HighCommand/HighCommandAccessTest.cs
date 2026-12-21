@@ -215,7 +215,7 @@ public sealed class HighCommandAccessTest
                 Assert.That(Worn("head"), Is.EqualTo("ClothingHeadHatTfaHighCommand"), "Default hat.");
                 Assert.That(Worn("outerClothing"), Is.EqualTo("ClothingOuterCoatTfaHighCommand"), "Default coat.");
                 Assert.That(Worn("back"), Is.EqualTo("ClothingBackpackSatchelLeather"), "Default bag.");
-                Assert.That(Worn("belt"), Is.EqualTo("WeaponEnergyRevolver"), "Starting gear's belt.");
+                Assert.That(Worn("belt"), Is.EqualTo("WeaponPlasmaPeashooter"), "Starting gear's belt.");
             });
         });
 

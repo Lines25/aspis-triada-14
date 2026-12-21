@@ -1,0 +1,5 @@
+﻿- type: guideEntry
+  id: ModificationStationRecipes
+  name: guide-entry-modificationstation-recipes
+  text: "/ServerInfo/_Triad/Guidebook/Service/ModificationStationRecipes.xml"
+  filterEnabled: True

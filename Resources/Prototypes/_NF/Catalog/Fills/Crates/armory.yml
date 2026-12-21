@@ -56,18 +56,20 @@
       - id: WeaponLaserCarbineExpedition
         amount: 3
 
-- type: entity
-  id: CrateArmoryEnergyGunExpedition
-  parent:
-  - CrateFirearmsSecure
-  name: energy guns crate
-  description: Contains three energy guns. Requires Armory access to open. Unregistered.
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: StorageFill
-    contents:
-      - id: WeaponEnergyGunExpedition
-        amount: 3
+# Triad: Removes the Energy Gun from loot pools
+#- type: entity
+#  id: CrateArmoryEnergyGunExpedition
+#  parent:
+#  - CrateFirearmsSecure
+#  name: energy guns crate
+#  description: Contains three energy guns. Requires Armory access to open. Unregistered.
+#  categories: [ HideSpawnMenu ]
+#  components:
+#  - type: StorageFill
+#    contents:
+#      - id: WeaponEnergyGunExpedition
+#        amount: 3
+# Triad End
 
 - type: entity
   id: CrateArmoryPistolsExpedition

@@ -1,0 +1,112 @@
+﻿- type: microwaveMealRecipe
+  id: RecipeWeaponPlasmaCarbineUpgradedRecharger
+  name: MSO-PD HYPR MDF-R
+  result: WeaponPlasmaCarbineUpgradedRecharger
+  time: 15
+  group: Modstation
+  solids:
+    WeaponPlasmaCarbine: 1
+    ModificationKitPlasmaRecharger: 1
+    PortableRecharger: 1
+  recipeType: ModificationStation
+
+- type: microwaveMealRecipe
+  id: RecipeWeaponPlasmaCarbineUpgradedOneHand
+  name: MSO-PD HYPR MDF-O
+  result: WeaponPlasmaCarbineUpgradedOneHand
+  time: 15
+  group: Modstation
+  solids:
+    WeaponPlasmaCarbine: 1
+    ModificationKitPlasmaUtility: 1
+    WeaponSubMachineGunAtreides: 1
+  recipeType: ModificationStation
+
+- type: microwaveMealRecipe
+  id: RecipeWeaponPlasmaCarbineUpgradedOneHandRecharger
+  name: MSO-PD HYPR MDF-OR
+  result: WeaponPlasmaCarbineUpgradedOneHandRecharger
+  time: 30
+#  group: Modstation
+  solids:
+    WeaponPlasmaCarbineUpgradedRecharger: 1
+    WeaponPlasmaCarbineUpgradedOneHand: 1
+    ModificationKitPlasmaSpecial: 1
+  recipeType: ModificationStation
+
+- type: microwaveMealRecipe
+  id: RecipeWeaponPlasmaCarbineUpgradedRechargerUnmod
+  name: MSO-PD HYPR
+  result: WeaponPlasmaCarbine
+  time: 5
+  group: Modstation
+  solids:
+    WeaponPlasmaCarbineUpgradedRecharger: 1
+  recipeType: ModificationStation
+
+- type: microwaveMealRecipe
+  id: RecipeWeaponPlasmaCarbineUpgradedOneHandUnmod
+  name: MSO-PD HYPR
+  result: WeaponPlasmaCarbine
+  time: 5
+  group: Modstation
+  solids:
+    WeaponPlasmaCarbineUpgradedOneHand: 1
+  recipeType: ModificationStation
+
+- type: microwaveMealRecipe
+  id: RecipeWeaponPlasmaMagnumUpgradedRecharger
+  name: MSO-PD BDSS MDF-R
+  result: WeaponPlasmaMagnumUpgradedRecharger
+  time: 15
+  group: Modstation
+  solids:
+    WeaponPlasmaMagnum: 1
+    ModificationKitPlasmaRecharger: 1
+    PortableRecharger: 1
+  recipeType: ModificationStation
+
+- type: microwaveMealRecipe
+  id: RecipeWeaponPlasmaMagnumUpgradedBayonet
+  name: MSO-PD BDSS MDF-B
+  result: WeaponPlasmaMagnumUpgradedBayonet
+  time: 15
+  group: Modstation
+  solids:
+    WeaponPlasmaMagnum: 1
+    ModificationKitPlasmaUtility: 1
+    EnergyDaggerLoud: 1
+  recipeType: ModificationStation
+
+- type: microwaveMealRecipe
+  id: RecipeWeaponPlasmaMagnumUpgradedBayonetRecharger
+  name: MSO-PD BDSS MDF-BR
+  result: WeaponPlasmaMagnumUpgradedBayonetRecharger
+  time: 30
+#  group: Modstation
+  solids:
+    WeaponPlasmaMagnumUpgradedRecharger: 1
+    WeaponPlasmaMagnumUpgradedBayonet: 1
+    ModificationKitPlasmaSpecial: 1
+  recipeType: ModificationStation
+
+- type: microwaveMealRecipe
+  id: RecipeWeaponPlasmaMagnumUpgradedRechargerUnmod
+  name: MSO-PD BDSS
+  result: WeaponPlasmaMagnum
+  time: 5
+  group: Modstation
+  solids:
+    WeaponPlasmaMagnumUpgradedRecharger: 1
+  recipeType: ModificationStation
+
+- type: microwaveMealRecipe
+  id: RecipeWeaponPlasmaMagnumUpgradedBayonetUnmod
+  name: MSO-PD BDSS
+  result: WeaponPlasmaMagnum
+  time: 5
+  group: Modstation
+  solids:
+    WeaponPlasmaMagnumUpgradedBayonet: 1
+  recipeType: ModificationStation
+

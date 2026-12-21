@@ -199,6 +199,13 @@ public sealed partial class GuideMicrowaveEmbed : PanelContainer, IDocumentTag, 
             AppendMachineTexture("/Textures/_NF/Structures/Machines/medical_assembler.rsi", "mediwave-base");
             processingTypes.Add(Loc.GetString("guidebook-food-processing-type-medical-assembler"));
         }
+        // Triad: Adds the modification station sprite and proper verbage to the modstation recipes
+        if (recipeType.HasFlag(MicrowaveRecipeType.ModificationStation))
+        {
+            AppendMachineTexture("/Textures/_Triad/Structure/Machines/modification_station.rsi", "icon");
+            processingTypes.Add(Loc.GetString("guidebook-food-processing-type-modification-station"));
+        }
+        // Triad End
         var processingTypeString = string.Join('/', processingTypes);
         var msg = new FormattedMessage();
         msg.AddMarkupOrThrow(Loc.GetString("guidebook-food-processing-cooking", ("processingTypes", processingTypeString), ("time", recipe.CookTime)));

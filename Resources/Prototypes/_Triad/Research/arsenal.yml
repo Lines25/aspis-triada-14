@@ -1,0 +1,42 @@
+﻿- type: technology
+  id: MercArmementPlasma
+  name: research-technology-merc-armament-plasma-weaponry
+  entityIcon: WeaponPlasmaCarbine
+  discipline: Arsenal
+  tier: 2
+  cost: 15000
+  recipeUnlocks:
+  - WeaponPlasmaCarbine
+  - WeaponPlasmaMagnum
+  technologyPrerequisites:
+  - BasicParts
+  position: 2, 5
+
+- type: technology
+  id: MercArmementPlasmaUnstable
+  name: research-technology-merc-armament-plasma-unstable
+  entityIcon: PlasmaCartridgeCarbineUnstable
+  discipline: Arsenal
+  tier: 2
+  cost: 7500
+  recipeUnlocks:
+  - PlasmaCartridgeCarbineUnstable
+  - PlasmaCartridgeMagnumUnstable
+  technologyPrerequisites:
+  - MercArmementPlasma
+  position: 3, 5
+
+- type: technology
+  id: MercArmementPlasmaUprades
+  name: research-technology-merc-armament-plasma-upgrades
+  entityIcon: ModificationKitPlasmaRecharger
+  discipline: Arsenal
+  tier: 3
+  cost: 10000
+  recipeUnlocks:
+  - ModificationKitPlasmaRecharger
+  - ModificationKitPlasmaUtility
+  technologyPrerequisites:
+  - MercArmementPlasmaUnstable
+  - MechanicalCompression
+  position: 4, 5

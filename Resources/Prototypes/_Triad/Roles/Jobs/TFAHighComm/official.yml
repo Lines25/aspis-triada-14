@@ -41,6 +41,6 @@
   equipment: # clothing comes from the JobTfaHighCommandRep loadout
     id: TfaHighComPda
     ears: ClothingHeadsetAltHighCommand
-    belt: WeaponEnergyRevolver
+    belt: WeaponPlasmaPeashooter
     pocket1: BoxFolderBlack
     pocket2: LuxuryPen

@@ -9,15 +9,17 @@
     - id: WeaponPistolAnaconda
       amount: 1
 
-- type: entity
-  parent: WeaponCaseShort
-  id: WeaponCaseShortEg4
-  suffix: Dungeon, EG-4
-  components:
-  - type: StorageFill
-    contents:
-    - id: WeaponEnergyRevolver
-      amount: 1
+# Triad: Removes the EG-4
+#- type: entity
+#  parent: WeaponCaseShort
+#  id: WeaponCaseShortEg4
+#  suffix: Dungeon, EG-4
+#  components:
+#  - type: StorageFill
+#    contents:
+#    - id: WeaponEnergyRevolver
+#      amount: 1
+# Triad End
 
 # Longarms
 

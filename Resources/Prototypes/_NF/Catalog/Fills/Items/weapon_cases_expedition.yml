@@ -457,15 +457,17 @@
     - id: WeaponLaserCarbineExpedition
       amount: 1
 
-- type: entity
-  parent: WeaponCaseLong
-  id: WeaponCaseLongEnergyGunExpedition
-  suffix: Dungeon, Energy Gun
-  components:
-  - type: StorageFill
-    contents:
-    - id: WeaponEnergyGunExpedition
-      amount: 1
+# Triad: Removes the Energy Gun from the loot pool
+#- type: entity
+#  parent: WeaponCaseLong
+#  id: WeaponCaseLongEnergyGunExpedition
+#  suffix: Dungeon, Energy Gun
+#  components:
+#  - type: StorageFill
+#    contents:
+#    - id: WeaponEnergyGunExpedition
+#      amount: 1
+# Triad End
 
 - type: entity
   parent: WeaponCaseShort

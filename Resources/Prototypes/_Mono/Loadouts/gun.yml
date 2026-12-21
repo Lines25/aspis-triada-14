@@ -272,12 +272,14 @@
 
 # Energy
 
-- type: loadout #Energy Gun
-  id: MercenaryEnergyGunLoadout
-  price: 5000
-  storage:
-    back:
-    - WeaponEnergyGunPMC
+# Triad: Removes the Energy Gun from the Loadout
+#- type: loadout #Energy Gun
+#  id: MercenaryEnergyGunLoadout
+#  price: 5000
+#  storage:
+#    back:
+#    - WeaponEnergyGunPMC
+# Triad End
 
 - type: loadout #Laser Carbine
   id: MercenaryLaserCarbineLoadout
@@ -489,12 +491,14 @@
     back:
     - WeaponDisablerSMG
 
-- type: loadout #Energy Gun
-  id: SecurityGuardEnergyGunLoadout
-  price: 0
-  storage:
-    back:
-    - WeaponEnergyGun
+# Triad: Removes the Energy Gun from the Loadout
+#- type: loadout #Energy Gun
+#  id: SecurityGuardEnergyGunLoadout
+#  price: 0
+#  storage:
+#    back:
+#    - WeaponEnergyGun
+# Triad End
 
 # Sidearms
 
@@ -709,11 +713,13 @@
 
 # Energy
 
-- type: loadout #Energy Gun
-  id: FactionEnergyGunLoadout
-  price: 0
-  equipment:
-    suitstorage: WeaponEnergyGun
+# Triad: Removes the Energy Gun from the Loadout
+#- type: loadout #Energy Gun
+#  id: FactionEnergyGunLoadout
+#  price: 0
+#  equipment:
+#    suitstorage: WeaponEnergyGun
+# Triad End
 
 - type: loadout #Energy Recharger Flatpack
   id: FactionRechargerLoadout

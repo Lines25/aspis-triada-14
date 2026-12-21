@@ -19,7 +19,7 @@
   - SecurityGuardKammererLoadout
   - SecurityGuardEnforcerLoadout
   - SecurityGuardDisablerSMGLoadout
-  - SecurityGuardEnergyGunLoadout
+#  - SecurityGuardEnergyGunLoadout Triad: Removes the Energy Gun from the Loadout
 
 - type: loadoutGroup
   id: SecurityGuardPistol

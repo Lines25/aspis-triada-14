@@ -85,6 +85,7 @@ namespace Content.Shared.Kitchen
         Oven = 2,
         Assembler = 4,
         MedicalAssembler = 8,
+        ModificationStation = 16,
     }
 
     public sealed class MicrowaveRecipeTypeFlags { }

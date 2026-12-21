@@ -151,11 +151,13 @@
   categories: [ HideSpawnMenu ]
   id: WeaponLaserSvalinnExpedition
 
-- type: entity
-  parent:
-  - WeaponEnergyGun
-  categories: [ HideSpawnMenu ]
-  id: WeaponEnergyGunExpedition
+# Triad: Removes the Energy Gun from the loot pool
+#- type: entity
+#  parent:
+#  - WeaponEnergyGun
+#  categories: [ HideSpawnMenu ]
+#  id: WeaponEnergyGunExpedition
+# Triad End
 
 - type: entity
   name: laser carbine

@@ -1,10 +1,10 @@
 meta:
   format: 7
   category: Grid
-  engineVersion: 289.0.8
+  engineVersion: 289.0.7
   forkId: ""
   forkVersion: ""
-  time: 12/05/2026 20:40:10
+  time: 12/17/2026 19:27:58
   entityCount: 13322
 maps: []
 grids:
@@ -106,6 +106,8 @@ entities:
     components:
     - type: MetaData
       name: Auric Citadel
+    - type: Transform
+      parent: invalid
     - type: MapGrid
       chunks:
         0,0:
@@ -299,10 +301,10 @@ entities:
     - type: ThermalSignature
     - type: SpreaderGrid
       spreadQueues:
-        MetalFoam: []
-        Kudzu: []
-        Smoke: []
         Puddle: []
+        MetalFoam: []
+        Smoke: []
+        Kudzu: []
     - type: Shuttle
       dampingModifier: 0.25
     - type: GridPathfinding
@@ -20073,7 +20075,7 @@ entities:
       pos: 19.5,-37.5
     - type: Door
       state: Opening
-      secondsUntilStateChange: -98309.375
+      secondsUntilStateChange: -98387.38
     - type: DeviceLinkSource
       lastSignals:
         DoorStatus: True
@@ -20223,7 +20225,7 @@ entities:
       pos: -11.5,0.5
     - type: Door
       state: Opening
-      secondsUntilStateChange: -98098.18
+      secondsUntilStateChange: -98176.19
     - type: DeviceLinkSource
       lastSignals:
         DoorStatus: True
@@ -20433,7 +20435,7 @@ entities:
       pos: 14.5,2.5
     - type: Door
       state: Opening
-      secondsUntilStateChange: -44143.996
+      secondsUntilStateChange: -44222.008
     - type: DeviceLinkSource
       lastSignals:
         DoorStatus: True
@@ -103346,19 +103348,7 @@ entities:
     components:
     - type: Transform
       parent: 1
-      pos: 14.413578,20.755352
-- proto: WeaponEnergyRevolver
-  entities:
-  - uid: 13139
-    components:
-    - type: Transform
-      parent: 1
-      pos: 14.715661,20.567852
-  - uid: 13140
-    components:
-    - type: Transform
-      parent: 1
-      pos: 14.319828,20.588686
+      pos: 14.539459,20.853191
 - proto: WeaponEnergyShotgun
   entities:
   - uid: 13141
@@ -103732,6 +103722,18 @@ entities:
       parent: 10069
     - type: Physics
       canCollide: False
+- proto: WeaponPlasmaPeashooter
+  entities:
+  - uid: 13139
+    components:
+    - type: Transform
+      parent: 1
+      pos: 14.414459,20.57522
+  - uid: 13140
+    components:
+    - type: Transform
+      parent: 1
+      pos: 14.726959,20.38064
 - proto: WeaponRevolverMatebaAP
   entities:
   - uid: 13172

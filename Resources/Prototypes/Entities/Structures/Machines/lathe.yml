@@ -275,6 +275,7 @@
     - SmartGun # Goobstation
     # Einstein Engines Packs
     - Translators
+    - UpgradeKitsPlasma # Triad
   - type: EmagLatheRecipes
     emagDynamicPacks:
     - DynamicAmmoRecipePack

@@ -48,6 +48,12 @@
 - type: Tag
   id: ShortMagazine12_gaugeBuckshot
 
+- type: Tag
+  id: PlasmaCartridgeCarbine
+
+- type: Tag
+  id: PlasmaCartridgeMagnum
+
 # Ammo Boxes
 
 - type: Tag

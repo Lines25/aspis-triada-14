@@ -404,3 +404,7 @@ ClothingBeltMecranaryTier3Medic: ClothingBeltMercenaryTier3Medic
 ClothingBackpackDuffelMecranaryTier3Assault: ClothingBackpackDuffelMercenaryTier3Assault
 ClothingBeltMecranaryTier3Assault: ClothingBeltMercenaryTier3Assault
 ClothingBackpackDuffelMecranaryTier4Captain: ClothingBackpackDuffelMercenaryTier4Captain
+
+# 2026-12-17
+WeaponEnergyGun: null
+WeaponEnergyRevolver: null

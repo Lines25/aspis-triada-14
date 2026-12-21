@@ -28,15 +28,17 @@
   - ContractorSpecialGunSquire # Triad
 
 
-- type: loadout
-  id: ContractorSpecialGunEg4
-  name: EG-4 gun case
-  effects:
-  - !type:GroupLoadoutEffect
-    proto: MonoCivTSFVet
-  price: 25000
-  inhand:
-  - WeaponCaseShortEg4Registered
+# Triad: Removes the EG-4 from Loadout
+#- type: loadout
+#  id: ContractorSpecialGunEg4
+#  name: EG-4 gun case
+#  effects:
+#  - !type:GroupLoadoutEffect
+#    proto: MonoCivTSFVet
+#  price: 25000
+#  inhand:
+#  - WeaponCaseShortEg4Registered
+# Triad End
 
 - type: loadout
   id: ContractorSpecialGunAnnie
