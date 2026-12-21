@@ -6925,3 +6925,27 @@ Entries:
   id: 2803
   time: '2026-12-20T21:43:50.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/944
+- author: BoskiYourk
+  changes:
+    - type: Add
+      message: >-
+        Added the MSO-PD BDSS and upgrades, MSO-PD HYPR and upgrades, and the
+        MSO PSHTR. They are new plasma weapons, replacements for the current
+        ones! Available in research.
+    - type: Add
+      message: >-
+        Added the modification station, a machine used to modify your equipment.
+        Useful for upgrading the new plasma weapons.
+    - type: Remove
+      message: Removed the EG-4 Energy Revolver and Energy Gun
+    - type: Fix
+      message: >-
+        Fixed magazine states for energy guns not updating while the gun
+        recharges
+    - type: Fix
+      message: >-
+        Fixed rechargers not continuing to recharge the inserted cell if its
+        power starts draining while inside
+  id: 2804
+  time: '2026-12-21T16:04:50.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/947
