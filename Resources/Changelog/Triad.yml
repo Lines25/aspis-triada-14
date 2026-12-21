@@ -7051,3 +7051,12 @@ Entries:
   id: 2807
   time: '2026-12-21T23:15:09.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/962
+- author: BoskiYourk
+  changes:
+    - type: Tweak
+      message: >-
+        Changed the Unstable BDSS projectile from a window piercing bolt to a
+        bursting bolt
+  id: 2808
+  time: '2026-12-21T23:24:52.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/965
