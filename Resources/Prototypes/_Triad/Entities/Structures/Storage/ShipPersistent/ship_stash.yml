@@ -26,7 +26,7 @@
     thresholds:
     - trigger:
         !type:DamageTrigger
-        damage: 450
+        damage: 800
       behaviors:
       - !type:DoActsBehavior
         acts: ["Destruction"]
@@ -81,7 +81,7 @@
     thresholds:
     - trigger:
         !type:DamageTrigger
-        damage: 750 # Much stronger
+        damage: 1350 # Much stronger
       behaviors:
       - !type:DoActsBehavior
         acts: ["Destruction"]
