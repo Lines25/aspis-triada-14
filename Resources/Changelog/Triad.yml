@@ -6949,3 +6949,65 @@ Entries:
   id: 2804
   time: '2026-12-21T16:04:50.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/947
+- author: rebaserHEAD, TheRealMasterChief117, DDrakov
+  changes:
+    - type: Add
+      message: >-
+        Massively overhauled the ship-save system. It is server-sided, instead
+        of client based. Select the drydock tab on the shipyard console. You can
+        buy 'berths' for your ship, which are a one-time purchase; similar to
+        deposit boxes. Berths have a maximum size, so having bigger ships will
+        need bigger berths. There are a maximum of 7 ship berths per character.
+        Ships are per-character now, instead of being global. Check the
+        guidebook for more information
+    - type: Tweak
+      message: Ships no longer delete loose items on save!
+    - type: Tweak
+      message: Ship stashes are no longer limited per ship
+    - type: Remove
+      message: >-
+        Artifacts no longer save in deposit boxes. This is an unfortunate side
+        effect of how deposit boxes save xeno artifact effects. Items stored
+        inside of storage artifacts are NOT deleted. Artifacts can still be
+        stored inside of ships
+    - type: Add
+      message: >-
+        Added the drydock tax system. You are taxed per the amount of hazards
+        (think slipping hazards, fissile uranium, explosives, or dangerous
+        generators), which is "how hard your ship would be to store". You
+        receive a tax report upon storing your ship.
+    - type: Tweak
+      message: >-
+        Drydock taxes only apply one time during the same round, meaning you can
+        retrieve and store a certain ship as many times as you want without
+        being taxed within that round.
+    - type: Add
+      message: >-
+        Added the lobby ship save interface. This is an interface that allows
+        you to manage, delete, and transfer ships to one of your other
+        characters!
+    - type: Tweak
+      message: A single user can now only have 2 ships out in space at one time.
+    - type: Remove
+      message: Trash and puddles no longer spawn when you load a saved ship.
+    - type: Add
+      message: >-
+        Added the 'shuttle statistics' PDA cartridge to loadouts! This
+        application allows you to see stats of your shuttles, such as their
+        size, class, and names. More statistics will be added to this in the
+        future, like thermal signatures.
+    - type: Tweak
+      message: >-
+        The shipyard guidebook has been tweaked extensively. Two new tabs
+        pertaining to ship saving have also been added to the guidebook.
+    - type: Fix
+      message: Fixed breaking euclidean physics with carrier consoles
+    - type: Add
+      message: >-
+        Added a carrier console purchase to the Auric Trade Center and Edison
+        Power Plant cargo request computers!
+    - type: Tweak
+      message: Increased the max limit of safety deposit boxes from 5 to 8
+  id: 2805
+  time: '2026-12-21T17:57:26.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/757
