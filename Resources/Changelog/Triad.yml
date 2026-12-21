@@ -7036,3 +7036,18 @@ Entries:
   id: 2806
   time: '2026-12-21T21:56:51.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/885
+- author: >-
+    wonderfulnewworld, DuckManZach, mirrorcult, Nemanja, Flareguy,
+    sowelipililimute, Centronias, jessicamaybe, redmushie
+  changes:
+    - type: Add
+      message: Added interaction particles to add clarity to what people are doing.
+    - type: Add
+      message: Many electrical things will spark when damaged.
+    - type: Add
+      message: Added sparks for RCDs/RPDs, igniters, and welders turning on!
+    - type: Add
+      message: Pulling now has a unique particle effect.
+  id: 2807
+  time: '2026-12-21T23:15:09.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/962
