@@ -33,16 +33,16 @@
         hard: False
   - type: Ammo
   - type: Projectile
+    soundHit:
+      collection: MeatLaserImpact
+      params:
+        variation: 0.15
   - type: AddPlasmaBurningOnHit
     damage:
       types:
         Heat: 5
         Caustic: 5
         Structural: 35
-    soundHit:
-      collection: MeatLaserImpact
-      params:
-        variation: 0.15
     color: "#fffff0"
     duration: 17
     armorPenetration: 0.65
