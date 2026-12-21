@@ -1,6 +1,6 @@
 ﻿- type: latheRecipe
-  id: PlasmaCartridgeCarbine
-  result: PlasmaCartridgeCarbine
+  id: PlasmaCartridgeHYPR
+  result: PlasmaCartridgeHYPR
   categories:
   - Ammo
   - Energy
@@ -11,8 +11,8 @@
     Copper: 200
 
 - type: latheRecipe
-  id: PlasmaCartridgeMagnum
-  result: PlasmaCartridgeMagnum
+  id: PlasmaCartridgeBDSS
+  result: PlasmaCartridgeBDSS
   categories:
   - Ammo
   - Energy
@@ -25,8 +25,8 @@
 # Unstable Cartridges
 
 - type: latheRecipe
-  id: PlasmaCartridgeCarbineUnstable
-  result: PlasmaCartridgeCarbineUnstable
+  id: PlasmaCartridgeHYPRUnstable
+  result: PlasmaCartridgeHYPRUnstable
   categories:
   - Ammo
   - Energy
@@ -39,8 +39,8 @@
     Uranium: 200
 
 - type: latheRecipe
-  id: PlasmaCartridgeMagnumUnstable
-  result: PlasmaCartridgeMagnumUnstable
+  id: PlasmaCartridgeBDSSUnstable
+  result: PlasmaCartridgeBDSSUnstable
   categories:
   - Ammo
   - Energy

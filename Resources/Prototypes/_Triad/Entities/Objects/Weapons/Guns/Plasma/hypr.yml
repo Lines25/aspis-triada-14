@@ -1,14 +1,14 @@
 ﻿- type: entity
   parent: WeaponPlasmaBase
-  id: WeaponPlasmaCarbine
+  id: WeaponPlasmaHYPR
   name: MSO-PD HYPR
-  description: A high fire-rate plasma-spewing carbine created from MSO brand schematics purchased by the TFA for civilian use.
+  description: A high fire-rate plasma-spewing machine carbine created from MSO brand schematics purchased by the TFA for civilian use.
   components:
   - type: Item
     size: Large
-    sprite: _Triad/Objects/Weapons/Guns/Plasma/Carbine/carbine_player_32x.rsi
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/HYPR/hypr_player_32x.rsi
   - type: Sprite
-    sprite: _Triad/Objects/Weapons/Guns/Plasma/Carbine/carbine_icon.rsi
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/HYPR/hypr_icon.rsi
     layers:
     - state: base
       map: ["enum.GunVisualLayers.Base"]
@@ -18,7 +18,7 @@
       map: ["enum.GunVisualLayers.MagUnshaded"]
       shader: unshaded
   - type: Clothing
-    sprite: _Triad/Objects/Weapons/Guns/Plasma/Carbine/carbine_player_32x.rsi
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/HYPR/hypr_player_32x.rsi
     quickEquip: false
     slots:
     - Back
@@ -43,27 +43,27 @@
   - type: ItemSlots
     slots:
       gun_magazine:
-        startingItem: PlasmaCartridgeCarbine
+        startingItem: PlasmaCartridgeHYPR
         insertSound: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
         ejectSound: /Audio/Weapons/Guns/MagOut/batrifle_magout.ogg
         priority: 1
         whitelist:
           tags:
-          - PlasmaCartridgeCarbine
+          - PlasmaCartridgeHYPR
         whitelistFailPopup: gun-magazine-whitelist-fail
   - type: ContainerContainer
     containers:
       gun_magazine: !type:ContainerSlot
 
 - type: entity
-  parent: WeaponPlasmaCarbine
-  id: WeaponPlasmaCarbineUpgradedRecharger
+  parent: WeaponPlasmaHYPR
+  id: WeaponPlasmaHYPRUpgradedRecharger
   name: MSO-PD HYPR MDF-R
   suffix: recharger
-  description: A high fire-rate plasma-spewing carbine created from MSO brand schematics purchased by the TFA for civilian use. This one has been modified with parts from a portable recharger, allowing it to recharge the cartridge inserted into it.
+  description: A high fire-rate plasma-spewing machine carbine created from MSO brand schematics purchased by the TFA for civilian use. This one has been modified with parts from a portable recharger, allowing it to recharge the cartridge inserted into it.
   components:
   - type: Sprite
-    sprite: _Triad/Objects/Weapons/Guns/Plasma/Carbine/carbine_icon_recharger.rsi
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/HYPR/hypr_icon_recharger.rsi
     layers:
     - state: base
       map: ["enum.GunVisualLayers.Base"]
@@ -88,16 +88,16 @@
 
 - type: entity
   parent: WeaponPlasmaBase
-  id: WeaponPlasmaCarbineUpgradedOneHand
+  id: WeaponPlasmaHYPRUpgradedOneHand
   name: MSO-PD HYPR MDF-O
   suffix: one-handed
-  description: A high fire-rate plasma-spewing carbine created from MSO brand schematics purchased by the TFA for civilian use. This one has been modified with parts from an Atreides, making it easier to handle while holding it with only one hand.
+  description: A high fire-rate plasma-spewing machine carbine created from MSO brand schematics purchased by the TFA for civilian use. This one has been modified with parts from an Atreides, making it easier to handle while holding it with only one hand.
   components:
   - type: Item
     size: Large
-    sprite: _Triad/Objects/Weapons/Guns/Plasma/Carbine/carbine_player_32x.rsi
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/HYPR/hypr_player_32x.rsi
   - type: Sprite
-    sprite: _Triad/Objects/Weapons/Guns/Plasma/Carbine/carbine_icon.rsi
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/HYPR/hypr_icon.rsi
     layers:
     - state: base
       map: ["enum.GunVisualLayers.Base"]
@@ -107,7 +107,7 @@
       map: ["enum.GunVisualLayers.MagUnshaded"]
       shader: unshaded
   - type: Clothing
-    sprite: _Triad/Objects/Weapons/Guns/Plasma/Carbine/carbine_player_32x.rsi
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/HYPR/hypr_player_32x.rsi
     quickEquip: false
     slots:
     - Back
@@ -129,27 +129,27 @@
   - type: ItemSlots
     slots:
       gun_magazine:
-        startingItem: PlasmaCartridgeCarbine
+        startingItem: PlasmaCartridgeHYPR
         insertSound: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
         ejectSound: /Audio/Weapons/Guns/MagOut/batrifle_magout.ogg
         priority: 1
         whitelist:
           tags:
-          - PlasmaCartridgeCarbine
+          - PlasmaCartridgeHYPR
         whitelistFailPopup: gun-magazine-whitelist-fail
   - type: ContainerContainer
     containers:
       gun_magazine: !type:ContainerSlot
 
 - type: entity
-  parent: WeaponPlasmaCarbineUpgradedOneHand
-  id: WeaponPlasmaCarbineUpgradedOneHandRecharger
+  parent: WeaponPlasmaHYPRUpgradedOneHand
+  id: WeaponPlasmaHYPRUpgradedOneHandRecharger
   name: MSO-PD HYPR MDF-OR
   suffix: one-handed, recharger
-  description: A high fire-rate plasma-spewing carbine created from MSO brand schematics purchased by the TFA for civilian use. This one has some how been modified to both be easy to handle with only one hand and recharge the inserted cartridge.
+  description: A high fire-rate plasma-spewing machine carbine created from MSO brand schematics purchased by the TFA for civilian use. This one has some how been modified to both be easy to handle with only one hand and recharge the inserted cartridge.
   components:
   - type: Sprite
-    sprite: _Triad/Objects/Weapons/Guns/Plasma/Carbine/carbine_icon_recharger.rsi
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/HYPR/hypr_icon_recharger.rsi
     layers:
     - state: base
       map: ["enum.GunVisualLayers.Base"]

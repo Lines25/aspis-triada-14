@@ -173,25 +173,52 @@
     spread: 15
 
 - type: entity
-  parent: BulletPlasmaMediumTriad
-  id: BulletPlasmaPierce
+  parent: BulletPlasmaLight
+  id: BulletPlasmaBusrtFragment
+  name: bursted plasma bolt
   categories: [ HideSpawnMenu ]
-  name: piercing plasma bolt
+  components:
+  - type: Projectile
+    deleteOnCollide: true
+    damage:
+      types:
+        Heat: 3
+        Caustic: 2
+  - type: AddPlasmaBurningOnHit
+    damage:
+      types:
+        Heat: 4
+        Caustic: 3
+        Structural: 15
+    color: "#fffff0"
+    duration: 10
+    armorPenetration: 0.65
+    addStacks: 5
+  - type: TimedDespawn
+    lifetime: 0.2
+
+- type: entity
+  parent: [BulletPlasmaMediumTriad, BaseBulletTrigger]
+  id: BulletPlasmaBursting
+  categories: [ HideSpawnMenu ]
+  name: bursting plasma bolt
   components:
   - type: Sprite
     sprite: _Triad/Objects/Weapons/Guns/Projectiles/plasma_projectiles.rsi
     layers:
-    - state: pierce
+    - state: heavy
       shader: unshaded
   - type: PointLight
     enabled: true
     color: "#d48849"
+    radius: 4
+    energy: 4
   - type: Projectile
     impactEffect: BulletImpactEffectPlasma
     damage:
       types:
-        Heat: 17
-        Caustic: 8
+        Heat: 20
+        Caustic: 10
   - type: AddPlasmaBurningOnHit
     damage:
       types:
@@ -201,17 +228,16 @@
     color: "#fffff0"
     duration: 17
     armorPenetration: 0.65
-    addStacks: 2
+    addStacks: 1
     whitelist:
       components:
       - HumanoidAppearance
       - PlasmaBurnEligible
-  - type: Fixtures
-    fixtures:
-      projectile:
-        shape:
-          !type:PhysShapeAabb
-          bounds: "-0.1,-0.1,0.1,0.1"
-        hard: false
-        mask:
-        - Opaque
+  - type: ProjectileGrenade
+    fillPrototype: BulletPlasmaBusrtFragment
+    capacity: 12
+  - type: TriggerOnCollide
+    fixtureID: projectile
+  - type: ContainerContainer
+    containers:
+      cluster-payload: !type:Container

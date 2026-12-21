@@ -46,8 +46,8 @@
 
 - type: latheRecipe
   parent: BaseWeaponRecipeLong
-  id: WeaponPlasmaCarbine
-  result: WeaponPlasmaCarbine
+  id: WeaponPlasmaHYPR
+  result: WeaponPlasmaHYPR
   categories:
   - Energy
   - Rifles
@@ -60,8 +60,8 @@
 
 - type: latheRecipe
   parent: BaseWeaponRecipeLong
-  id: WeaponPlasmaMagnum
-  result: WeaponPlasmaMagnum
+  id: WeaponPlasmaBDSS
+  result: WeaponPlasmaBDSS
   categories:
   - Energy
   - Rifles

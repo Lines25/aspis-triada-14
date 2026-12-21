@@ -4,7 +4,7 @@
   id: UplinkSecurityPeashooter
   name:  uplink-security-peashooter-name
   description: uplink-security-peashooter-desc
-  productEntity: WeaponPlasmaPeashooter
+  productEntity: WeaponPlasmaPSHTR
   cost:
     TriadCommerceCredit: 35
   categories:

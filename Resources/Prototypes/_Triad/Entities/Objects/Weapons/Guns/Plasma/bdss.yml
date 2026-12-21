@@ -1,11 +1,11 @@
 ﻿- type: entity
   parent: WeaponPlasmaBase
-  id: WeaponPlasmaMagnum
+  id: WeaponPlasmaBDSS
   name: MSO-PD BDSS
   description: A heavy-hitting plasma-spewing magnum created from MSO brand schematics purchased by the TFA for civilian use.
   components:
   - type: Sprite
-    sprite: _Triad/Objects/Weapons/Guns/Plasma/Magnum/magnum_icon.rsi
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/BDSS/bdss_icon.rsi
     layers:
     - state: base
       map: ["enum.GunVisualLayers.Base"]
@@ -15,7 +15,7 @@
       map: ["enum.GunVisualLayers.MagUnshaded"]
       shader: unshaded
   - type: Clothing
-    sprite: _Triad/Objects/Weapons/Guns/Plasma/Magnum/magnum_player_32x.rsi
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/BDSS/bdss_player_32x.rsi
     quickEquip: false
     slots:
     - Back
@@ -26,7 +26,7 @@
     shape:
     - 0,0,1,0
     - 0,1,0,1
-    sprite: _Triad/Objects/Weapons/Guns/Plasma/Magnum/magnum_player_32x.rsi
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/BDSS/bdss_player_32x.rsi
   - type: Gun
     selectedMode: SemiAuto
     fireRate: 1.5
@@ -37,27 +37,27 @@
   - type: ItemSlots
     slots:
       gun_magazine:
-        startingItem: PlasmaCartridgeMagnum
+        startingItem: PlasmaCartridgeBDSS
         insertSound: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
         ejectSound: /Audio/Weapons/Guns/MagOut/batrifle_magout.ogg
         priority: 1
         whitelist:
           tags:
-          - PlasmaCartridgeMagnum
+          - PlasmaCartridgeBDSS
         whitelistFailPopup: gun-magazine-whitelist-fail
   - type: ContainerContainer
     containers:
       gun_magazine: !type:ContainerSlot
 
 - type: entity
-  parent: WeaponPlasmaMagnum
-  id: WeaponPlasmaMagnumUpgradedRecharger
+  parent: WeaponPlasmaBDSS
+  id: WeaponPlasmaBDSSUpgradedRecharger
   name: MSO-PD BDSS MDF-R
   suffix: recharger
   description: A heavy-hitting plasma-spewing magnum created from MSO brand schematics purchased by the TFA for civilian use. This one has been modified with parts from a portable recharger, allowing it to recharge the cartridge inserted into it.
   components:
   - type: Sprite
-    sprite: _Triad/Objects/Weapons/Guns/Plasma/Magnum/magnum_icon_recharger.rsi
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/BDSS/bdss_icon_recharger.rsi
     layers:
     - state: base
       map: ["enum.GunVisualLayers.Base"]
@@ -81,14 +81,14 @@
   - type: PowerChargerVisuals
 
 - type: entity
-  parent: [WeaponPlasmaMagnum, BaseMeleeWeaponEnergy]
-  id: WeaponPlasmaMagnumUpgradedBayonet
+  parent: [WeaponPlasmaBDSS, BaseMeleeWeaponEnergy]
+  id: WeaponPlasmaBDSSUpgradedBayonet
   name: MSO-PD BDSS MDF-B
   suffix: bayonet
   description: A heavy-hitting plasma-spewing magnum created from MSO brand schematics purchased by the TFA for civilian use. This one has been modified with parts from an energy dagger, adding a plasma bayonet to the front of the gun.
   components:
   - type: Sprite
-    sprite: _Triad/Objects/Weapons/Guns/Plasma/Magnum/magnum_bayonet.rsi
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/BDSS/bdss_bayonet.rsi
     offset: 0.25,0
     layers:
     - state: base
@@ -103,13 +103,13 @@
       shader: unshaded
       map: [ "blade" ]
   - type: Clothing
-    sprite: _Triad/Objects/Weapons/Guns/Plasma/Magnum/magnum_player_32x.rsi
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/BDSS/bdss_player_32x.rsi
   - type: Item
     size: Small
     shape:
     - 0,0,1,0
     - 0,1,0,1
-    sprite: _Triad/Objects/Weapons/Guns/Plasma/Magnum/magnum_bayonet.rsi
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/BDSS/bdss_bayonet.rsi
   - type: MagazineAmmoProvider
   - type: ItemToggle
     soundActivate:
@@ -162,14 +162,14 @@
     colorOptions: []
 
 - type: entity
-  parent: WeaponPlasmaMagnumUpgradedBayonet
-  id: WeaponPlasmaMagnumUpgradedBayonetRecharger
+  parent: WeaponPlasmaBDSSUpgradedBayonet
+  id: WeaponPlasmaBDSSUpgradedBayonetRecharger
   name: MSO-PD BDSS MDF-BR
   suffix: bayonet, recharger
   description: A heavy-hitting plasma-spewing magnum created from MSO brand schematics purchased by the TFA for civilian use. This one has some how been modified to both have a bayonet on the front and recharge the inserted cartridge.
   components:
   - type: Sprite
-    sprite: _Triad/Objects/Weapons/Guns/Plasma/Magnum/magnum_bayonet_recharger.rsi
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/BDSS/bdss_bayonet_recharger.rsi
     offset: 0.25,0
     layers:
     - state: base

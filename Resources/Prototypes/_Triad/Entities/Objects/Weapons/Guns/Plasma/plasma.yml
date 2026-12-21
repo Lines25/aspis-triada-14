@@ -26,12 +26,12 @@
 
 - type: entity
   parent: [WeaponPlasmaBase, BaseFactionGearTDFT2, BaseShipContrabandPermittableTdf]
-  id: WeaponPlasmaPeashooter
+  id: WeaponPlasmaPSHTR
   name: MSO PSHTR PSTL-R
   description: A burst-fire plasma-spewing sidearm capable of self internal plasma production; it's created from MSO brand schematics purchased by the TDF for military use.
   components:
   - type: Sprite
-    sprite: _Triad/Objects/Weapons/Guns/Plasma/peashooter.rsi
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/pshtr.rsi
     layers:
     - state: base
       map: ["enum.GunVisualLayers.Base"]
@@ -39,7 +39,7 @@
       map: ["enum.GunVisualLayers.MagUnshaded"]
       shader: unshaded
   - type: Clothing
-    sprite: _Triad/Objects/Weapons/Guns/Plasma/peashooter.rsi
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/pshtr.rsi
     quickEquip: false
     slots:
     - Belt

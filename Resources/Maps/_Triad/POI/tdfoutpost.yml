@@ -103722,7 +103722,7 @@ entities:
       parent: 10069
     - type: Physics
       canCollide: False
-- proto: WeaponPlasmaPeashooter
+- proto: WeaponPlasmaPSHTR
   entities:
   - uid: 13139
     components:
