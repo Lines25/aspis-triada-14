@@ -48,6 +48,7 @@
     - MedTekCartridge
     - AstroNavCartridge
     - TriTalkCartridge # Triad
+    - ShuttleStatisticsCartridge # Triad
 
 - type: entity
   parent: NavyCaptainPDA

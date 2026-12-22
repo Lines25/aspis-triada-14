@@ -107,6 +107,7 @@
       - BountyContractsCartridge # Frontier
       - AstroNavCartridge # Frontier
       - TriTalkCartridge # Triad
+      - ShuttleStatisticsCartridge # Triad
     cartridgeSlot:
       priority: -1
       name: device-pda-slot-component-slot-name-cartridge
@@ -185,6 +186,7 @@
     - AstroNavCartridge # Frontier
     - WantedListCartridge
     - TriTalkCartridge # Triad
+    - ShuttleStatisticsCartridge # Triad
 
 - type: entity
   parent: BasePDA
@@ -201,6 +203,7 @@
     - AstroNavCartridge # Frontier
     - MedTekCartridge
     - TriTalkCartridge # Triad
+    - ShuttleStatisticsCartridge # Triad
   # End Frontier
 
 - type: entity
@@ -915,6 +918,7 @@
     - WantedListCartridge
     - LogProbeCartridge
     - TriTalkCartridge # Triad
+    - ShuttleStatisticsCartridge # Triad
 
 - type: entity
   parent: BaseSecurityPDA
@@ -986,6 +990,7 @@
       - LogProbeCartridge
       - AstroNavCartridge
       - TriTalkCartridge # Triad
+      - ShuttleStatisticsCartridge # Triad
 
 - type: entity
   parent: CentcomPDA
@@ -1018,6 +1023,7 @@
       - MedTekCartridge
       - AstroNavCartridge
       - TriTalkCartridge # Triad
+      - ShuttleStatisticsCartridge # Triad
   - type: Tag #  Ignore Chameleon tags
     tags:
     - DoorBumpOpener
@@ -1170,6 +1176,7 @@
       - AstroNavCartridge
       - MailMetricsCartridge # Frontier
       - TriTalkCartridge # Triad
+      - ShuttleStatisticsCartridge # Triad
   - type: Geiger # Mono
     showExamine: true
     showControl: true
@@ -1350,6 +1357,7 @@
     - WantedListCartridge
     - LogProbeCartridge
     - TriTalkCartridge # Triad
+    - ShuttleStatisticsCartridge # Triad
 
 - type: entity
   parent: BaseMedicalPDA
@@ -1378,6 +1386,7 @@
     - WantedListCartridge
     - MedTekCartridge
     - TriTalkCartridge # Triad
+    - ShuttleStatisticsCartridge # Triad
 
 - type: entity
   parent: ClownPDA
