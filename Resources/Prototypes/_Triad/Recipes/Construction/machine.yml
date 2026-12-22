@@ -1,7 +1,7 @@
 - type: construction
   id: CivilianStorageStash
   name: civilian storage stash
-  description: Miscellaneous everyday supplies and personal items. Preserves stored items across ship deployments.
+  description: Miscellaneous everyday supplies and personal items.
   graph: CivilianStorageStashGraph
   startNode: start
   targetNode: CivilianStorageStashNode
@@ -18,7 +18,7 @@
 - type: construction
   id: MilitaryStorageStash
   name: military storage stash
-  description: A reinforced flatpack storage unit for secure operations. Preserves stored items across ship deployments.
+  description: A reinforced flatpack storage unit for secure operations.
   graph: MilitaryStorageStashGraph
   startNode: start
   targetNode: MilitaryStorageStashNode
@@ -35,7 +35,7 @@
 - type: construction
   id: MedicalSecureStorage
   name: medical sanitized stash
-  description: Sterile stash of clean medical supplies. Preserves stored items across ship deployments.
+  description: Sterile stash of clean medical supplies.
   graph: MedicalSecureStorageGraph
   startNode: start
   targetNode: MedicalSecureStorageNode
@@ -52,7 +52,7 @@
 - type: construction
   id: BotanicalStorageUnit
   name: botanical greenhouse stash
-  description: Assorted seeds, plants, and gardening gear stash. Contents are securely preserved across ship operations.
+  description: Assorted seeds, plants, and gardening gear stash.
   graph: BotanicalStorageUnitGraph
   startNode: start
   targetNode: BotanicalStorageUnitNode
@@ -69,7 +69,7 @@
 - type: construction
   id: FuelStorageStash
   name: fuel stash
-  description: Wall locker to hold all of your fuel needs. Preserves stored items across ship deployments.
+  description: Wall locker to hold all of your fuel needs.
   graph: FuelStorageStashGraph
   startNode: start
   targetNode: FuelStorageStashNode
