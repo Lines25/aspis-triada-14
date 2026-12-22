@@ -7071,3 +7071,22 @@ Entries:
   id: 2809
   time: '2026-12-22T18:35:12.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/971
+- author: TheRealMasterChief117
+  changes:
+    - type: Add
+      message: >-
+        Added an option under Graphics for disabling and enabling the new
+        interaction effects (hands and item interaction ghosts)
+    - type: Fix
+      message: >-
+        Fixed ship stores sometimes giving the 'manifest does not match loaded
+        grid' error. This shouldn't happen in the future, report if it does
+    - type: Fix
+      message: >-
+        Fixed pickup magnets (like ore bags and plant bags) stalling on ship
+        load.
+    - type: Fix
+      message: Fixed AME controllers being strange on ship load.
+  id: 2810
+  time: '2026-12-22T19:12:12.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/972
