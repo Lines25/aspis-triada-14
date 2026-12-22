@@ -11,9 +11,9 @@ namespace Content.Shared.Storage.Components;
 [NetworkedComponent, AutoGenerateComponentState] // Frontier
 public sealed partial class MagnetPickupComponent : Component
 {
-    [ViewVariables(VVAccess.ReadWrite), DataField("nextScan", customTypeSerializer: typeof(TimeOffsetSerializer))] // Triad - time offset
+    [ViewVariables(VVAccess.ReadWrite)] // Triad - remove datafield so it doesn't save
     [AutoPausedField]
-    public TimeSpan NextScan = TimeSpan.Zero; // Triad - TimeOffsetSerializer: absolute game time, re-based on load so a saved ship does not carry the previous server clock
+    public TimeSpan NextScan = TimeSpan.Zero;
 
     /// <summary>
     /// What container slot the magnet needs to be in to work.
