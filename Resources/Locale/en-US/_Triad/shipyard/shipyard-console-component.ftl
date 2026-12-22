@@ -193,7 +193,7 @@ shipyard-console-import-error-load-failed = Import failed: The ship file could n
 shipyard-console-import-error-invalid-grid = Import failed: The loaded file did not produce a valid ship.
 shipyard-console-import-error-already-filed = Import failed: This ship is already filed.
 shipyard-console-import-error-too-large = Import failed: The hull has {$tiles} tiles, over the drydock limit of {$max}.
-shipyard-console-import-error-too-large-warning = Import warning: This hull has {$tiles} tiles, over the drydock limit of {$max}. The max size limit has been temporarily removed in order to acommodate for imports. Please make sure your ship is below the tile limit as soon as possible, otherwise you may not be able to load it when the limit is re-enabled. You can use the shuttle stats PDA cartridge available in loadouts in order to assist you with ship sizing. Your import is still loading, it has NOT failed.
+shipyard-console-import-error-too-large-warning = Import warning: This hull has {$tiles} tiles, over the drydock limit of {$max}. The max size limit has been temporarily removed in order to acommodate for imports. Please make sure your ship is below the tile limit as soon as possible, otherwise you may not be able to load it when the limit is re-enabled. You can use the shuttle stats PDA application in order to assist you with ship sizing. Your import is still loading, it has NOT failed.
 shipyard-console-import-error-store-failed = Import failed: Could not file the ship ({$reason}).
 
 shipyard-console-saved-ships-title = Saved Ships
