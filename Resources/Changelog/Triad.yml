@@ -7060,3 +7060,14 @@ Entries:
   id: 2808
   time: '2026-12-21T23:24:52.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/965
+- author: rebaserHEAD
+  changes:
+    - type: Tweak
+      message: Shuttle Statistics now comes preinstalled on your PDA.
+    - type: Remove
+      message: >-
+        Removed the Shuttle Statistics cartridge from the contractor loadout and
+        AstroVend, since every PDA has the app now.
+  id: 2809
+  time: '2026-12-22T18:35:12.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/971
