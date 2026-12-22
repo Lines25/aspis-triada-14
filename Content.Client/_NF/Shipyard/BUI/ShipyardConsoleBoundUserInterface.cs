@@ -6,7 +6,6 @@ using static Robust.Client.UserInterface.Controls.BaseButton;
 using Robust.Client.UserInterface;
 using Content.Client._Triad.ShipPreview.UI; // Triad
 using Content.Client._Triad.Shipyard.Save; // Triad
-using Content.Shared._NF.Shipyard.Components; // Triad
 using Robust.Client.UserInterface.Controls;
 using Robust.Client.Player;
 using Content.Client._Triad.Shipyard.UI; // Triad
@@ -37,6 +36,7 @@ public sealed partial class ShipyardConsoleBoundUserInterface : BoundUserInterfa
     {
         base.Open();
         _menu = this.CreateWindow<ShipyardConsoleMenu>();
+        _menu.OwnerUid = Owner;
         // Disable the NFSD popup for now.
         // var rules = new FormattedMessage();
         // _rulesWindow = new ShipyardRulesPopup(this);
@@ -54,7 +54,7 @@ public sealed partial class ShipyardConsoleBoundUserInterface : BoundUserInterfa
         _menu.OnPreviewShip += PreviewShip; // Triad
         _menu.OnSellShip += SellShip;
         // _menu.OnUnassignDeed += UnassignDeed; // Triad: removed with the Unassign button
-        // _menu.OnRenameShip += RenameShip; // Triad: removed with the footer Rename
+        _menu.OnRenameShip += RenameShip;
         // Triad: drydock tab
         _menu.LocalUserId = _player.LocalSession?.UserId.UserId;
         _menu.OnStore += (berthId, clean) => SendMessage(new ShipyardConsoleStoreMessage(berthId, clean));
@@ -221,10 +221,8 @@ public sealed partial class ShipyardConsoleBoundUserInterface : BoundUserInterfa
     //     SendMessage(new ShipyardConsoleUnassignDeedMessage());
     // }
 
-    // Triad: removed with the footer Rename
-    // private void RenameShip(string newName)
-    // {
-    //     SendMessage(new ShipyardConsoleRenameMessage(newName));
-    // }
-
+    private void RenameShip(string newName)
+    {
+        SendMessage(new ShipyardConsoleRenameMessage(newName));
+    }
 }

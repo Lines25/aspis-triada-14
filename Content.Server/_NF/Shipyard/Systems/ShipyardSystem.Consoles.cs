@@ -1040,7 +1040,7 @@ public sealed partial class ShipyardSystem : SharedShipyardSystem
     }
     #endregion Ship Pricing
 
-    // Triad: removed with the footer Rename. A stored hull is renamed from the drydock tab, and the name reaches hull and deed on its next retrieve.
+    // Triad: replaced with our own logic
     // public void OnRenameMessage(EntityUid uid, ShipyardConsoleComponent component, ShipyardConsoleRenameMessage args)
     // {
     //     if (args.Actor is not { Valid: true } player)

@@ -117,6 +117,7 @@
     shipyardChannel: Nfsd
     newAccessLevels: [Captain, Security, Brig]
     ignoreBaseSaleRate: true
+    showRenameButton: true # Triad
     taxAccounts:
       TDF: 0.1
 

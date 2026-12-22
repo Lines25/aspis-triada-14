@@ -3,7 +3,7 @@ using Robust.Shared.GameStates;
 
 namespace Content.Shared._Triad.Drydock;
 
-/// <summary>Shipyard console that only stores and retrieves small ships; consoles on ships get this anyway.</summary>
+/// <summary>Shipyard console that only stores and retrieves small ships.</summary>
 [RegisterComponent, NetworkedComponent]
 public sealed partial class DrydockCarrierConsoleComponent : Component
 {

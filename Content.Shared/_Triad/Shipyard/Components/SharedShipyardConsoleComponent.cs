@@ -8,6 +8,9 @@ namespace Content.Shared._NF.Shipyard.Components;
 
 public sealed partial class ShipyardConsoleComponent
 {
+    [DataField]
+    public bool ShowRenameButton = false;
+
     /// <summary>Who can use this console's drydock?</summary>
     [DataField]
     public EntityWhitelist? ShipSaveWhitelist;
