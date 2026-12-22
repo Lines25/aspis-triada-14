@@ -52,7 +52,7 @@
   parent: BaseShipStorageStash
   id: CivilianStorageStash
   name: civilian storage stash
-  description: Miscellaneous everyday supplies and personal items. Preserves stored items across ship deployments.
+  description: Miscellaneous everyday supplies and personal items.
   components:
   - type: Sprite
     sprite: _Triad/Structure/Storage/ShipStashes/civilian_storage_stash.rsi
