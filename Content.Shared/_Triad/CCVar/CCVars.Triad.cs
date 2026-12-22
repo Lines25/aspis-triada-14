@@ -9,7 +9,6 @@ namespace Content.Shared._Triad.CCVar;
 [CVarDefs]
 public sealed class TriadCCVars
 {
-    // Triad: tamper protection
     /// <summary>
     /// Tamper check for legacy save imports. "off" skips it, "notify" allows every file and logs
     /// what it found, "enforce" refuses unsigned files without a permit, caps imports at the
@@ -18,7 +17,6 @@ public sealed class TriadCCVars
     public static readonly CVarDef<string> TamperMode =
         CVarDef.Create("triad.tamper_mode", "notify", CVar.SERVERONLY);
 
-    // Triad: radiator overhaul
     /// <summary>
     /// Whether radiators pushed into the top thermal bucket (white-hot) slowly
     /// take structural damage until they rupture. Off by default: the glow ramp
@@ -29,13 +27,15 @@ public sealed class TriadCCVars
     public static readonly CVarDef<bool> RadiatorOverheatDamage =
         CVarDef.Create("triad.radiator_overheat_damage", false, CVar.SERVERONLY);
 
+    public static readonly CVarDef<bool> ShowExtraInteractionEffects =
+        CVarDef.Create("triad.show_extra_interaction_effects", true, CVar.CLIENTONLY | CVar.ARCHIVE, "Whether interaction effects, such as the hand effect or item use effect, are displayed.");
+
     public static readonly CVarDef<bool> UseNightVisionColor =
         CVarDef.Create("triad.use_night_vision_color", false, CVar.CLIENTONLY | CVar.ARCHIVE, "If a custom night vision color should be used instead of the default.");
 
     public static readonly CVarDef<string> NightVisionColor =
         CVarDef.Create("triad.night_vision_color", "#00FF00", CVar.CLIENTONLY | CVar.ARCHIVE, "The tint/phosphor color of night vision.");
 
-    // Triad: atmos
     /// <summary>
     /// Whether atmos input devices (scrubbers, siphoning vents, passive vents, intakes) may pull gas
     /// out of a map's own atmosphere. Off by default, which limits them to the sector map and ships
@@ -44,7 +44,6 @@ public sealed class TriadCCVars
     public static readonly CVarDef<bool> AllowMapGasExtraction =
         CVarDef.Create("triad.atmos.allow_map_gas_extraction", false, CVar.SERVER | CVar.REPLICATED);
 
-    // Triad: drydock
     /// <summary>Whether the drydock (ship saving) is enabled.</summary>
     public static readonly CVarDef<bool> DrydockEnabled =
         CVarDef.Create("triad.drydock.enabled", true, CVar.SERVERONLY);
@@ -189,11 +188,6 @@ public sealed class TriadCCVars
     /// <summary>Re-bake sweep speed in ships per minute. 0 or less runs nothing.</summary>
     public static readonly CVarDef<int> DrydockRebakeShipsPerMinute =
         CVarDef.Create("triad.drydock.rebake_ships_per_minute", 30, CVar.SERVERONLY);
-    // End Triad
-    // Triad: market data
-    // The queue knobs mirror the admin log ones, which solve the same problem at production volume
-    // on this server: adminlogs.queue_send_delay_seconds, queue_max, pre_round_queue_max and
-    // drop_threshold. Defaults are deliberately identical so the two behave alike under load.
 
     /// <summary>
     /// Master switch. Off means nothing is recorded and no database work happens at all. On its own

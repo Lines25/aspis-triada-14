@@ -3,6 +3,7 @@
 // License: MIT
 
 using System.Numerics;
+using Content.Shared._Triad.CCVar;
 using Robust.Client.Animations;
 using Robust.Client.GameObjects;
 using Robust.Shared.Map;
@@ -10,11 +11,13 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
 using Robust.Shared.Timing;
 using Content.Shared._Triad.Interaction;
+using Robust.Shared.Configuration;
 
 namespace Content.Client._Triad.Interaction;
 
 public sealed partial class InteractionParticleSystem : EntitySystem
 {
+    [Dependency] private IConfigurationManager _configManager = default!;
     [Dependency] private IRobustRandom _random = default!;
     [Dependency] private SpriteSystem _sprite = default!;
     [Dependency] private AnimationPlayerSystem _animation = default!;
@@ -22,10 +25,15 @@ public sealed partial class InteractionParticleSystem : EntitySystem
 
     private const string AnimateKey = "particle-animation";
 
+    private bool _showEffects;
+
     public override void Initialize()
     {
         base.Initialize();
+
         SubscribeAllEvent<StellarInteractionParticleEvent>(OnInteractionParticle);
+
+        Subs.CVar(_configManager, TriadCCVars.ShowExtraInteractionEffects, v => _showEffects = v, true);
     }
 
     private static readonly Dictionary<StellarInteractionParticleType, EntProtoId> InteractionParticleIds = new ()
@@ -36,10 +44,12 @@ public sealed partial class InteractionParticleSystem : EntitySystem
 
     private void OnInteractionParticle(StellarInteractionParticleEvent ev)
     {
+        if (!_showEffects)
+            return;
+
         var performer = GetEntity(ev.Performer);
         var used = GetEntity(ev.Used);
         var target = GetEntity(ev.Target);
-
 
         if (!Exists(performer) || !Exists(target))
             return;

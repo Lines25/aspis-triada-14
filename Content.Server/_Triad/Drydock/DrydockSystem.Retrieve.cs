@@ -4,6 +4,7 @@ using System.Security.Cryptography;
 using System.Text;
 using System.Threading.Tasks;
 using Content.Server._NF.Station.Components;
+using Content.Server.Ame.Components;
 using Content.Server.Chemistry.Components;
 using Content.Server.Database;
 using Content.Server.DeviceNetwork.Systems;
@@ -13,6 +14,7 @@ using Content.Server.NPC;
 using Content.Server.NPC.HTN;
 using Content.Server.NPC.Systems;
 using Content.Server.Maps;
+using Content.Server.Power.Components;
 using Content.Server.Power.EntitySystems;
 using Content.Server.Power.Generator;
 using Content.Server.Research.Systems;
@@ -1028,6 +1030,7 @@ public sealed partial class DrydockSystem
 
         await ReviveConsoleLocksSliced(grid, slice);
         await ReviveGeneratorsSliced(grid, slice);
+        await ReviveAmeControllersSliced(grid, slice);
 
         if (!mapInitRaised)
         {
@@ -1311,6 +1314,24 @@ public sealed partial class DrydockSystem
                 if (!_itemSlots.TryGetSlot(uid, dispenser.StorageSlotIds[slot], out _, itemSlots))
                     _itemSlots.AddItemSlot(uid, dispenser.StorageSlotIds[slot], dispenser.StorageSlots[slot], itemSlots);
             }
+        });
+    }
+
+    /// <summary>
+    /// Ensures that AME controllers aren't actively supplying power when set to not injecting.
+    /// Prevents infinite power sources.
+    /// </summary>
+    private Task ReviveAmeControllersSliced(EntityUid grid, IDrydockSlice slice)
+    {
+        return SweepOnGrid<AmeControllerComponent>(grid, slice, DrydockPhase.Sweeps, (uid, controller) =>
+        {
+            if (controller.Injecting)
+                return;
+
+            if (!TryComp<PowerSupplierComponent>(uid, out var supplier) || supplier.MaxSupply == 0)
+                return;
+
+            supplier.MaxSupply = 0;
         });
     }
 

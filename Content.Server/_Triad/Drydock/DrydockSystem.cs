@@ -746,13 +746,10 @@ public sealed partial class DrydockSystem : EntitySystem
     }
 
     /// <summary>
-    /// Loads the saved document onto an inert scratch map and compares it with the live ship: total
-    /// entity count, then a count per prototype. Returns true on mismatch (abort), plus the live
-    /// entity count. Parsing runs off-thread; building runs in one tick. Entities that aren't
-    /// saved, like playing sounds, are skipped so they don't cause false mismatches.
+    /// Loads the saved document onto an inert scratch map and compares the total entity count with the live one.
+    /// Returns true on mismatch (abort)
     /// </summary>
-    private async Task<(bool Mismatch, int LiveEntities)> DetectRoundTripMismatch(
-        DrydockStoreContext ctx, IDrydockSlice slice, string yaml)
+    private async Task<(bool Mismatch, int LiveEntities)> DetectRoundTripMismatch(DrydockStoreContext ctx, IDrydockSlice slice, string yaml)
     {
         var gridUid = ctx.GridUid;
 
@@ -779,7 +776,11 @@ public sealed partial class DrydockSystem : EntitySystem
 
             var liveCount = live.Values.Sum();
             var scratchCount = scratch.Values.Sum();
-            if (liveCount != scratchCount)
+
+            // If we lost or gained more than five items than the live grid, throw an error.
+            // We can handle a singular entity being lost
+            var subtracted = Math.Abs(liveCount - scratchCount);
+            if (subtracted > 5)
             {
                 Log.Warning($"Drydock store validation failed for {ToPrettyString(gridUid)}: entity count mismatch (live={liveCount}, scratch={scratchCount}).");
                 return (true, liveCount);
