@@ -7097,3 +7097,28 @@ Entries:
   id: 2811
   time: '2026-12-22T22:53:00.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/974
+- author: BoskiYourk
+  changes:
+    - type: Tweak
+      message: Updated the guidebook to have a dedicated Modification Station section!
+    - type: Tweak
+      message: >-
+        Updated the RND tree to better reflect what a player is meant to have
+        for modifying MSO equipment
+    - type: Tweak
+      message: >-
+        Updated the unstable projectiles for the HYPR and BDSS to be more
+        in-line with what the guns are meant to be power-level wise
+    - type: Tweak
+      message: >-
+        Reduces the charge-rate of the HYPR MDF-R and reduces the spread buff
+        that they HYPR MDF-O get
+    - type: Fix
+      message: >-
+        Fixed the MSO-PD BDSS and HYPR cartridges not fitting into ammo and gun
+        cases
+    - type: Fix
+      message: Fixed the MSO-PD BDSS not fitting into sidearm racks
+  id: 2812
+  time: '2026-12-23T23:13:46.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/976
