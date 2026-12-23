@@ -7131,3 +7131,12 @@ Entries:
   id: 2813
   time: '2026-12-23T23:18:57.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/941
+- author: Nox38
+  changes:
+    - type: Add
+      message: Added TDF armband, obtainable from loadout and TDFDrobe
+    - type: Tweak
+      message: IFF strobes are now an armband slot item.
+  id: 2814
+  time: '2026-12-23T23:21:54.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/924
