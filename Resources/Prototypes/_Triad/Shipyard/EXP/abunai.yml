@@ -1,0 +1,38 @@
+# Author Info
+# GitHub:  whaaaaaaaaaaat
+# Discord: whaat3602
+
+- type: vessel
+  id: Abunai
+  parent: BaseVessel
+  name: MEC Abunai
+  description: A small expeditionary vessel equipped only with the bare essentials. Cheap, frighteningly fast and slow to change directions.
+  price: 28000
+  category: Corvette
+  group: Shipyard
+  shuttlePath: /SharedMaps/_Triad/Shuttles/EXP/abunai.yml
+  guidebookPage: null
+  class:
+  - Expedition
+  engine:
+  - Uranium
+
+- type: gameMap
+  id: Abunai
+  mapName: 'Abunai'
+  mapPath: /SharedMaps/_Triad/Shuttles/EXP/abunai.yml
+  minPlayers: 0
+  stations:
+    Abunai:
+      stationProto: StandardTriadExpedVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Abunai EXP{1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs:
+            Contractor: [ 0, 0 ]
+#            Pilot: [ 0, 0 ]
+#            Mercenary: [ 0, 0 ]
