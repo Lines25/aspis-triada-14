@@ -7122,3 +7122,12 @@ Entries:
   id: 2812
   time: '2026-12-23T23:13:46.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/976
+- author: whaaaaaaaaaaat
+  changes:
+    - type: Add
+      message: Adds The Abunai, a small and dangerous expedition ship.
+    - type: Remove
+      message: The Duran has been taken out back of Venmar and shot.
+  id: 2813
+  time: '2026-12-23T23:18:57.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/941
