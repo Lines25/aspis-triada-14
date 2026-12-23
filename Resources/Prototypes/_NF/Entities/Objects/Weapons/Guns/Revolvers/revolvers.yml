@@ -47,7 +47,7 @@
     ammoSlots: [ null, null, null, null, null ]
 
 - type: entity
-  parent: WeaponRevolverDeckardExpedition
+  parent: WeaponRevolverDeckard # Triad: Removes Expedition Variants
   id: WeaponRevolverDeckardExpeditionGrifty
   categories: [ HideSpawnMenu ]
   name: Customer Service Resolver

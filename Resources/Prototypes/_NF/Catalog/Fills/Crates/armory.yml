@@ -23,7 +23,7 @@
   components:
   - type: StorageFill
     contents:
-      - id: WeaponSubMachineGunWt550Expedition
+      - id: WeaponSubMachineGunWt550 # Triad: Removes Expedition Variants
         amount: 2
       - id: Magazine46x30mmSubMachineGunTopMountedFMJ
         amount: 4
@@ -38,7 +38,7 @@
   components:
   - type: StorageFill
     contents:
-      - id: WeaponShotgunKammererExpedition
+      - id: WeaponShotgunKammerer # Triad: Removes Expedition Variants
         amount: 2
       - id: AmmoBox12_gaugeBuckshot
         amount: 3
@@ -53,7 +53,7 @@
   components:
   - type: StorageFill
     contents:
-      - id: WeaponLaserCarbineExpedition
+      - id: WeaponLaserCarbine # Triad: Removes Expedition Variants
         amount: 3
 
 # Triad: Removes the Energy Gun from loot pools
@@ -81,7 +81,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponPistolMk58Expedition
+    - id: WeaponPistolMk58 # Triad: Removes Expedition Variants
       amount: 2
     - id: Magazine45_ACPPistolFMJ
       amount: 4
@@ -96,7 +96,7 @@
   components:
   - type: StorageFill
     contents:
-      - id: WeaponRifleGestioExpedition
+      - id: WeaponRifleGestio # Triad: Removes Expedition Variants
         amount: 2
       - id: Magazine762x39mmLowCapacityFMJ
         amount: 6
@@ -111,7 +111,7 @@
   components:
   - type: StorageFill
     contents:
-      - id: WeaponRifleNovaliteC1Expedition
+      - id: WeaponRifleNovaliteC1 # Triad: Removes Expedition Variants
         amount: 2
       - id: MagazineNovaliteC1
         amount: 6

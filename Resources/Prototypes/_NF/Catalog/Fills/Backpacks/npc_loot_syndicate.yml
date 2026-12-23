@@ -190,7 +190,7 @@
   components:
   - type: SpawnItemsOnUse
     items:
-      - id: WeaponLaserSvalinnExpedition
+      - id: WeaponLaserSvalinn # Triad: Removes Expedition Variants
       - id: PowerCellHyperPrinted
       - id: PowerCellHyperPrinted
       - id: SpaceCash2500
@@ -418,7 +418,7 @@
   components:
   - type: SpawnItemsOnUse
     items:
-      - id: WeaponSubMachineGunAtreidesExpedition
+      - id: WeaponSubMachineGunAtreides # Triad: Removes Expedition Variants
       - id: Magazine57x28mmSubMachineGunFMJ
       - id: Magazine57x28mmSubMachineGunFMJ
       - id: SpaceCash1000
@@ -451,7 +451,7 @@
   components:
   - type: SpawnItemsOnUse
     items:
-      - id: WeaponSubMachineGunWt550Expedition
+      - id: WeaponSubMachineGunWt550 # Triad: Removes Expedition Variants
       - id: Magazine46x30mmSubMachineGunTopMountedFMJ
       - id: SpaceCash1000
       - id: SpaceCash500
@@ -565,7 +565,7 @@
   components:
   - type: SpawnItemsOnUse
     items:
-      - id: WeaponPistolMk58Expedition
+      - id: WeaponPistolMk58 # Triad: Removes Expedition Variants
       - id: Magazine9x19mmPistolFMJ
       - id: SpaceCash1000
       # Bonus Loot T1
@@ -738,7 +738,7 @@
     state: icon
   - type: SpawnItemsOnUse
     items:
-      - id: WeaponShotgunKammererExpedition
+      - id: WeaponShotgunKammerer # Triad: Removes Expedition Variants
       - id: SyndicateJawsOfLife
       - id: AmmoBox12_gaugeSlug
       - id: SpaceCash1000
@@ -767,7 +767,7 @@
   components:
   - type: SpawnItemsOnUse
     items:
-      - id: WeaponShotgunKammererExpedition
+      - id: WeaponShotgunKammerer # Triad: Removes Expedition Variants
       - id: JawsOfLife
       - id: SpaceCash1000
       # Bonus Loot T2
