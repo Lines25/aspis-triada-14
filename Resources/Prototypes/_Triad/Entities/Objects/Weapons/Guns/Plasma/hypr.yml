@@ -78,7 +78,7 @@
       map: ["enum.PowerChargerVisualLayers.Light"]
       shader: unshaded
   - type: Charger
-    chargeRate: 50
+    chargeRate: 35
     slotId: gun_magazine
     portable: true
   - type: ApcPowerReceiver
@@ -124,7 +124,7 @@
     soundGunshot:
       path: /Audio/_DV/Weapons/Guns/Gunshots/laser.ogg
   - type: GunSpreadModifier
-    spread: -0.5
+    spread: 0.5
   - type: MagazineAmmoProvider
   - type: ItemSlots
     slots:
@@ -164,7 +164,7 @@
       map: ["enum.PowerChargerVisualLayers.Light"]
       shader: unshaded
   - type: Charger
-    chargeRate: 50
+    chargeRate: 35
     slotId: gun_magazine
     portable: true
   - type: ApcPowerReceiver

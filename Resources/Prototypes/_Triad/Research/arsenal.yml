@@ -24,11 +24,12 @@
   - PlasmaCartridgeBDSSUnstable
   technologyPrerequisites:
   - MercArmementPlasma
+  - AdvancedParts
   position: 3, 5
 
 - type: technology
   id: MercArmementPlasmaUprades
-  name: research-technology-merc-armament-plasma-upgrades
+  name: research-technology-merc-armament-plasma-modifications
   entityIcon: ModificationKitPlasmaRecharger
   discipline: Arsenal
   tier: 3
@@ -36,7 +37,9 @@
   recipeUnlocks:
   - ModificationKitPlasmaRecharger
   - ModificationKitPlasmaUtility
+  - ModificationStationMachineCircuitboard
   technologyPrerequisites:
   - MercArmementPlasmaUnstable
   - MechanicalCompression
+  - SuperParts
   position: 4, 5

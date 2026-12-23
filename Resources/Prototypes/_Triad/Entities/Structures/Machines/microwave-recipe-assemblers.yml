@@ -53,3 +53,6 @@
       microwave_entity_container: !type:Container
       machine_board: !type:Container
       machine_parts: !type:Container
+  - type: GuideHelp
+    guides:
+    - ModificationStationRecipes

@@ -203,5 +203,9 @@
       - CartridgeAmmo
       tags:
       - Cartridge
+# Triad Start: Adds plasma cartridges to ammo cases
+      - PlasmaCartridgeHYPR
+      - PlasmaCartridgeBDSS
+# Triad End
 
 # Mono end

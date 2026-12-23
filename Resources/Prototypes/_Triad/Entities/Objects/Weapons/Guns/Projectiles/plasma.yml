@@ -174,7 +174,7 @@
   - type: ProjectileSpread
     proto: BaseBulletPlasmaLightBarrage
     count: 2
-    spread: 15
+    spread: 22.5
 
 - type: entity
   parent: BulletPlasmaLight
@@ -188,16 +188,16 @@
       types:
         Heat: 3
         Caustic: 2
+    armorPenetration: -0.85
   - type: AddPlasmaBurningOnHit
     damage:
       types:
-        Heat: 4
-        Caustic: 3
+        Heat: 3
+        Caustic: 2
         Structural: 15
     color: "#fffff0"
-    duration: 10
-    armorPenetration: 0.65
-    addStacks: 5
+    duration: 15
+    addStacks: 3
   - type: TimedDespawn
     lifetime: 0.2
 

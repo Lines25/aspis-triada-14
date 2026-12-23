@@ -3,7 +3,7 @@
   name: MSO-PD HYPR MDF-R
   result: WeaponPlasmaHYPRUpgradedRecharger
   time: 15
-  group: Modstation
+  group: MSO
   solids:
     WeaponPlasmaHYPR: 1
     ModificationKitPlasmaRecharger: 1
@@ -15,7 +15,7 @@
   name: MSO-PD HYPR MDF-O
   result: WeaponPlasmaHYPRUpgradedOneHand
   time: 15
-  group: Modstation
+  group: MSO
   solids:
     WeaponPlasmaHYPR: 1
     ModificationKitPlasmaUtility: 1
@@ -27,7 +27,7 @@
   name: MSO-PD HYPR MDF-OR
   result: WeaponPlasmaHYPRUpgradedOneHandRecharger
   time: 30
-#  group: Modstation
+#  group: MSO
   solids:
     WeaponPlasmaHYPRUpgradedRecharger: 1
     WeaponPlasmaHYPRUpgradedOneHand: 1
@@ -39,7 +39,7 @@
   name: MSO-PD HYPR
   result: WeaponPlasmaHYPR
   time: 5
-  group: Modstation
+  group: Downgrade
   solids:
     WeaponPlasmaHYPRUpgradedRecharger: 1
   recipeType: ModificationStation
@@ -49,7 +49,7 @@
   name: MSO-PD HYPR
   result: WeaponPlasmaHYPR
   time: 5
-  group: Modstation
+  group: Downgrade
   solids:
     WeaponPlasmaHYPRUpgradedOneHand: 1
   recipeType: ModificationStation
@@ -59,7 +59,7 @@
   name: MSO-PD BDSS MDF-R
   result: WeaponPlasmaBDSSUpgradedRecharger
   time: 15
-  group: Modstation
+  group: MSO
   solids:
     WeaponPlasmaBDSS: 1
     ModificationKitPlasmaRecharger: 1
@@ -71,7 +71,7 @@
   name: MSO-PD BDSS MDF-B
   result: WeaponPlasmaBDSSUpgradedBayonet
   time: 15
-  group: Modstation
+  group: MSO
   solids:
     WeaponPlasmaBDSS: 1
     ModificationKitPlasmaUtility: 1
@@ -83,7 +83,7 @@
   name: MSO-PD BDSS MDF-BR
   result: WeaponPlasmaBDSSUpgradedBayonetRecharger
   time: 30
-#  group: Modstation
+#  group: MSO
   solids:
     WeaponPlasmaBDSSUpgradedRecharger: 1
     WeaponPlasmaBDSSUpgradedBayonet: 1
@@ -95,7 +95,7 @@
   name: MSO-PD BDSS
   result: WeaponPlasmaBDSS
   time: 5
-  group: Modstation
+  group: Downgrade
   solids:
     WeaponPlasmaBDSSUpgradedRecharger: 1
   recipeType: ModificationStation
@@ -105,7 +105,7 @@
   name: MSO-PD BDSS
   result: WeaponPlasmaBDSS
   time: 5
-  group: Modstation
+  group: Downgrade
   solids:
     WeaponPlasmaBDSSUpgradedBayonet: 1
   recipeType: ModificationStation

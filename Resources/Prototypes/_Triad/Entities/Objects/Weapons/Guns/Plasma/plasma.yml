@@ -23,6 +23,7 @@
   - type: EmitSoundOnLand
     sound:
       collection: LasersDrop
+  - type: WeaponCaseInsertable
 
 - type: entity
   parent: [WeaponPlasmaBase, BaseFactionGearTDFT2, BaseShipContrabandPermittableTdf]
