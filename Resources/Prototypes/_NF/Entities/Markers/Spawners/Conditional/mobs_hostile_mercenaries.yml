@@ -23,10 +23,12 @@
       state: equipped-BELT
     - sprite: Clothing/Neck/mantles/qmmantle.rsi
       state: equipped-NECK
-    - sprite: _NF/Clothing/Neck/Misc/mercenary_iff.rsi
-      state: equipped-NECK-off
-    - sprite: _NF/Clothing/Neck/Misc/mercenary_iff.rsi
-      state: equipped-NECK-on
+    # Triad: Changed IFF strobes to an armband item
+    - sprite: _Triad/Clothing/Armbands/strobe_iff.rsi
+      state: equipped-ARMBANDLEFT-off
+    - sprite: _Triad/Clothing/Armbands/strobe_iff.rsi
+      state: equipped-ARMBANDLEFT-on
+    # End Triad
       color: "#a9b6bd"
       shader: unshaded
   - type: ConditionalSpawner

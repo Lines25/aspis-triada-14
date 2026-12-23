@@ -1,4 +1,15 @@
 - type: loadoutGroup
+  id: TdfArmband
+  name: loadout-group-armband
+  minLimit: 0
+  maxLimit: 2
+  loadouts:
+  - ClothingArmbandIFFOrange
+  - ClothingArmbandTDF
+  fallbacks:
+  - ClothingArmbandIFFOrange
+
+- type: loadoutGroup
   id: TdfBackpack
   name: loadout-group-contractor-backpack
   minLimit: 1
@@ -70,7 +81,6 @@
   maxLimit: 1
   loadouts:
   - ContractorClothingNeckIFFOrange
-  - ContractorClothingNeckIFFNeutral
   fallbacks:
   - ContractorClothingNeckIFFOrange
 

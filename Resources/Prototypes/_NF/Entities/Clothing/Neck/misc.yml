@@ -52,7 +52,7 @@
     id: ClothingNeckAmuletBloodCult
 
 - type: entity
-  parent: ClothingNeckBase
+  parent: ClothingArmbandBase #ClothingNeckBase Triad: Changed to a armband slot.
   id: ClothingNeckIFFNeutral
   name: IFF white strobe
   description: Visible LED IFF kit that consists of helmet and shoulder strobes.
@@ -60,20 +60,27 @@
   - type: Item
     size: Small
   - type: Sprite
-    sprite: _NF/Clothing/Neck/Misc/mercenary_iff.rsi
+    sprite: _Triad/Clothing/Armbands/strobe_iff.rsi # Triad: Changed to use armband slot visuals.
     layers:
     - state: icon-off
     - state: icon-on
       color: "#a9b6bd"
       shader: unshaded
+  # Triad start: Made IFF an armband slot item.
   - type: Clothing
-    sprite: _NF/Clothing/Neck/Misc/mercenary_iff.rsi
+    sprite: _Triad/Clothing/Armbands/strobe_iff.rsi
     clothingVisuals:
-      neck:
-      - state: equipped-NECK-off
-      - state: equipped-NECK-on
+      leftarmband:
+      - state: equipped-ARMBANDLEFT-off
+      - state: equipped-ARMBANDLEFT-on
         color: "#a9b6bd"
         shader: unshaded
+      rightarmband:
+      - state: equipped-ARMBANDRIGHT-off
+      - state: equipped-ARMBANDRIGHT-on
+        color: "#a9b6bd"
+        shader: unshaded
+  # End Triad
 
 - type: entity
   parent: ClothingNeckIFFNeutral
@@ -81,20 +88,27 @@
   name: IFF green strobe
   components:
   - type: Sprite
-    sprite: _NF/Clothing/Neck/Misc/mercenary_iff.rsi
+    sprite: _Triad/Clothing/Armbands/strobe_iff.rsi # Triad: Changed to use armband slot visuals.
     layers:
     - state: icon-off
     - state: icon-on
       color: "#33cc00"
       shader: unshaded
+  # Triad start: Made IFF an armband slot item.
   - type: Clothing
-    sprite: _NF/Clothing/Neck/Misc/mercenary_iff.rsi
+    sprite: _Triad/Clothing/Armbands/strobe_iff.rsi
     clothingVisuals:
-      neck:
-      - state: equipped-NECK-off
-      - state: equipped-NECK-on
+      leftarmband:
+      - state: equipped-ARMBANDLEFT-off
+      - state: equipped-ARMBANDLEFT-on
         color: "#33cc00"
         shader: unshaded
+      rightarmband:
+      - state: equipped-ARMBANDRIGHT-off
+      - state: equipped-ARMBANDRIGHT-on
+        color: "#33cc00"
+        shader: unshaded
+  # End Triad
 
 - type: entity
   parent: ClothingNeckIFFNeutral
@@ -102,20 +116,27 @@
   name: IFF red strobe
   components:
   - type: Sprite
-    sprite: _NF/Clothing/Neck/Misc/mercenary_iff.rsi
+    sprite: _Triad/Clothing/Armbands/strobe_iff.rsi # Triad: Changed to use armband slot visuals.
     layers:
     - state: icon-off
     - state: icon-on
       color: "#990000"
       shader: unshaded
+  # Triad start: Made IFF an armband slot item.
   - type: Clothing
-    sprite: _NF/Clothing/Neck/Misc/mercenary_iff.rsi
+    sprite: _Triad/Clothing/Armbands/strobe_iff.rsi
     clothingVisuals:
-      neck:
-      - state: equipped-NECK-off
-      - state: equipped-NECK-on
+      leftarmband:
+      - state: equipped-ARMBANDLEFT-off
+      - state: equipped-ARMBANDLEFT-on
         color: "#990000"
         shader: unshaded
+      rightarmband:
+      - state: equipped-ARMBANDRIGHT-off
+      - state: equipped-ARMBANDRIGHT-on
+        color: "#990000"
+        shader: unshaded
+  # End Triad
 
 - type: entity
   parent: ClothingNeckIFFNeutral
@@ -123,20 +144,27 @@
   name: IFF blue strobe
   components:
   - type: Sprite
-    sprite: _NF/Clothing/Neck/Misc/mercenary_iff.rsi
+    sprite: _Triad/Clothing/Armbands/strobe_iff.rsi # Triad: Changed to use armband slot visuals.
     layers:
     - state: icon-off
     - state: icon-on
       color: "#0055cc"
       shader: unshaded
+  # Triad start: Made IFF an armband slot item.
   - type: Clothing
-    sprite: _NF/Clothing/Neck/Misc/mercenary_iff.rsi
+    sprite: _Triad/Clothing/Armbands/strobe_iff.rsi
     clothingVisuals:
-      neck:
-      - state: equipped-NECK-off
-      - state: equipped-NECK-on
+      leftarmband:
+      - state: equipped-ARMBANDLEFT-off
+      - state: equipped-ARMBANDLEFT-on
         color: "#0055cc"
         shader: unshaded
+      rightarmband:
+      - state: equipped-ARMBANDRIGHT-off
+      - state: equipped-ARMBANDRIGHT-on
+        color: "#0055cc"
+        shader: unshaded
+  # End Triad
 
 - type: entity
   parent: ClothingNeckIFFNeutral
@@ -144,20 +172,27 @@
   name: IFF cyan strobe
   components:
   - type: Sprite
-    sprite: _NF/Clothing/Neck/Misc/mercenary_iff.rsi
+    sprite: _Triad/Clothing/Armbands/strobe_iff.rsi # Triad: Changed to use armband slot visuals.
     layers:
     - state: icon-off
     - state: icon-on
       color: "#47f8ff"
       shader: unshaded
+  # Triad start: Made IFF an armband slot item.
   - type: Clothing
-    sprite: _NF/Clothing/Neck/Misc/mercenary_iff.rsi
+    sprite: _Triad/Clothing/Armbands/strobe_iff.rsi
     clothingVisuals:
-      neck:
-      - state: equipped-NECK-off
-      - state: equipped-NECK-on
+      leftarmband:
+      - state: equipped-ARMBANDLEFT-off
+      - state: equipped-ARMBANDLEFT-on
         color: "#47f8ff"
         shader: unshaded
+      rightarmband:
+      - state: equipped-ARMBANDRIGHT-off
+      - state: equipped-ARMBANDRIGHT-on
+        color: "#47f8ff"
+        shader: unshaded
+  # End Triad
 
 - type: entity
   parent: ClothingNeckIFFNeutral
@@ -165,20 +200,27 @@
   name: IFF orange strobe
   components:
   - type: Sprite
-    sprite: _NF/Clothing/Neck/Misc/mercenary_iff.rsi
+    sprite: _Triad/Clothing/Armbands/strobe_iff.rsi # Triad: Changed to use armband slot visuals.
     layers:
     - state: icon-off
     - state: icon-on
       color: "#ff8227"
       shader: unshaded
+  # Triad start: Made IFF an armband slot item.
   - type: Clothing
-    sprite: _NF/Clothing/Neck/Misc/mercenary_iff.rsi
+    sprite: _Triad/Clothing/Armbands/strobe_iff.rsi
     clothingVisuals:
-      neck:
-      - state: equipped-NECK-off
-      - state: equipped-NECK-on
+      leftarmband:
+      - state: equipped-ARMBANDLEFT-off
+      - state: equipped-ARMBANDLEFT-on
         color: "#ff8227"
         shader: unshaded
+      rightarmband:
+      - state: equipped-ARMBANDRIGHT-off
+      - state: equipped-ARMBANDRIGHT-on
+        color: "#ff8227"
+        shader: unshaded
+  # End Triad
 
 - type: entity
   parent: ClothingNeckIFFNeutral
@@ -186,17 +228,24 @@
   name: IFF purple strobe
   components:
   - type: Sprite
-    sprite: _NF/Clothing/Neck/Misc/mercenary_iff.rsi
+    sprite: _Triad/Clothing/Armbands/strobe_iff.rsi # Triad: Changed to use armband slot visuals.
     layers:
     - state: icon-off
     - state: icon-on
       color: "#9c0de1"
       shader: unshaded
+  # Triad start: Made IFF an armband slot item.
   - type: Clothing
-    sprite: _NF/Clothing/Neck/Misc/mercenary_iff.rsi
+    sprite: _Triad/Clothing/Armbands/strobe_iff.rsi
     clothingVisuals:
-      neck:
-      - state: equipped-NECK-off
-      - state: equipped-NECK-on
+      leftarmband:
+      - state: equipped-ARMBANDLEFT-off
+      - state: equipped-ARMBANDLEFT-on
         color: "#9c0de1"
         shader: unshaded
+      rightarmband:
+      - state: equipped-ARMBANDRIGHT-off
+      - state: equipped-ARMBANDRIGHT-on
+        color: "#9c0de1"
+        shader: unshaded
+  # End Triad

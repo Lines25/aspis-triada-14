@@ -30,5 +30,5 @@
     tags:
     - ClothMade
   - type: StaticPrice
-    price: 350
-    vendPrice: 500
+    price: 10
+    vendPrice: 100 # Triad: 500->100 made this less unreasonably expensive. It's a piece of cloth!

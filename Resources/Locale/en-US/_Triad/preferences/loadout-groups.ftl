@@ -10,3 +10,4 @@ loadout-group-plant-technician-head = head
 loadout-group-plant-technician-neck = neck
 loadout-group-plant-technician-jumpsuit = jumpsuit
 loadout-group-plant-technician-backpack = backpack
+loadout-group-armband = armbands

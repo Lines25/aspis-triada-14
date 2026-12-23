@@ -277,6 +277,7 @@
   equipment:
     neck: BedsheetRainbow
 
+# Triad: These are depreciated, replaced by armband loadouts.
 - type: loadout
   id: ContractorClothingNeckIFFNeutral
   groupBy: IFF
