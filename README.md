@@ -1,21 +1,29 @@
-<p align="center"> <img alt="Triad Sector" width="880" height="400" src="Resources/Textures/_Triad/Logo/logo.png" /></p>
+<p align="center"> <img alt="Aspis (logo)" src="Resources/Textures/_Aspis/Logo/logo.png" /></p>
 
 
-Triad is a fork of [Monolith](https://github.com/Monolith-Station/Monolith) that runs on the [Robust Toolbox](https://github.com/space-wizards/RobustToolbox) engine written in C#.
+Aspis is a fork of [Triad Sector](https://github.com/Triad-Sector-org/Triad_Sector) (...??) that runs on the [Robust Toolbox](https://github.com/space-wizards/RobustToolbox) engine written in C#.
 
-This is the primary repo for Triad.
+This is the primary repo for Aspis Ukrainian spirit for main SS14 server.
 
-If you want to host or create content for Triad, this is the repo you need. It contains both RobustToolbox and the content pack for development of new content packs.
+If you want to host or create content for Aspis, this is the repo you need. It contains both RobustToolbox and the content pack for development of new content packs.
+
+### Also, this fork is mostly independent fork that was born from Triad Sector. Currently it includes merged (and updating regularly !) repositories of:
+
+[Triad Sector](https://github.com/Triad-Sector-org/Triad_Sector) | All game changes included up to [THIS](https://github.com/Triad-Sector-org/Triad_Sector/commit/6652b2b3681473b40d22111b2d5d8506ce2c61e5) commit
+
+[Wolfgate](https://github.com/VanguardControl/Wolfgate) | All game changes included up to [THIS](https://github.com/VanguardControl/Wolfgate/commit/72b92849e037f1dee9a5e9f42a5894817e8022e8) commit
+
+(More repos in future; the goal is amount of features and stuff in game)
 
 ## Links
 
-[Discord](https://discord.gg/DgXjV2dB8B) | [Steam](https://store.steampowered.com/app/1255460/Space_Station_14/)
+[Aspis Ukrainian Spirit Discord](https://discord.gg/6J7tSbdYTC) | [Official SS14 Discord](https://discord.gg/DgXjV2dB8B) | [Steam](https://store.steampowered.com/app/1255460/Space_Station_14/)
 
 ## Contributing
 
 We are happy to accept contributions from anybody. Get in Discord if you want to help. Don't be afraid to ask for help either!
 
-Read [Attributing Your Changes](https://github.com/Triad-Sector/Triad_Sector/wiki/Attributing-Your-Changes) before opening a PR; it covers how to license and mark your work.
+Read [Attributing Your Changes](https://github.com/Lines25/aspis-triada-14/wiki/Attributing-Your-Changes) before opening a PR; it covers how to license and mark your work.
 
 We are not currently accepting translations of the game on our main repository. If you would like to translate the game into another language consider creating a fork or contributing to a fork.
 
@@ -47,6 +55,8 @@ We provide some scripts shown below to make the job easier.
 > 5. Connect to localhost in the client and play
 
 ### MacOS
+
+(Literally the same as Linux)
 
 > 1. Clone this repository
 > 2. Run `Scripts/sh/updateEngine.sh` in a terminal to download the engine
