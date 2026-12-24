@@ -19,6 +19,7 @@
           False: { state: silo }
   - type: OreSilo
     range: 125 # Mono
+  - type: DrydockTaxed
   - type: MaterialStorage
     whitelist:
       tags:

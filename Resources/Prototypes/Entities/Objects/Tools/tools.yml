@@ -359,8 +359,10 @@
   description: The rapid construction device can be used to quickly place and remove various structures and fixtures. Requires compressed matter to function. Does not require swiping an ID to work.
   components:
   - type: RCD
-    availablePrototypes:
+    availablePrototypes: # Triad: Reorganized these to be more pleasing to the eyes.
     - WallSolid
+    - WallReinforced
+    - WallShuttle # Triad
     - FloorSteel
     - Plating
     - Catwalk
@@ -380,23 +382,24 @@
     - CableTerminal
     - Deconstruct
     # mono start
-    - WallReinforced
     - AirlockShuttle
     - AirlockGlassShuttle
     - SMES
     - Substation
+    - APCBasic # Triad
+    - PlatingHalfTiltLower
+    - PlatingHalfTiltLowerAlt
     - PlatingDiagonal
     - PlatingHalf
     - PlatingWedge
-    - PlatingHalfTiltLower
-    - PlatingHalfTiltLowerAlt
-    - PlatingHalfTiltUpper
     - PlatingHalfTiltUpperAlt
+    - PlatingHalfTiltUpper
+    - Lattice # Triad
+    - LatticeHalfTiltLowerAlt
+    - LatticeHalfTiltLower
     - LatticeDiagonal
     - LatticeHalf
     - LatticeWedge
-    - LatticeHalfTiltLower
-    - LatticeHalfTiltLowerAlt
     - LatticeHalfTiltUpper
     - LatticeHalfTiltUpperAlt
     - WindowDirectionalShuttle
@@ -508,6 +511,7 @@
     - SignalValve
     - CanisterPort
     - FilterGas
+    - GasFilterInline # Triad
     - Alarm
     - Sensor
     - SensorPipe
@@ -526,7 +530,7 @@
   # Triad: lets the operator deconstruct the pipes the built-in t-ray reveals under floor tiles.
   - type: SubfloorReach
   - type: LimitedCharges
-    maxCharges: 45
+    maxCharges: 125
   - type: Sprite
     sprite: Objects/Tools/rpd.rsi
     state: icon
@@ -745,4 +749,4 @@
   - type: Construction
     graph: WoodenRollingPin
     node: rollingpin
-  - type: HLPersistOnShipSave #Triad
+  - type: KeepOnShipSaveCleanup

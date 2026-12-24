@@ -11,7 +11,7 @@
   name: UW Sellsword
   description: "Пікет супроводу, що складається з клаустрофобної труни з литого пластитану, яка вкриває 255-мм гармату та ракетну платформу VESPERA. Бойовий ресурс 4 хв. Має військове позначення IFF."
   price: 56000 # markup 15% from 48600.
-  category: Small
+  category: Corvette
   group: Military
   shuttlePath: /SharedMaps/_Mono/Shuttles/sellsword.yml
   guidebookPage: Null
@@ -27,7 +27,7 @@
   minPlayers: 0
   stations:
     Sellsword:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Sellsword MIL{1}'

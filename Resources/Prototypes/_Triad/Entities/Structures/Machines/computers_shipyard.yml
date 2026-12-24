@@ -1,6 +1,6 @@
 - type: entity
-  id: ComputerShipyardTIC
   parent: ComputerShipyardBase
+  id: ComputerShipyardTIC
   name: coalition shipyard console
   description: Used to buy ships from the Imperial Coalition of Tau's naval reserves.
   components:
@@ -27,8 +27,8 @@
     canTransferDeed: false
 
 - type: entity
+  parent: ComputerShipyard
   id: ComputerShipyardMilitary
-  parent: [BaseStructureDisableToolUse, BaseStructureIndestructible, ComputerShipyard]
   name: military shipyard console
   description: Used to buy military-grade combat ships.
   components:
@@ -50,3 +50,17 @@
       state: shipyard_military
     - map: ["computerLayerKeys"]
       state: telesci_key
+
+- type: entity
+  parent: ComputerShipyard
+  id: ComputerShipyardSellOnly
+  name: sell-only shipyard console
+  description: Used to sell and store shuttles.
+  components:
+  - type: ActivatableUI
+    key: enum.ShipyardConsoleUiKey.Custom
+  - type: UserInterface
+    interfaces:
+      enum.ShipyardConsoleUiKey.Custom:
+        type: ShipyardConsoleBoundUserInterface
+  - type: ShipyardListing

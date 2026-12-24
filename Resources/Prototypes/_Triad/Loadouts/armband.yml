@@ -1,0 +1,41 @@
+- type: loadout
+  id: ClothingArmbandIFFNeutral
+  groupBy: IFF
+  equipment:
+    leftarmband: ClothingNeckIFFNeutral
+
+- type: loadout
+  id: ClothingArmbandIFFGreen
+  groupBy: IFF
+  equipment:
+    leftarmband: ClothingNeckIFFGreen
+
+- type: loadout
+  id: ClothingArmbandIFFRed
+  groupBy: IFF
+  equipment:
+    leftarmband: ClothingNeckIFFRed
+
+- type: loadout
+  id: ClothingArmbandIFFBlue
+  groupBy: IFF
+  equipment:
+    leftarmband: ClothingNeckIFFBlue
+
+- type: loadout
+  id: ClothingArmbandIFFCyan
+  groupBy: IFF
+  equipment:
+    leftarmband: ClothingNeckIFFCyan
+
+- type: loadout
+  id: ClothingArmbandIFFOrange
+  groupBy: IFF
+  equipment:
+    leftarmband: ClothingNeckIFFOrange
+
+- type: loadout
+  id: ClothingArmbandIFFPurple
+  groupBy: IFF
+  equipment:
+    leftarmband: ClothingNeckIFFPurple

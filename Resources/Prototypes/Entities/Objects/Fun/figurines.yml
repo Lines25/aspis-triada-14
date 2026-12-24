@@ -19,6 +19,7 @@
     - Figurine
   - type: UseDelay
     delay: 10
+  - type: KeepOnShipSaveCleanup
   - type: TriggerOnActivate
   - type: TriggerOnSignal
   - type: Speech
@@ -31,7 +32,6 @@
   - type: DeviceLinkSink
     ports:
     - Trigger
-  - type: HLPersistOnShipSave #Triad
 
 - type: entity
   parent: BaseFigurine

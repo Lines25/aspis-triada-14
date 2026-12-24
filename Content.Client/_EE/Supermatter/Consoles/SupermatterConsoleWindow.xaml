@@ -61,8 +61,8 @@ SPDX-License-Identifier: AGPL-3.0-or-later AND MIT
                     HorizontalAlignment="Right"
                     SetSize="19 19"
                     Stretch="KeepAspectCentered"
-                    StyleClasses="NTLogoDark"
-                    VerticalAlignment="Center" />
+                    StyleClasses="AdvancedEngineeringEnterprisesLogo"
+VerticalAlignment="Center" />
             </BoxContainer>
         </BoxContainer>
     </BoxContainer>

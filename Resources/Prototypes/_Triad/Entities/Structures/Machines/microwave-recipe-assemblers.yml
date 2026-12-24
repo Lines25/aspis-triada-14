@@ -1,0 +1,58 @@
+﻿- type: entity
+  parent: [BaseMachinePowered, ConstructibleMachine, KitchenAssembler]
+  id: ModificationStation
+  name: modification station
+  description: The only thing you'll ever need to alter your equipment.
+  components:
+  - type: Microwave
+    maxItemSize: Huge
+    capacity: 3
+    validRecipeTypes: ModificationStation
+    beginCookingSound: /Audio/Machines/machine_switch.ogg
+    foodDoneSound: /Audio/Effects/Shuttle/radar_ping.ogg
+    loopingSound: /Audio/_NF/Machines/medical-assembler.ogg
+    key: ModificationStationKey
+  - type: GenericVisualizer
+    visuals:
+      enum.PowerDeviceVisuals.VisualState:
+        enum.MicrowaveVisualizerLayers.Base:
+          Idle: { state: "base" }
+          Broken: { state: "base" }
+          Cooking: { state: "base" }
+        enum.MicrowaveVisualizerLayers.BaseUnlit:
+          Idle: { state: "off-unlit" }
+          Broken: { state: "off-unlit" }
+          Cooking: { state: "on-unlit" }
+      enum.PowerDeviceVisuals.Powered:
+        enum.MicrowaveVisualizerLayers.BaseUnlit:
+          True: { visible: true }
+          False: { visible: false }
+  - type: Sprite
+    sprite: _Triad/Structure/Machines/modification_station.rsi
+    offset: 0,0
+    snapCardinals: true
+    layers:
+    - state: base
+      map: ["enum.MicrowaveVisualizerLayers.Base"]
+    - state: off-unlit
+      shader: unshaded
+      map: ["enum.MicrowaveVisualizerLayers.BaseUnlit"]
+      visible: false
+  - type: ApcPowerReceiver
+    powerLoad: 500
+  - type: Machine
+    board: ModificationStationMachineCircuitboard
+  - type: ActivatableUI
+    key: enum.MicrowaveUiKey.ModificationStationKey
+  - type: UserInterface
+    interfaces:
+      enum.MicrowaveUiKey.ModificationStationKey:
+        type: AssemblerBoundUserInterface
+  - type: ContainerContainer # Redefined due to inheritance order
+    containers:
+      microwave_entity_container: !type:Container
+      machine_board: !type:Container
+      machine_parts: !type:Container
+  - type: GuideHelp
+    guides:
+    - ModificationStationRecipes

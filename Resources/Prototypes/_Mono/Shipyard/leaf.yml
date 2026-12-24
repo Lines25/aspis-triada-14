@@ -10,7 +10,7 @@
   name: PTR Leaf
   description: "Військовий корабель, що залишився у відставці, більша частина його корпусу вирізана, щоб прожити свої сутінкові роки як ботанічне/хімічне судно."
   price: 69500
-  category: Medium
+  category: Cruiser
   group: Medical
   shuttlePath: /SharedMaps/_Mono/Shuttles/leaf.yml
   guidebookPage: null
@@ -27,7 +27,7 @@
   minPlayers: 0
   stations:
     Leaf:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Leaf MED{1}'

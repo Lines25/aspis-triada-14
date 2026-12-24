@@ -7,14 +7,14 @@
   name: TDF Knight
   description: "Сучасний «патрульний автомобіль» TDF класу Knight — це модернізований фрегат, призначений як майстер на всі руки. Під час бою він закриває прогалини у великих формуваннях і підтримує більші кораблі своїми лазерами, ракетами TOVEK і засобами протидії ракетам."
   price: 165000
-  category: Medium
+  category: Frigate
   group: Security
   access: Security
   shuttlePath: /SharedMaps/_Triad/Shuttles/TDF/knight.yml
   guidebookPage: Null
   class:
   - Patrol
-  - Frigate
+  - Combat
   engine:
   - Plasma
 
@@ -25,7 +25,7 @@
   minPlayers: 0
   stations:
     Knight:
-      stationProto: StandardFrontierSecurityVessel
+      stationProto: StandardTriadTdfVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'Knight TDF{1}'

@@ -27,6 +27,7 @@
       - NetProbeCartridge
       - MedTekCartridge # Mono
       - TriTalkCartridge # Triad
+      - ShuttleStatisticsCartridge # Triad
 
 - type: entity
   parent: BasePDA
@@ -150,6 +151,7 @@
     - LedgerCartridge
     - MailMetricsCartridge
     - TriTalkCartridge # Triad
+    - ShuttleStatisticsCartridge # Triad
 
 - type: entity
   parent: PassengerPDA
@@ -223,3 +225,4 @@
     - LedgerCartridge
     - MedTekCartridge #medtek preloaded. Should be ok.
     - TriTalkCartridge # Triad
+    - ShuttleStatisticsCartridge # Triad

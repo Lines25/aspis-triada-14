@@ -313,6 +313,20 @@
   fx: EffectRCDConstruct0
 
 - type: rcd
+  id: GasFilterInline
+  category: AtmosphericUtility
+  sprite:
+    sprite: _Goobstation/Structures/Piping/inlinegasfilter.rsi
+    state: gasFilter
+  mode: ConstructObject
+  prototype: GasFilterInline
+  constructionRecipe: GasFilterInline
+  cost: 1
+  delay: 0
+  rotation: User
+  fx: EffectRCDConstruct0
+  
+- type: rcd
   id: CanisterPort
   category: AtmosphericUtility
   sprite:

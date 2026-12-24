@@ -11,7 +11,7 @@
   name: HES Canister
   description: "Корабель початкового рівня для видобутку газу, виготовлений і встановлений компанією Horizon Energy, щоб відправити нових шахтарів газу, щоб вони вперше відчули цю галузь."
   price: 35000
-  category: Small
+  category: Corvette
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/canister.yml
   guidebookPage: Null
@@ -27,7 +27,7 @@
   minPlayers: 0
   stations:
     Canister:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Canister CIV{1}'

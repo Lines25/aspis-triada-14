@@ -1,7 +1,9 @@
 ﻿using Content.Shared._NF.Bank.Components;
+using Content.Shared.Access;
 using Content.Shared.Containers.ItemSlots;
 using Robust.Shared.Audio;
 using Robust.Shared.GameStates;
+using Robust.Shared.Prototypes;
 
 namespace Content.Shared._NF.ShuttleRecords.Components;
 
@@ -45,4 +47,8 @@ public sealed partial class ShuttleRecordsConsoleComponent : Component
     /// </summary>
     [DataField]
     public SectorBankAccount Account;
+
+    /// <summary>Triad: access given to a card along with a deed, as the shipyard console does.</summary>
+    [DataField]
+    public List<ProtoId<AccessLevelPrototype>> NewAccessLevels = new() { "Captain" };
 }

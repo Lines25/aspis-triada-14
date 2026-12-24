@@ -106,7 +106,7 @@ public sealed partial class SharedAnomalyCoreSystem : EntitySystem
         }
     }
 
-    private void Decay(EntityUid uid, AnomalyCoreComponent component)
+    public void Decay(EntityUid uid, AnomalyCoreComponent component)
     {
         _appearance.SetData(uid, AnomalyCoreVisuals.Decaying, false);
         component.IsDecayed = true;

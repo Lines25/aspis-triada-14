@@ -48,6 +48,12 @@
 - type: Tag
   id: ShortMagazine12_gaugeBuckshot
 
+- type: Tag
+  id: PlasmaCartridgeHYPR
+
+- type: Tag
+  id: PlasmaCartridgeBDSS
+
 # Ammo Boxes
 
 - type: Tag
@@ -93,6 +99,9 @@
 # Structures
 - type: Tag
   id: IgnoreThrusterDamage
+
+- type: Tag
+  id: RechargerBlacklist
 
 - type: Tag
   id: Grille

@@ -10,7 +10,7 @@
   name: IHR Victoria
   description: "Перероблений корпус від невідомого виробника рятувального корабля, переобладнаний для ксеноархеології, який все ще зберігає деякі свої можливості з видобутку корисних копалин і порятунку."
   price: 45000
-  category: Medium
+  category: Corvette
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/victoria.yml
   guidebookPage: null
@@ -27,7 +27,7 @@
   minPlayers: 0
   stations:
     Victoria:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Victoria CIV{1}'

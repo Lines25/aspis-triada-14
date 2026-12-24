@@ -1,5 +1,6 @@
-﻿<Button xmlns="https://spacestation14.io">
-    <BoxContainer Orientation="Horizontal">
-    <Label Name="ShuttleName" Margin="4 0 0 0"/>
-    </BoxContainer>
-</Button>
+<!-- Triad: framed like a shipyard berth row -->
+<ui:DrydockSelectRow xmlns="https://spacestation14.io"
+                     xmlns:ui="clr-namespace:Content.Client._Triad.Shipyard.UI"
+                     HorizontalExpand="True">
+    <Label Name="ShuttleName" Margin="6 4" ClipText="True" />
+</ui:DrydockSelectRow>

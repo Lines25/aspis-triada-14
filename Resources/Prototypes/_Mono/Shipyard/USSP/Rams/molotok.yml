@@ -5,7 +5,7 @@
   description: "Баран із широкою головою, зроблений відповідно до з’єднувального порту Ledokol."
   price: 60000
   purchasable: false # voucher only
-  category: Large
+  category: Cruiser
   group: Custom
   access: USSP
   shuttlePath: /SharedMaps/_Mono/Shuttles/USSP/Ledokol/Attatchments/molotok.yml
@@ -18,7 +18,7 @@
   minPlayers: 0
   stations:
     Molotok:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Molotok MIL Ram{1}'

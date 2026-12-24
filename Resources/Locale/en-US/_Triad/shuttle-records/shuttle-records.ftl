@@ -1,0 +1,9 @@
+shuttle-records-tab-records = Shuttle Records
+shuttle-records-tab-drydock = Drydock Registry
+shuttle-records-detail-select = Select a ship
+shuttle-records-detail-owner = Purchased by:
+shuttle-records-detail-price = Purchase price:
+shuttle-records-detail-time = Time of purchase:
+shuttle-records-ship-gone = That ship is no longer in the sector.
+shuttle-records-ship-storing = That ship is being stored.
+shuttle-records-card-has-deed = That card already holds a deed.

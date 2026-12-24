@@ -25,3 +25,7 @@ lathe-recipe-MedkitCombatBurn-name = burn combat medical kit (empty)
 lathe-recipe-MedkitCombatToxin-name = toxin combat medical kit (empty)
 lathe-recipe-MedkitCombatO2-name = oxygen deprivation combat medical kit (empty)
 lathe-recipe-MedkitCombatRadiation-name = radiation combat medical kit (empty)
+
+lathe-recipe-ForkPlastic-name = plastic fork
+lathe-recipe-SpoonPlastic-name = plastic spoon
+lathe-recipe-KnifePlastic-name = plastic knife

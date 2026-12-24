@@ -103,3 +103,14 @@
     containers:
     - entity_storage
   - type: NFForkLiftable
+  - type: RadarBlip # Triad : Hunting for these is SO bad and unfun. This should make it a lot more streamlined. Also it would make sense for pods to give off a blip, they WANT to be found.
+    visibleFromOtherGrids: true
+    radarColor: "#fffd00"
+    scale: 1.5
+    shape: triangle
+    gridConfig:
+      color: "#fffd00"
+      shape: Triangle
+      respectZoom: true
+      rotate: true
+      bounds: "-0.5,-0.5,0.5,0.5"

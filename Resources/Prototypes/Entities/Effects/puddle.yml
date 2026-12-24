@@ -162,6 +162,8 @@
     solution: puddle
   - type: BadDrink
   - type: IgnoresFingerprints
+  - type: DrydockTaxed
+    checkSolutionContainer: true # Triad - This lets us tax people for having loose puddles. CLEAN YOUR SHIP. Tax fee are specific to the reagents
   - type: Tag
     tags:
     - DNASolutionScannable

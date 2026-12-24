@@ -10,7 +10,7 @@
   name: GSI Tick
   description: "Надлегкий бомбардувальник, виготовлений із металобрухту, оснащений винищувальним відсіком GPOB-L і двома 57-мм патронами, він не має бажання жити."
   price: 15000 # it's a heap of scrap
-  category: Small
+  category: Cutter
   group: Scrap
   shuttlePath: /SharedMaps/_Mono/Shuttles/Scrap/tick.yml
   guidebookPage: Null
@@ -27,7 +27,7 @@
   minPlayers: 0
   stations:
     Tick:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Tick SRP-MIL{1}'

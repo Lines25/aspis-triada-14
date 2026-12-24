@@ -3,18 +3,18 @@
 
 - type: vessel
   id: Arbalest
-  parent: BaseVessel
+  parent: BaseVesselTdf
   name: TDF Arbalest
   description: "Щоб задовольнити потребу у вогневій потужності, Арбалет надає потужну вогневу підтримку бойовим операціям TDF. Оснащений Charon і Dravon, він містить достатньо порожнього простору через переробку корпусу з цивільного судна."
   price: 118000
-  category: Medium
+  category: Frigate
   group: Security
   access: Security
   shuttlePath: /SharedMaps/_Triad/Shuttles/TDF/arbalest.yml
   guidebookPage: Null
   class:
   - Patrol
-  - Corvette
+  - Combat
   engine:
   - AME
 
@@ -25,7 +25,7 @@
   minPlayers: 0
   stations:
     Arbalest:
-      stationProto: StandardFrontierSecurityVessel
+      stationProto: StandardTriadTdfVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'Arbalest TDF{1}'

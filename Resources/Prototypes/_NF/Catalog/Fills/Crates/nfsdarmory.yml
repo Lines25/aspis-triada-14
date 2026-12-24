@@ -88,8 +88,10 @@
       amount: 5
     - id: WeaponLaserCarbine
       amount: 4
-    - id: WeaponEnergyGun
-      amount: 4
+# Triad: Removes the Energy Gun from loot pools
+#    - id: WeaponEnergyGun
+#      amount: 4
+# Triad End
     - id: WeaponPistolMk58
       amount: 4
 
@@ -113,5 +115,7 @@
       amount: 4
     - id: WeaponShotgunEnforcerRubber
       amount: 4
-    - id: WeaponEnergyGun
-      amount: 4
+# Triad: Removes the Energy Gun from loot pools
+#    - id: WeaponEnergyGun
+#      amount: 4
+# Triad End

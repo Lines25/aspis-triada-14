@@ -1,0 +1,32 @@
+<PanelContainer xmlns="https://spacestation14.io"
+                xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+                HorizontalExpand="True"
+                VerticalExpand="True">
+    <PanelContainer.PanelOverride>
+        <gfx:StyleBoxFlat BorderThickness="2" BorderColor="#333333" BackgroundColor="#181818" />
+    </PanelContainer.PanelOverride>
+    <!-- 3:9, the characters and the selected one's details -->
+    <BoxContainer Orientation="Horizontal" HorizontalExpand="True" VerticalExpand="True" Margin="5 6">
+        <BoxContainer Orientation="Vertical" HorizontalExpand="True" SizeFlagsStretchRatio="3">
+            <LineEdit Name="SearchInput" PlaceHolder="{Loc 'drydock-registry-search-placeholder'}" />
+            <ScrollContainer VerticalExpand="True" HScrollEnabled="False" Margin="0 6 0 4">
+                <BoxContainer Name="CharacterList" Orientation="Vertical" HorizontalExpand="True" />
+            </ScrollContainer>
+            <Label Name="CountLabel" Modulate="#999999" />
+        </BoxContainer>
+        <PanelContainer StyleClasses="LowDivider" VerticalExpand="True" SetWidth="2" Margin="6 0" />
+        <PanelContainer HorizontalExpand="True" VerticalExpand="True" SizeFlagsStretchRatio="9">
+            <PanelContainer.PanelOverride>
+                <gfx:StyleBoxFlat BorderThickness="3" BorderColor="#333333" BackgroundColor="#333333" />
+            </PanelContainer.PanelOverride>
+            <PanelContainer Margin="1">
+                <PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BorderThickness="3" BorderColor="#636363" BackgroundColor="#141414" />
+                </PanelContainer.PanelOverride>
+                <ScrollContainer HScrollEnabled="False" HorizontalExpand="True" VerticalExpand="True">
+                    <BoxContainer Name="Details" Orientation="Vertical" HorizontalExpand="True" Margin="8" />
+                </ScrollContainer>
+            </PanelContainer>
+        </PanelContainer>
+    </BoxContainer>
+</PanelContainer>

@@ -6,7 +6,7 @@
   name: HT Sagittarius
   description: "«Стрілець» — старший брат «Сіріуса», має більшу вогневу міць і більше простору, зберігаючи при цьому хімічний відсік."
   price: 165000
-  category: Large
+  category: Cruiser
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/Expedition/sagittarius.yml
   guidebookPage: null
@@ -24,7 +24,7 @@
   minPlayers: 0
   stations:
     Sagittarius:
-      stationProto: StandardFrontierExpeditionVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'HT Sagittarius EXP{1}'

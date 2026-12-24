@@ -6420,3 +6420,723 @@ Entries:
   id: 2751
   time: '2026-11-24T22:48:54.0000000+00:00'
   url: https://github.com/Triad-Sector/Triad_Sector/pull/850
+- author: creaturecomforts-now
+  changes:
+    - type: Tweak
+      message: >-
+        Reworked the Sanitater modsuit to be a more interesting tool for
+        paramedics.
+  id: 2752
+  time: '2026-11-27T01:09:28.0000000+00:00'
+  url: https://github.com/Triad-Sector/Triad_Sector/pull/838
+- author: creaturecomforts-now
+  changes:
+    - type: Add
+      message: >-
+        Medical trackers now fallback to broadband channel after 10 minutes. TDF
+        implanters fallback to Medical.
+  id: 2753
+  time: '2026-11-28T01:34:11.0000000+00:00'
+  url: https://github.com/Triad-Sector/Triad_Sector/pull/862
+- author: Earthspiritio
+  changes:
+    - type: Tweak
+      message: Fentanyl now heals evenly and does not degrade your genetic structure.
+  id: 2754
+  time: '2026-11-28T01:36:46.0000000+00:00'
+  url: https://github.com/Triad-Sector/Triad_Sector/pull/857
+- author: Malfaltto
+  changes:
+    - type: Add
+      message: >-
+        Scratch, the native tongue of the Avali, is now available to all members
+        of the species! Translators have been added in the appropriate places to
+        create.
+    - type: Add
+      message: >-
+        Three new traits are available in the Language tab, allowing those who
+        wish it to be able to understand Hy'drav'tha, Rootspeak, and the new
+        Harpy language, Birdsong!
+    - type: Add
+      message: Protogens can now speak RobotTalk!
+    - type: Add
+      message: >-
+        Tau and Triadian now have Translators, available from research Tech
+        Disks!
+    - type: Remove
+      message: >-
+        Valyrian has been removed as a language, and replaced with Birdsong, a
+        music based language for Harpies. Defined by melody and tune, it is hard
+        to replicate organically, but learnable with time.
+    - type: Tweak
+      message: >-
+        In light of Valyrian being removed as the language of Harpies, and thus
+        Valyria-B as the homeworld, the Harpy Snowfall has had its description
+        slightly tweaked.
+  id: 2755
+  time: '2026-11-28T01:41:34.0000000+00:00'
+  url: https://github.com/Triad-Sector/Triad_Sector/pull/856
+- author: TheRealMasterChief117
+  changes:
+    - type: Tweak
+      message: >-
+        Shadekins now have Marish as their natural language. Disable this with
+        the 'No natural language' trait
+    - type: Tweak
+      message: >-
+        Humans now have Sol Common as their natural language. Disable this with
+        the 'No natural language' trait'
+  id: 2756
+  time: '2026-11-28T02:11:21.0000000+00:00'
+  url: https://github.com/Triad-Sector/Triad_Sector/pull/864
+- author: DDrakov
+  changes:
+    - type: Fix
+      message: Fixed ship preview upon migration failures on client side
+  id: 2757
+  time: '2026-11-28T03:36:32.0000000+00:00'
+  url: https://github.com/Triad-Sector/Triad_Sector/pull/861
+- author: Monarda-K
+  changes:
+    - type: Tweak
+      message: AME Jars now last thrice as long.
+    - type: Tweak
+      message: AMEs now generate twice as much power.
+  id: 2758
+  time: '2026-11-28T03:37:06.0000000+00:00'
+  url: https://github.com/Triad-Sector/Triad_Sector/pull/860
+- author: Malfaltto
+  changes:
+    - type: Tweak
+      message: >-
+        Crusher and Crusher Glaive now fire with leftclick, and wideswing with
+        rightclick.
+  id: 2759
+  time: '2026-11-28T20:58:55.0000000+00:00'
+  url: https://github.com/Triad-Sector/Triad_Sector/pull/865
+- author: nathan736
+  changes:
+    - type: Tweak
+      message: Added logging for safety deposit boxes that fail to get stored correctly
+  id: 2760
+  time: '2026-11-28T21:21:05.0000000+00:00'
+  url: https://github.com/Triad-Sector/Triad_Sector/pull/866
+- author: GhostC10
+  changes:
+    - type: Add
+      message: >-
+        Tweaked Contraband handling SOP for TDF. Added payout SOP and some extra
+        SOP clarifications.
+    - type: Remove
+      message: Removed drone core TCC payouts.
+  id: 2761
+  time: '2026-11-28T21:54:32.0000000+00:00'
+  url: https://github.com/Triad-Sector/Triad_Sector/pull/867
+- author: Nox38
+  changes:
+    - type: Add
+      message: TDF thrusters now start with super parts pre-installed!
+    - type: Tweak
+      message: TDF upgrade part bundles now are more affordable and come with a RPED
+  id: 2762
+  time: '2026-11-29T15:07:01.0000000+00:00'
+  url: https://github.com/Triad-Sector/Triad_Sector/pull/834
+- author: Nox38
+  changes:
+    - type: Add
+      message: >-
+        Added fireteam channels for TDF! Get them in the TDFTek in the event
+        your team is too large to use one channel, or if theres a comms breach.
+        PTL and above can buy a master fireteam key from their uplink.
+    - type: Remove
+      message: Removed colonial security comms keys.
+  id: 2763
+  time: '2026-11-29T15:08:00.0000000+00:00'
+  url: https://github.com/Triad-Sector/Triad_Sector/pull/830
+- author: Malfaltto
+  changes:
+    - type: Tweak
+      message: >-
+        Birdsong is now a different color, and the font size was slightly
+        reduced to be in line with others.
+  id: 2764
+  time: '2026-12-01T16:53:02.0000000+00:00'
+  url: https://github.com/Triad-Sector/Triad_Sector/pull/879
+- author: Skybailey-dev
+  changes:
+    - type: Fix
+      message: Edison loadouts now work properly.
+  id: 2765
+  time: '2026-12-01T21:31:36.0000000+00:00'
+  url: https://github.com/Triad-Sector/Triad_Sector/pull/881
+- author: TheRealMasterChief117
+  changes:
+    - type: Tweak
+      message: Medical trackers now send to shortband when on expedition planets.
+    - type: Fix
+      message: >-
+        Fixed suit sensors becoming permanently disabled when being EMP'd twice
+        in a short succession.
+  id: 2766
+  time: '2026-12-02T16:30:58.0000000+00:00'
+  url: https://github.com/Triad-Sector/Triad_Sector/pull/883
+- author: Malfaltto and NitrousHeart
+  changes:
+    - type: Add
+      message: >-
+        Added Caprine, the natural language of Ovinia! This can be disabled with
+        the "No Natural Language" trait.
+  id: 2767
+  time: '2026-12-02T16:44:35.0000000+00:00'
+  url: https://github.com/Triad-Sector/Triad_Sector/pull/876
+- author: Nox38
+  changes:
+    - type: Remove
+      message: Overwatch Radar Computer is now ship contraband.
+  id: 2768
+  time: '2026-12-02T20:51:22.0000000+00:00'
+  url: https://github.com/Triad-Sector/Triad_Sector/pull/884
+- author: Eillyrea
+  changes:
+    - type: Add
+      message: Added Citadel Auric, the new TDF station.
+    - type: Add
+      message: Added the TDF AI core, a new Citadel Auric job.
+    - type: Remove
+      message: Removed Auric Outpost
+    - type: Remove
+      message: My will to do mapping. Don't talk to me or my maps ever again
+  id: 2769
+  time: '2026-12-02T21:53:36.0000000+00:00'
+  url: https://github.com/Triad-Sector/Triad_Sector/pull/873
+- author: Eillyrea
+  changes:
+    - type: Fix
+      message: >-
+        CITADEL AURIC - AI now has fireteams, overwatch console exists, station
+        console exists, moved a firing battery so the Knight can undock, minor
+        tweaks to firing range, interrogation rooms have remote signalers.  A
+        few other minor things here and there.
+  id: 2770
+  time: '2026-12-06T00:30:14.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/889
+- author: Monarda-K
+  changes:
+    - type: Tweak
+      message: >-
+        Glass, Plasma, and Uranium Solar Panels have had their power output
+        increased (From 1500/2000/3000 to 2000/5000/8500 respectively).
+  id: 2771
+  time: '2026-12-06T05:37:47.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/871
+- author: asterisksoda
+  changes:
+    - type: Tweak
+      message: Character names can now include quotation marks.
+  id: 2772
+  time: '2026-12-09T15:33:34.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/896
+- author: nathan736
+  changes:
+    - type: Fix
+      message: >-
+        mothership  consoles can now be recovered via SRD mechanics without
+        admin intervention 
+  id: 2773
+  time: '2026-12-09T15:34:27.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/892
+- author: Lendg22
+  changes:
+    - type: Tweak
+      message: Fentanyl now properly makes you sleepy and fall unsconscious eventually.
+  id: 2774
+  time: '2026-12-10T22:25:42.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/903
+- author: asterisksoda
+  changes:
+    - type: Tweak
+      message: >-
+        Starting an emote with an apostrophe now has the emote text follow
+        immediately after the character's name. For example, emoting "@'s eyes
+        widen" will now result in "[name]'s eyes widen." (Previously, it would
+        have resulted in "[name] 's eyes widen." with an excess space.)
+  id: 2775
+  time: '2026-12-10T22:26:57.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/899
+- author: Lendg22
+  changes:
+    - type: Tweak
+      message: Sigynate now warms you as a counterpart to Insuzine. Reptilians rejoice!
+  id: 2776
+  time: '2026-12-10T22:35:20.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/900
+- author: Titi2Point0
+  changes:
+    - type: Add
+      message: >-
+        Added the 140K point disk in the research disk terminal to remove the
+        use of pouches to store your science !! 
+  id: 2777
+  time: '2026-12-10T22:36:51.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/882
+- author: Lendg22
+  changes:
+    - type: Fix
+      message: >-
+        Air alarm sprites now properly show if they are in Warning or Danger,
+        which were reversed, somehow?
+  id: 2778
+  time: '2026-12-10T22:46:30.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/909
+- author: Lendg22
+  changes:
+    - type: Tweak
+      message: >-
+        Medical Pods now produce a radar blip for ease of scavenging. No more
+        looking around aimlessly needed.
+  id: 2779
+  time: '2026-12-10T22:52:32.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/908
+- author: Malfaltto
+  changes:
+    - type: Remove
+      message: Removed Stamina drain on melee wideswings.
+  id: 2780
+  time: '2026-12-10T23:19:49.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/880
+- author: MatthewWatts
+  changes:
+    - type: Add
+      message: Plastic utensils were added to the recipe list for the service lathe.
+  id: 2781
+  time: '2026-12-12T04:31:27.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/904
+- author: Nox38
+  changes:
+    - type: Tweak
+      message: Renamed Senior Enforcer to Sergeant Enforcer.
+    - type: Tweak
+      message: Equalized suggested TDF pay to 100k/hour for all roles.
+    - type: Remove
+      message: Removed extra PTL and medic spawns from venmar
+    - type: Tweak
+      message: Adjusted minimum playtime to select combat medic, PTL, and LT.
+  id: 2782
+  time: '2026-12-12T15:58:04.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/897
+- author: asterisksoda
+  changes:
+    - type: Fix
+      message: Harpies can chirp now, as intended.
+  id: 2783
+  time: '2026-12-12T18:34:10.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/916
+- author: starsoda743
+  changes:
+    - type: Add
+      message: >-
+        Feroxi now have unique emote sounds for "screams", "cries", "chirps",
+        "squeaks".
+    - type: Add
+      message: Harpies gain the new feroxi emote sounds.
+  id: 2784
+  time: '2026-12-12T18:34:34.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/917
+- author: Lendg22
+  changes:
+    - type: Add
+      message: Lattice to the RCD and Inline Gas Filter to the RPD.
+  id: 2785
+  time: '2026-12-12T18:44:48.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/913
+- author: CFrala
+  changes:
+    - type: Fix
+      message: You now no longer sound like a ketchup bottle when asleep.
+  id: 2786
+  time: '2026-12-13T12:47:17.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/921
+- author: Lendg22
+  changes:
+    - type: Tweak
+      message: >-
+        The Exosuit PKA is now Full-Auto by default, but you can still put it on
+        semi if you wish before you install it.
+  id: 2787
+  time: '2026-12-13T12:47:40.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/919
+- author: keljee
+  changes:
+    - type: Fix
+      message: >-
+        Fixed offset of the food-o-mat and medical assemblers so they are no
+        longer floating.
+  id: 2788
+  time: '2026-12-13T12:48:49.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/918
+- author: Malfaltto
+  changes:
+    - type: Tweak
+      message: >-
+        The base midi library has been changed! Now instruments use a more rich
+        sounding soundfont!
+  id: 2789
+  time: '2026-12-14T02:09:43.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/912
+- author: Minerva
+  changes:
+    - type: Add
+      message: >-
+        The Bureaucracy loadout has been expanded. The following are now
+        available: Paper boxes, folders, envelope boxes, and a desk bell.
+    - type: Tweak
+      message: A few more items in the Bureaucracy loadout are now free.
+    - type: Tweak
+      message: The max count of the Bureaucracy loadout has been raised from 3 to 6.
+  id: 2790
+  time: '2026-12-14T23:12:25.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/935
+- author: Minerva
+  changes:
+    - type: Fix
+      message: >-
+        Several cargo crates for ship gun ammunition have been renamed to be
+        actually correct. The AK570 box is now correctly labeled as 57mm instead
+        of 90mm. The 90mm box is no longer labeled with as being for a specific
+        gun.
+  id: 2791
+  time: '2026-12-14T23:23:59.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/938
+- author: Earthspiritio
+  changes:
+    - type: Add
+      message: Nuke music to combat music playlist
+    - type: Tweak
+      message: All of the unused factional combat music from mono can now be played
+  id: 2792
+  time: '2026-12-16T14:59:56.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/942
+- author: asterisksoda
+  changes:
+    - type: Fix
+      message: The atmos hardsuit helmet now renders correctly when worn by an avali.
+  id: 2793
+  time: '2026-12-16T15:00:53.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/920
+- author: DDrakov
+  changes:
+    - type: Add
+      message: >-
+        Harpies now have access to a species mimicry option! They can change
+        their speaking voice, as well as emotes at will through a large portion
+        of species!
+    - type: Remove
+      message: >-
+        Some sounds have been removed from the Harpy's default sound selection,
+        but these can be found with the respective species.
+  id: 2794
+  time: '2026-12-16T15:01:44.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/910
+- author: whaaaaaaaaaaat
+  changes:
+    - type: Tweak
+      message: >-
+        Updated TDF Arrest Procedure, Impounding the prisoner's ship. No longer
+        directed to confiscate shipguns.
+  id: 2795
+  time: '2026-12-16T20:14:35.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/945
+- author: Skybailey
+  changes:
+    - type: Tweak
+      message: >-
+        Majorly buffed Meroxzine, the medicine that pauses lizard claw growth.
+        If 15u or more are in your system, it will build up to 20u and maintain
+        itself there, while more slowly accumulating duration. If you take
+        charcoal, die, bleed a lot, or use Phenoxzine, it can get purged from
+        your system!
+  id: 2796
+  time: '2026-12-17T00:16:24.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/907
+- author: G-Spawn
+  changes:
+    - type: Add
+      message: Added APC and Shuttle Wall to RCD!
+    - type: Tweak
+      message: >-
+        Tweaked the RCD entity list for 'walls and flooring' to look cleaner and
+        easier to use.
+    - type: Tweak
+      message: 'Tweaked RPD max charges to take full 125 akin to RCD! '
+  id: 2797
+  time: '2026-12-17T00:20:44.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/940
+- author: Nox38
+  changes:
+    - type: Fix
+      message: Disguises now actually work! Simply take off your ID and wear a mask.
+  id: 2798
+  time: '2026-12-17T21:27:36.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/946
+- author: GhostC10
+  changes:
+    - type: Tweak
+      message: IPC max HP is now 120
+    - type: Tweak
+      message: IPC welding is now double healing from before
+  id: 2799
+  time: '2026-12-18T16:49:53.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/950
+- author: asterisksoda
+  changes:
+    - type: Fix
+      message: >-
+        The description of the shortband encryption key now correctly states
+        that it has a range of 1500 meters.
+  id: 2800
+  time: '2026-12-18T17:17:49.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/951
+- author: Earthspiritio
+  changes:
+    - type: Add
+      message: >-
+        more different types of security and Nanotrasen gear can be found in NT
+        Lootboxes
+    - type: Tweak
+      message: >-
+        You no longer feel cheated out of rare gear when gambling with NT
+        Lootboxes
+  id: 2801
+  time: '2026-12-18T23:48:04.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/952
+- author: nathan736
+  changes: []
+  id: 2802
+  time: '2026-12-19T16:54:22.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/953
+- author: Malfaltto
+  changes:
+    - type: Remove
+      message: >-
+        The restriction on carrying people who weigh more than you has been
+        removed. The time to lift has not changed.
+    - type: Fix
+      message: Entering space no longer drops the person you are carrying.
+  id: 2803
+  time: '2026-12-20T21:43:50.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/944
+- author: BoskiYourk
+  changes:
+    - type: Add
+      message: >-
+        Added the MSO-PD BDSS and upgrades, MSO-PD HYPR and upgrades, and the
+        MSO PSHTR. They are new plasma weapons, replacements for the current
+        ones! Available in research.
+    - type: Add
+      message: >-
+        Added the modification station, a machine used to modify your equipment.
+        Useful for upgrading the new plasma weapons.
+    - type: Remove
+      message: Removed the EG-4 Energy Revolver and Energy Gun
+    - type: Fix
+      message: >-
+        Fixed magazine states for energy guns not updating while the gun
+        recharges
+    - type: Fix
+      message: >-
+        Fixed rechargers not continuing to recharge the inserted cell if its
+        power starts draining while inside
+  id: 2804
+  time: '2026-12-21T16:04:50.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/947
+- author: rebaserHEAD, TheRealMasterChief117, DDrakov
+  changes:
+    - type: Add
+      message: >-
+        Massively overhauled the ship-save system. It is server-sided, instead
+        of client based. Select the drydock tab on the shipyard console. You can
+        buy 'berths' for your ship, which are a one-time purchase; similar to
+        deposit boxes. Berths have a maximum size, so having bigger ships will
+        need bigger berths. There are a maximum of 7 ship berths per character.
+        Ships are per-character now, instead of being global. Check the
+        guidebook for more information
+    - type: Tweak
+      message: Ships no longer delete loose items on save!
+    - type: Tweak
+      message: Ship stashes are no longer limited per ship
+    - type: Remove
+      message: >-
+        Artifacts no longer save in deposit boxes. This is an unfortunate side
+        effect of how deposit boxes save xeno artifact effects. Items stored
+        inside of storage artifacts are NOT deleted. Artifacts can still be
+        stored inside of ships
+    - type: Add
+      message: >-
+        Added the drydock tax system. You are taxed per the amount of hazards
+        (think slipping hazards, fissile uranium, explosives, or dangerous
+        generators), which is "how hard your ship would be to store". You
+        receive a tax report upon storing your ship.
+    - type: Tweak
+      message: >-
+        Drydock taxes only apply one time during the same round, meaning you can
+        retrieve and store a certain ship as many times as you want without
+        being taxed within that round.
+    - type: Add
+      message: >-
+        Added the lobby ship save interface. This is an interface that allows
+        you to manage, delete, and transfer ships to one of your other
+        characters!
+    - type: Tweak
+      message: A single user can now only have 2 ships out in space at one time.
+    - type: Remove
+      message: Trash and puddles no longer spawn when you load a saved ship.
+    - type: Add
+      message: >-
+        Added the 'shuttle statistics' PDA cartridge to loadouts! This
+        application allows you to see stats of your shuttles, such as their
+        size, class, and names. More statistics will be added to this in the
+        future, like thermal signatures.
+    - type: Tweak
+      message: >-
+        The shipyard guidebook has been tweaked extensively. Two new tabs
+        pertaining to ship saving have also been added to the guidebook.
+    - type: Fix
+      message: Fixed breaking euclidean physics with carrier consoles
+    - type: Add
+      message: >-
+        Added a carrier console purchase to the Auric Trade Center and Edison
+        Power Plant cargo request computers!
+    - type: Tweak
+      message: Increased the max limit of safety deposit boxes from 5 to 8
+  id: 2805
+  time: '2026-12-21T17:57:26.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/757
+- author: Nox38
+  changes:
+    - type: Tweak
+      message: >-
+        Redid weapon grid shapes from the ground up. SMGs are 3x2 or 4x2, ARs
+        are 5x2, and BRs/DMRs are 6x2!
+    - type: Tweak
+      message: Modsuits now use the backpack's 7x4 grid by default.
+    - type: Tweak
+      message: Overseer's belt-modsuit now has a standard belt 8x2 inventory.
+    - type: Tweak
+      message: >-
+        Advanced tactical backpack now has a 10% speed penalty and a rebuilt
+        storage grid.
+    - type: Fix
+      message: Sawn off shotgun sprite no longer appears sideways.
+    - type: Tweak
+      message: Pistol magazines are now 1x1. extended mags are still 1x2.
+    - type: Tweak
+      message: >-
+        All bags are now 4x4 ginormous items which you can store in a military
+        stash or a deposit box.
+  id: 2806
+  time: '2026-12-21T21:56:51.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/885
+- author: >-
+    wonderfulnewworld, DuckManZach, mirrorcult, Nemanja, Flareguy,
+    sowelipililimute, Centronias, jessicamaybe, redmushie
+  changes:
+    - type: Add
+      message: Added interaction particles to add clarity to what people are doing.
+    - type: Add
+      message: Many electrical things will spark when damaged.
+    - type: Add
+      message: Added sparks for RCDs/RPDs, igniters, and welders turning on!
+    - type: Add
+      message: Pulling now has a unique particle effect.
+  id: 2807
+  time: '2026-12-21T23:15:09.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/962
+- author: BoskiYourk
+  changes:
+    - type: Tweak
+      message: >-
+        Changed the Unstable BDSS projectile from a window piercing bolt to a
+        bursting bolt
+  id: 2808
+  time: '2026-12-21T23:24:52.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/965
+- author: rebaserHEAD
+  changes:
+    - type: Tweak
+      message: Shuttle Statistics now comes preinstalled on your PDA.
+    - type: Remove
+      message: >-
+        Removed the Shuttle Statistics cartridge from the contractor loadout and
+        AstroVend, since every PDA has the app now.
+  id: 2809
+  time: '2026-12-22T18:35:12.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/971
+- author: TheRealMasterChief117
+  changes:
+    - type: Add
+      message: >-
+        Added an option under Graphics for disabling and enabling the new
+        interaction effects (hands and item interaction ghosts)
+    - type: Fix
+      message: >-
+        Fixed ship stores sometimes giving the 'manifest does not match loaded
+        grid' error. This shouldn't happen in the future, report if it does
+    - type: Fix
+      message: >-
+        Fixed pickup magnets (like ore bags and plant bags) stalling on ship
+        load.
+    - type: Fix
+      message: Fixed AME controllers being strange on ship load.
+  id: 2810
+  time: '2026-12-22T19:12:12.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/972
+- author: TheRealMasterChief117
+  changes:
+    - type: Add
+      message: The TDF shipyard console now has a button to rename ships
+  id: 2811
+  time: '2026-12-22T22:53:00.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/974
+- author: BoskiYourk
+  changes:
+    - type: Tweak
+      message: Updated the guidebook to have a dedicated Modification Station section!
+    - type: Tweak
+      message: >-
+        Updated the RND tree to better reflect what a player is meant to have
+        for modifying MSO equipment
+    - type: Tweak
+      message: >-
+        Updated the unstable projectiles for the HYPR and BDSS to be more
+        in-line with what the guns are meant to be power-level wise
+    - type: Tweak
+      message: >-
+        Reduces the charge-rate of the HYPR MDF-R and reduces the spread buff
+        that they HYPR MDF-O get
+    - type: Fix
+      message: >-
+        Fixed the MSO-PD BDSS and HYPR cartridges not fitting into ammo and gun
+        cases
+    - type: Fix
+      message: Fixed the MSO-PD BDSS not fitting into sidearm racks
+  id: 2812
+  time: '2026-12-23T23:13:46.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/976
+- author: whaaaaaaaaaaat
+  changes:
+    - type: Add
+      message: Adds The Abunai, a small and dangerous expedition ship.
+    - type: Remove
+      message: The Duran has been taken out back of Venmar and shot.
+  id: 2813
+  time: '2026-12-23T23:18:57.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/941
+- author: Nox38
+  changes:
+    - type: Add
+      message: Added TDF armband, obtainable from loadout and TDFDrobe
+    - type: Tweak
+      message: IFF strobes are now an armband slot item.
+  id: 2814
+  time: '2026-12-23T23:21:54.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/924

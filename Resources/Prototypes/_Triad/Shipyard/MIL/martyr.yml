@@ -8,7 +8,7 @@
   name: AVM Martyr
   description: "AVM Martyr — це компактний бойовий корабель середнього класу, який здатний використовувати FTL і призначений для ближнього бою. З легким бронюванням і великою вогневою міццю, це перший вибір із Argent Vessel Matrix для початківців мисливців за дронами. Оснащений 2 220-мм гарматами та 2 90-мм автоматичними гарматами."
   price: 110000
-  category: Medium
+  category: Frigate
   group: Military
   shuttlePath: /SharedMaps/_Triad/Shuttles/MIL/martyr.yml
   guidebookPage: Null

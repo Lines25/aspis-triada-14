@@ -44,7 +44,7 @@
 ## TIER 1
 - type: entity
   parent: MercenaryDuffelGiftBox
-  id: ClothingBackpackDuffelMecranaryTier1Pistol
+  id: ClothingBackpackDuffelMercenaryTier1Pistol
   categories: [ HideSpawnMenu ]
   components:
   - type: SpawnItemsOnUse
@@ -57,7 +57,7 @@
     - id: SpaceCash500
       prob: 0.45
     # Weapons
-    - id: WeaponPistolMk58Expedition
+    - id: WeaponPistolMk58 # Triad: Removes Expedition Variants
       prob: 0.9
     # Armor
     - id: ClothingOuterVestWebMercenary
@@ -77,7 +77,7 @@
 
 - type: entity
   parent: MercenaryWebbingBox
-  id: ClothingBeltWebbingMecranaryTier1Pistol
+  id: ClothingBeltWebbingMercenaryTier1Pistol
   categories: [ HideSpawnMenu ]
   components:
   - type: SpawnItemsOnUse
@@ -100,7 +100,7 @@
 
 - type: entity
   parent: MercenaryDuffelGiftBox
-  id: ClothingBackpackDuffelMecranaryTier1Novalite
+  id: ClothingBackpackDuffelMercenaryTier1Novalite
   categories: [ HideSpawnMenu ]
   components:
   - type: SpawnItemsOnUse
@@ -140,7 +140,7 @@
 
 - type: entity
   parent: MercenaryWebbingBox
-  id: ClothingBeltWebbingMecranaryTier1Novalite
+  id: ClothingBeltWebbingMercenaryTier1Novalite
   categories: [ HideSpawnMenu ]
   components:
   - type: SpawnItemsOnUse
@@ -161,7 +161,7 @@
 ## TIER 2
 - type: entity
   parent: MercenaryDuffelGiftBox
-  id: ClothingBackpackDuffelMecranaryTier2Shotgun
+  id: ClothingBackpackDuffelMercenaryTier2Shotgun
   categories: [ HideSpawnMenu ]
   components:
   - type: SpawnItemsOnUse
@@ -201,7 +201,7 @@
 
 - type: entity
   parent: MercenaryWebbingBox
-  id: ClothingBeltWebbingMecranaryTier2Shotgun
+  id: ClothingBeltWebbingMercenaryTier2Shotgun
   categories: [ HideSpawnMenu ]
   components:
   - type: SpawnItemsOnUse
@@ -215,7 +215,7 @@
 
 - type: entity
   parent: MercenaryDuffelGiftBox
-  id: ClothingBackpackDuffelMecranaryTier2Revolver
+  id: ClothingBackpackDuffelMercenaryTier2Revolver
   categories: [ HideSpawnMenu ]
   components:
   - type: SpawnItemsOnUse
@@ -259,7 +259,7 @@
 
 - type: entity
   parent: MercenaryWebbingBox
-  id: ClothingBeltWebbingMecranaryTier2Revolver
+  id: ClothingBeltWebbingMercenaryTier2Revolver
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
@@ -283,7 +283,7 @@
 ## TIER 3
 - type: entity
   parent: MercenaryDuffelGiftBox
-  id: ClothingBackpackDuffelMecranaryTier3Medic
+  id: ClothingBackpackDuffelMercenaryTier3Medic
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
@@ -330,7 +330,7 @@
 
 - type: entity
   parent: MercenaryWebbingBox
-  id: ClothingBeltMecranaryTier3Medic
+  id: ClothingBeltMercenaryTier3Medic
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
@@ -358,7 +358,7 @@
 
 - type: entity
   parent: MercenaryDuffelGiftBox
-  id: ClothingBackpackDuffelMecranaryTier3Assault
+  id: ClothingBackpackDuffelMercenaryTier3Assault
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
@@ -405,7 +405,7 @@
 
 - type: entity
   parent: MercenaryWebbingBox
-  id: ClothingBeltMecranaryTier3Assault
+  id: ClothingBeltMercenaryTier3Assault
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
@@ -433,7 +433,7 @@
 ## TIER 4
 - type: entity
   parent: MercenaryDuffelGiftBox
-  id: ClothingBackpackDuffelMecranaryTier4Captain
+  id: ClothingBackpackDuffelMercenaryTier4Captain
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
@@ -479,7 +479,7 @@
     - id: SpaceCash2500
       prob: 0.1
     # Weapons
-    - id: WeaponSniperRepeaterExpedition
+    - id: WeaponSniperRepeater # Triad: Removes Expedition Variants
       prob: 0.9
     - id: WeaponRifleMR8C # mono
       prob: 0.05

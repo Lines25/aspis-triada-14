@@ -1,4 +1,15 @@
 - type: loadoutGroup
+  id: TdfArmband
+  name: loadout-group-armband
+  minLimit: 0
+  maxLimit: 2
+  loadouts:
+  - ClothingArmbandIFFOrange
+  - ClothingArmbandTDF
+  fallbacks:
+  - ClothingArmbandIFFOrange
+
+- type: loadoutGroup
   id: TdfBackpack
   name: loadout-group-contractor-backpack
   minLimit: 1
@@ -70,7 +81,6 @@
   maxLimit: 1
   loadouts:
   - ContractorClothingNeckIFFOrange
-  - ContractorClothingNeckIFFNeutral
   fallbacks:
   - ContractorClothingNeckIFFOrange
 
@@ -115,7 +125,7 @@
   fallbacks:
   - ClothingHeadsetTdf
 
-# Senior headsets
+# Senior headsets - default to no fireteam channels
 - type: loadoutGroup
   id: TdfEarsSenior
   name: loadout-group-contractor-ears
@@ -125,6 +135,28 @@
   - ClothingHeadsetTdfCommand
   fallbacks:
   - ClothingHeadsetAltTdfCommand
+
+# Officer headsets - default to all fireteam channels
+- type: loadoutGroup
+  id: TdfEarsOfficer
+  name: loadout-group-contractor-ears
+  minLimit: 1
+  loadouts:
+  - ClothingHeadsetAltTdfOfficer
+  - ClothingHeadsetTdfOfficer
+  fallbacks:
+  - ClothingHeadsetAltTdfOfficer
+
+# Senior Officer headsets - highcomm and all TDF channels
+- type: loadoutGroup
+  id: TdfEarsSeniorOfficer
+  name: loadout-group-contractor-ears
+  minLimit: 1
+  loadouts:
+  - ClothingHeadsetAltTdfSeniorOfficer
+  - ClothingHeadsetTdfSeniorOfficer
+  fallbacks:
+  - ClothingHeadsetAltTdfSeniorOfficer
 
 # vests
 - type: loadoutGroup

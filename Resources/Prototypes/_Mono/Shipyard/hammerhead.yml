@@ -10,13 +10,13 @@
   name: UI-SKR Hammerhead
   description: "Багатоцільовий найманий корабель з озброєнням: 4 225-мм гармати, 4 20-мм ПД, 6 57-мм автоматичних гармат. Трохи не вистачає захисту порівняно з нормальними військовими кораблями такого розміру."
   price: 200000 # Its a ~10k markup, it really is that expensive.
-  category: Large
+  category: Cruiser
   group: Military
   shuttlePath: /SharedMaps/_Mono/Shuttles/hammerhead.yml
   guidebookPage: Null
   class:
   - Patrol
-  - Corvette
+  - Combat
   - Science
   - Salvage
   - Medical
@@ -31,7 +31,7 @@
   minPlayers: 0
   stations:
     Hammerhead:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Hammerhead MIL{1}'

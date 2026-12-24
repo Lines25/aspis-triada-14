@@ -31,7 +31,7 @@
   # minPlayers: 0
   # stations:
     # MailPod:
-      # stationProto: StandardFrontierVessel
+      # stationProto: StandardTriadExpedVessel
       # components:
         # - type: StationNameSetup
           # mapNameTemplate: 'Mail Pod CO{1}'

@@ -10,7 +10,7 @@
   name: RSC-Scallywag
   description: "Виникла з глибин Тесея, невідомого виробника приблизно століття тому, Scallywag не була створена за допомогою схем, місяців досліджень чи мозкового штурму старих інженерів. Вона була створена за допомогою наявних ресурсів, розроблена, щоб стати наконечником проти тих, хто намагався вирвати «чесних» громадян із їхніх гнізд і встановити справедливість і закон, як вони люблять це називати..."
   price: 120000 # 89K base x 1.35 -> 120K (35% markup).
-  category: medium
+  category: Frigate
   group: Scrap
   shuttlePath: /SharedMaps/_Mono/Shuttles/Scrap/scallywag.yml
   guidebookPage: Null
@@ -28,7 +28,7 @@
   minPlayers: 0
   stations:
     Scallywag:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Scallywag MIL{1}'

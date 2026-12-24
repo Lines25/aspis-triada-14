@@ -18,6 +18,7 @@
     - LedgerCartridge
     - BountyContractsCartridge
     - TriTalkCartridge # Triad
+    - ShuttleStatisticsCartridge
 
 - type: entity
   parent: EngineerPDA

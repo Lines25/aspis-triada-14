@@ -11,7 +11,7 @@ namespace Content.Shared.Storage.Components;
 [NetworkedComponent, AutoGenerateComponentState] // Frontier
 public sealed partial class MagnetPickupComponent : Component
 {
-    [ViewVariables(VVAccess.ReadWrite), DataField("nextScan", customTypeSerializer: typeof(TimeOffsetSerializer))] // Triad - time offset
+    [ViewVariables(VVAccess.ReadWrite)] // Triad - remove datafield so it doesn't save
     [AutoPausedField]
     public TimeSpan NextScan = TimeSpan.Zero;
 

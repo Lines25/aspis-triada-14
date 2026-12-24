@@ -1,0 +1,247 @@
+﻿- type: entity
+  abstract: true
+  parent: BaseBullet
+  id: BaseBulletPlasma
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Reflective
+    reflective:
+    - Plasma
+  - type: FlyBySound
+    sound:
+      collection: EnergyMiss
+      params:
+        volume: 5
+  - type: Fixtures
+    fixtures:
+      projectile:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.15,-0.3,0.15,0.3"
+        hard: false
+        mask:
+        - Impassable
+        - BulletImpassable
+      fly-by: &flybyfixture
+        shape: !type:PhysShapeCircle
+          radius: 1.5
+        layer:
+        - Impassable
+        - MidImpassable
+        - HighImpassable
+        - LowImpassable
+        hard: False
+  - type: Ammo
+  - type: Projectile
+    soundHit:
+      collection: MeatLaserImpact
+      params:
+        variation: 0.15
+  - type: AddPlasmaBurningOnHit
+    damage:
+      types:
+        Heat: 5
+        Caustic: 5
+        Structural: 35
+    color: "#fffff0"
+    duration: 17
+    armorPenetration: 0.65
+    addStacks: 2
+    whitelist:
+      components:
+      - HumanoidAppearance
+      - PlasmaBurnEligible
+  - type: Tracer
+    color: "#20073a"
+    length: 3
+
+- type: entity
+  id: BulletImpactEffectPlasma
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: TimedDespawn
+    lifetime: 0.2
+  - type: Sprite
+    drawdepth: Effects
+    layers:
+    - shader: unshaded
+      map: ["enum.EffectLayers.Unshaded"]
+      sprite: _Triad/Objects/Weapons/Guns/Projectiles/plasma_projectiles.rsi
+      state: impact
+  - type: PointLight
+    enabled: true
+    color: "#d48849"
+    radius: 2
+    energy: 2
+  - type: EffectVisuals
+  - type: Tag
+    tags:
+    - HideContextMenu
+
+- type: entity
+  parent: BaseBulletPlasma
+  id: BulletPlasmaLight
+  categories: [ HideSpawnMenu ]
+  name: light plasma bolt
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Projectiles/plasma_projectiles.rsi
+    layers:
+    - state: light
+      shader: unshaded
+  - type: PointLight
+    enabled: true
+    color: "#d48849"
+    radius: 2
+    energy: 2
+  - type: Projectile
+    impactEffect: BulletImpactEffectPlasma
+    damage:
+      types:
+        Heat: 12
+        Caustic: 3
+  - type: AddPlasmaBurningOnHit
+    damage:
+      types:
+        Heat: 4
+        Caustic: 3
+        Structural: 15
+    color: "#fffff0"
+    duration: 10
+    armorPenetration: 0.65
+    addStacks: 2
+    whitelist:
+      components:
+      - HumanoidAppearance
+      - PlasmaBurnEligible
+
+- type: entity
+  parent: BaseBulletPlasma
+  id: BulletPlasmaMediumTriad
+  categories: [ HideSpawnMenu ]
+  name: medium plasma bolt
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Projectiles/plasma_projectiles.rsi
+    layers:
+    - state: medium
+      shader: unshaded
+  - type: PointLight
+    enabled: true
+    color: "#d48849"
+  - type: Projectile
+    impactEffect: BulletImpactEffectPlasma
+    damage:
+      types:
+        Heat: 25
+        Caustic: 10
+  - type: AddPlasmaBurningOnHit
+    damage:
+      types:
+        Heat: 6
+        Caustic: 5
+        Structural: 35
+    color: "#fffff0"
+    duration: 17
+    armorPenetration: 0.65
+    addStacks: 2
+    whitelist:
+      components:
+      - HumanoidAppearance
+      - PlasmaBurnEligible
+
+# Unstable Projectiles
+
+- type: entity
+  parent: BulletPlasmaLight
+  id: BaseBulletPlasmaLightBarrage
+  categories: [ HideSpawnMenu ]
+  name: lighter plasma bolt
+  components:
+  - type: Projectile
+    impactEffect: BulletImpactEffectPlasma
+    damage:
+      types:
+        Heat: 7
+        Caustic: 3
+
+- type: entity
+  parent: BaseBulletPlasmaLightBarrage
+  id: BulletPlasmaLightBarrage
+  categories: [ HideSpawnMenu ]
+  name: carbine plasma barrage
+  components:
+  - type: ProjectileSpread
+    proto: BaseBulletPlasmaLightBarrage
+    count: 2
+    spread: 22.5
+
+- type: entity
+  parent: BulletPlasmaLight
+  id: BulletPlasmaBusrtFragment
+  name: bursted plasma bolt
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    deleteOnCollide: true
+    damage:
+      types:
+        Heat: 3
+        Caustic: 2
+    armorPenetration: -0.85
+  - type: AddPlasmaBurningOnHit
+    damage:
+      types:
+        Heat: 3
+        Caustic: 2
+        Structural: 15
+    color: "#fffff0"
+    duration: 15
+    addStacks: 3
+  - type: TimedDespawn
+    lifetime: 0.2
+
+- type: entity
+  parent: [BulletPlasmaMediumTriad, BaseBulletTrigger]
+  id: BulletPlasmaBursting
+  categories: [ HideSpawnMenu ]
+  name: bursting plasma bolt
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Projectiles/plasma_projectiles.rsi
+    layers:
+    - state: heavy
+      shader: unshaded
+  - type: PointLight
+    enabled: true
+    color: "#d48849"
+    radius: 4
+    energy: 4
+  - type: Projectile
+    impactEffect: BulletImpactEffectPlasma
+    damage:
+      types:
+        Heat: 20
+        Caustic: 10
+  - type: AddPlasmaBurningOnHit
+    damage:
+      types:
+        Heat: 4
+        Caustic: 3
+        Structural: 35
+    color: "#fffff0"
+    duration: 17
+    armorPenetration: 0.65
+    addStacks: 1
+    whitelist:
+      components:
+      - HumanoidAppearance
+      - PlasmaBurnEligible
+  - type: ProjectileGrenade
+    fillPrototype: BulletPlasmaBusrtFragment
+    capacity: 12
+  - type: TriggerOnCollide
+    fixtureID: projectile
+  - type: ContainerContainer
+    containers:
+      cluster-payload: !type:Container

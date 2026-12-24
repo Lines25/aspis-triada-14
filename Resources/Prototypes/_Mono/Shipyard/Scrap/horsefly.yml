@@ -10,7 +10,7 @@
   name: GSI Horsefly
   description: "Легкий артилерійський корабель, зроблений із металобрухту, злитого божевільною групою найманців, він створений для того, щоб випустити один снаряд і загинути. Не надається будь-яка форма атмосфери, візьміть свій костюм."
   price: 32500 # it's a heap of scrap
-  category: Small
+  category: Cutter
   group: Scrap
   shuttlePath: /SharedMaps/_Mono/Shuttles/Scrap/horsefly.yml
   guidebookPage: Null
@@ -27,7 +27,7 @@
   minPlayers: 0
   stations:
     Horsefly:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Horsefly SRP-MIL{1}'

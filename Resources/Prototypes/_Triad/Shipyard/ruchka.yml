@@ -12,7 +12,7 @@
   name: PDM Ruchka
   description: "Невеликий шатл вміщує офіс, зал очікування та особисту спальню. Ідеально підходить для адвокатів у дорозі!"
   price: 35640
-  category: Small
+  category: Frigate
   group: Shipyard
   shuttlePath: /SharedMaps/_Triad/Shuttles/ruchka.yml
   #guidebookPage: null
@@ -28,7 +28,7 @@
   minPlayers: 0
   stations:
     Ruchka:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Ruchka CIV{1}'

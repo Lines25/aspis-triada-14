@@ -838,12 +838,22 @@ public sealed partial class ChatSystem : SharedChatSystem
         // Get the entity's apparent name (if no override provided).
         var ent = Identity.Entity(source, EntityManager);
         string name = FormattedMessage.EscapeText(nameOverride ?? Name(ent));
+        /* Triad start - special treatment for emotes with possessives
+         * e.g. "@'s eyes widen" results in "[name]'s eyes widen" as opposed to
+         * "[name] 's eyes widen"
+         */
+        var message = FormattedMessage.RemoveMarkupOrThrow(action);
+        var meWrapMessage = message.StartsWith("'")
+            ? "chat-manager-entity-me-wrap-message-possessive"
+            : "chat-manager-entity-me-wrap-message"
+            ;
 
         // Emotes use Identity.Name, since it doesn't actually involve your voice at all.
-        var wrappedMessage = Loc.GetString("chat-manager-entity-me-wrap-message",
+        var wrappedMessage = Loc.GetString(meWrapMessage,
             ("entityName", name),
             ("entity", ent),
-            ("message", FormattedMessage.RemoveMarkupOrThrow(action)));
+            ("message", message));
+        /* Triad end */
         if (checkEmote)
         {
             if (IsRegisteredEmote(action))

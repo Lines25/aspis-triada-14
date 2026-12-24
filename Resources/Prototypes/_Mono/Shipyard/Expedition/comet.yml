@@ -4,7 +4,7 @@
   name: CDF Comet # Triad, name and description change
   description: "Старе демілітаризоване, універсальне судно на всі руки, яке використовувалося, коли ще існували Сили цивільної оборони."
   price: 135000
-  category: Large
+  category: Cruiser
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/Expedition/comet.yml
   guidebookPage: null
@@ -22,7 +22,7 @@
   minPlayers: 0
   stations:
     Comet:
-      stationProto: StandardFrontierExpeditionVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Comet EXP{1}'

@@ -1,0 +1,38 @@
+#  Triad: Normal Lattice because why wasn't it in here.
+- type: rcd
+  id: Lattice
+  name: rcd-component-lattice
+  category: WallsAndFlooring
+  sprite: /Textures/Tiles/lattice.png
+  mode: ConstructTile
+  prototype: Lattice
+  cost: 1
+  delay: 1
+  collisionMask: InteractImpassable
+  rules:
+    - CanBuildOnEmptyTile
+  fx: EffectRCDConstruct1
+
+- type: rcd
+  id: WallShuttle
+  category: WallsAndFlooring
+  sprite: /Textures/_Triad/Interface/Radial/RCD/shuttle_wall.png
+  mode: ConstructObject
+  prototype: WallShuttle
+  cost: 6
+  delay: 2
+  collisionMask: Impassable
+  fx: EffectRCDConstruct2
+  allowMultiDirection: false
+
+- type: rcd
+  id: APCBasic
+  category: Electrical
+  sprite: /Textures/_Triad/Interface/Radial/RCD/apc.png
+  mode: ConstructObject
+  prototype: APCBasic
+  constructionRecipe: APC
+  cost: 12
+  delay: 2
+  rotation: User
+  fx: EffectRCDConstruct2

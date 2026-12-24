@@ -9,7 +9,7 @@
   name: SKR Peregrine
   description: "Спеціальне рятувальне судно з 6 шахтними автопульсерами. Жодного оборонного озброєння, окрім цього. Поставляється з приводом FTL."
   price: 60000
-  category: Medium
+  category: Frigate
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/peregrine.yml
   guidebookPage: Null
@@ -25,7 +25,7 @@
   minPlayers: 0
   stations:
     Peregrine:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Peregrine CIV{1}'

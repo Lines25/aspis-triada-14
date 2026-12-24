@@ -227,6 +227,8 @@
   - WeaponPistolStiletto
   - WeaponRiflePike
   - WeaponShotgunBombadier
+  - WeaponPlasmaHYPR
+  - WeaponPlasmaBDSS
 #Triad End
 - type: latheRecipePack
   id: NFMercenaryTechfabDeprecatedEmag

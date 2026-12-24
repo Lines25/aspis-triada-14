@@ -11,7 +11,7 @@
   name: DRD Erudite
   description: "Високотехнологічна дослідницька платформа від DRD. Спочатку розроблений як судно Shipmind, кожен Erudite містить ядро ​​штучного інтелекту, експериментальний привід CTLA-160 Bluespace FTL і злегка завищений реактор Z-Pinch."
   price: 94000
-  category: Small
+  category: Frigate
   group: Shipyard
   shuttlePath: /SharedMaps/_Triad/Shuttles/CIV/erudite.yml
   #guidebookPage: ShipyardErudite
@@ -27,7 +27,7 @@
   minPlayers: 0
   stations:
     Erudite:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'Erudite SCI{1}'

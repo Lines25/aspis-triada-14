@@ -99,6 +99,7 @@
   - ArtifactAnalyzerMachineCircuitboard
   - ArtifactCrusherMachineCircuitboard
   # - DataFarmResearchCircuitboard
+  - ModificationStationMachineCircuitboard # Triad
 
 - type: latheRecipePack
   id: CameraBoards

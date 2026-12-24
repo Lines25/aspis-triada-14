@@ -1,13 +1,89 @@
 - type: loadout
+  id: BoxPaper
+  storage:
+    back:
+    - BoxPaper
+
+- type: loadout
+  id: BoxPaperOffice
+  storage:
+    back:
+    - BoxPaperOffice
+
+- type: loadout
+  id: BoxPaperCaptainsThoughts
+  storage:
+    back:
+    - BoxPaperCaptainsThoughts
+
+- type: loadout
+  id: BoxReamClassic
+  storage:
+    back:
+    - BoxReamClassic
+
+- type: loadout
+  id: BoxReamBright
+  storage:
+    back:
+    - BoxReamBright
+
+- type: loadout
+  id: BoxFolderRed
+  storage:
+    back:
+    - BoxFolderRed
+
+- type: loadout
+  id: BoxFolderGreen
+  storage:
+    back:
+    - BoxFolderGreen
+
+- type: loadout
+  id: BoxFolderBlue
+  storage:
+    back:
+    - BoxFolderBlue
+
+- type: loadout
+  id: BoxFolderGrey
+  storage:
+    back:
+    - BoxFolderGrey
+
+- type: loadout
+  id: BoxFolderClipboard
+  storage:
+    back:
+    - BoxFolderClipboard
+
+- type: loadout
+  id: BoxEnvelope
+  storage:
+    back:
+    - BoxEnvelope
+
+- type: loadout
+  id: BoxEnvelopeManila
+  storage:
+    back:
+    - BoxEnvelopeManila
+
+- type: loadout
+  id: DeskBell
+  storage:
+    back:
+    - DeskBell
+
+- type: loadout
   id: ContractorBusinessCardPackWhite
-  price: 200
   storage:
     back:
     - BusinessCardPackWhite
 
 - type: loadout
   id: ContractorBusinessCardPackBlack
-  price: 200
   storage:
     back:
     - BusinessCardPackBlack

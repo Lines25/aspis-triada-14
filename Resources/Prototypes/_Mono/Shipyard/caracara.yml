@@ -10,13 +10,12 @@
   name: MI-COR Caracara
   description: "Аварійний фрегат Militia Ironworks, оснащений лазером супермінування Apollo. Його передня кабіна забезпечує чіткий огляд місця розкопок. Включає надефективний пінч-реактор, базовий FTL і компактний камбуз для тривалих змін у стрічці. У парі з Apollo його три 20-мм кріплення забезпечують достатній оборонний вогонь."
   price: 71000
-  category: Medium
+  category: Frigate
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/caracara.yml
   guidebookPage: null
   class:
   - Salvage
-  - frigate
   engine:
   - plasma
 
@@ -27,7 +26,7 @@
   minPlayers: 0
   stations:
     caracara:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Caracara CIV{1}'

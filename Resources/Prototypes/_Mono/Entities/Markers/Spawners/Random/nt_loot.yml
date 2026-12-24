@@ -113,7 +113,7 @@
     - !type:NestedSelector
       tableId: NTLootHardsuitTrunk
       prob: 0.75
-
+# Triad start: Adding additional unobtainable pre fracture nanotrasen security gear + Cleaning up very rare (0.05) lootpools to not pickup junk items.
 - type: entityTable
   id: NTLootClothingT1Trunk
   table: !type:GroupSelector
@@ -131,7 +131,18 @@
         - id: ClothingUniformJumpsuitSec
         - id: ClothingUniformJumpskirtSec
         - id: ClothingUniformJumpsuitSecGrey
-        - id: ClothingUniformJumpskirtSecGrey  
+        - id: ClothingUniformJumpskirtSecGrey
+        - id: ClothingUniformSecurityTrooper
+        - id: ClothingHeadHatSecurityTrooper
+        - id: ClothingUniformJumpsuitDetective
+        - id: ClothingUniformJumpskirtDetective
+        - id: ClothingUniformJumpsuitDetectiveGrey
+        - id: ClothingUniformJumpskirtDetectiveGrey
+        - id: ClothingEyesHudSecurity
+        - id: FlashlightSeclite
+        - id: ClothingOuterCoatDetective
+        - id: ClothingOuterVestDetective
+        - id: ClothingOuterCoatDetectiveLoadoutGrey
       - !type:GroupSelector
         weight: 1.745
         children:
@@ -146,17 +157,21 @@
         - id: ClothingOuterWinterHoS
         - id: ClothingShoesBootsWinterHoS
         - id: UndeterminedVoidsuitSecurity
-      - !type:GroupSelector
-        weight: 0.05
-        children:
         - id: ClothingUniformJumpsuitNanotrasen
         - id: ClothingMaskClownSecurity
         - id: ClothingHeadHatHoodBioSecurity
         - id: ClothingOuterBioSecurity
         - id: ClothingNeckSecuritymedal
         - id: SecurityWhistle
+        - id: ClothingUniformJumpsuitHoSParadeMale
+        - id: ClothingUniformJumpskirtHoSParadeMale # Triad: I cannot for the life of me understand how these are both male, i guess Nanotrasen loved male kilts.
+        - id: RubberStampHos
+        - id: RubberStampDetective
+      - !type:GroupSelector
+        weight: 0.05
+        children:
         - id: UndeterminedVoidsuitHeadOfSecurity
-  
+
 - type: entityTable
   id: NTLootClothingT2Trunk
   table: !type:GroupSelector
@@ -167,20 +182,20 @@
       - !type:GroupSelector
         weight: 2.75
         children:
-        - id: ClothingHeadHelmetERTEngineer
-        - id: ClothingHeadHelmetERTMedic
-        - id: ClothingHeadHelmetERTMailCarrier
-        - id: ClothingHeadHelmetERTJanitor
-        - id: ClothingHeadHelmetERTSecurity
-        - id: ClothingHeadHelmetERTLeader
         - id: ClothingUniformJumpsuitWarden
         - id: ClothingUniformJumpskirtWarden
-        - id: ClothingHeadHelmetERTMedic
         - id: ClothingOuterWinterWardenUnarmored
         - id: ClothingHeadHatWarden
         - id: ClothingHeadHatBeretWarden
+        - id: ClothingShoesBootsWinterWarden # Triad: I dont know why this was previously in the 0.05 weight lootpool
+        - id: ClothingUniformJumpsuitBrigmedic
+        - id: ClothingUniformJumpskirtBrigmedic
+        - id: ClothingHeadHatBeretBrigmedic
+        - id: ClothingBackpackSatchelBrigmedic
+        - id: ClothingBackpackBrigmedic
+        - id: ClothingBackpackDuffelBrigmedic
       - !type:GroupSelector
-        weight: 1.745
+        weight: 1.745 # Triad: I dont really know why we have ERT gear in the same case as NT warden gear, when the previous rarity of case has Hos gear, feels backwards in my opinion
         children:
         - id: ClothingUniformJumpsuitERTJanitor
         - id: ClothingUniformJumpsuitERTEngineer
@@ -192,13 +207,20 @@
         - id: ClothingMaskGasERT
         - id: ClothingOuterCoatWarden
         - id: ClothingOuterWinterWarden
+        - id: ClothingShoesBootsMagAdv
+        - id: ClothingShoesBootsMagGaloshes
+        - id: ClothingHeadHelmetERTEngineer
+        - id: ClothingHeadHelmetERTMedic
+        - id: ClothingHeadHelmetERTMailCarrier
+        - id: ClothingHeadHelmetERTJanitor
+        - id: ClothingHeadHelmetERTSecurity
+        - id: ClothingHeadHelmetERTLeader
+        - id: RubberStampWarden
       - !type:GroupSelector
         weight: 0.05
         children:
         - id: ClothingOuterHardsuitWarden
-        - id: ClothingShoesBootsMagAdv
-        - id: ClothingShoesBootsMagGaloshes
-        - id: ClothingShoesBootsWinterWarden
+        - id: ClothingOuterHardsuitBrigmedic
 
 - type: entityTable
   id: NTLootClothingT3Trunk
@@ -215,6 +237,10 @@
         - id: ClothingUniformJumpsuitCentcomOfficial
         - id: ClothingUniformJumpskirtCentcomFormalDress
         - id: ClothingUniformJumpsuitCentcomFormal
+        - id: ClothingEyesGlassesHiddenSecurity
+        - id: BedsheetCentcom
+        - id: ClothingNeckScarfStripedCentcom
+        - id: ClothingUniformJumpsuitCentcomAgent
       - !type:GroupSelector
         weight: 1.745
         children:
@@ -227,11 +253,9 @@
       - !type:GroupSelector
         weight: 0.05
         children:
-        - id: ClothingUniformJumpsuitCentcomAgent
-        - id: ClothingNeckScarfStripedCentcom
         - id: ClothingMaskGasDeathSquad
         - id: ClothingUniformJumpsuitDeathSquad
-        - id: BedsheetCentcom
+        - id: RubberStampCentcom
 
 - type: entityTable
   id: NTLootBackpackTrunk
@@ -289,3 +313,4 @@
         weight: 0.01
         children:
         - id: ClothingOuterHardsuitERTLeader
+# Triad End

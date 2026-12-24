@@ -19,7 +19,7 @@
   - MercenaryKammererLoadout
   - MercenaryDisablerSMGLoadout
   - MercenaryLaserCarbineLoadout
-  - MercenaryEnergyGunLoadout
+#  - MercenaryEnergyGunLoadout Triad: Removes the Energy Gun from the Loadout
 
 - type: loadoutGroup
   id: MercenaryPistol

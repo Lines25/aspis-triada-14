@@ -1,0 +1,109 @@
+﻿- type: entity
+  abstract: true
+  parent: BaseItem
+  id: BasePlasmaCartridge
+  components:
+  - type: Battery
+    pricePerJoule: 0.15
+    maxCharge: 750
+    startingCharge: 750
+  - type: MagazineVisuals
+    magState: mag
+    steps: 7
+    zeroVisible: false
+  - type: Appearance
+  - type: EmpResistance
+    coefficient: 0
+  - type: WeaponCaseInsertable
+
+# Carbine
+
+- type: entity
+  parent: BasePlasmaCartridge
+  id: PlasmaCartridgeHYPR
+  name: MSO-PD HYPR cartridge
+  description: A plasma cartridge for the MSO-PD HYPR. When powered, it refills with plasma.
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Ammunition/Magazines/Plasma_Cartridges/HYPR/basic.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-unshaded-6
+      map: ["enum.GunVisualLayers.MagUnshaded"]
+      shader: unshaded
+  - type: ProjectileBatteryAmmoProvider
+    proto: BulletPlasmaLight
+    fireCost: 16.5
+  - type: Tag
+    tags:
+    - PlasmaCartridgeHYPR
+
+- type: entity
+  parent: BasePlasmaCartridge
+  id: PlasmaCartridgeHYPRUnstable
+  name: MSO-PD HYPR unstable cartridge
+  description: A plasma cartridge for the MSO-PD HYPR. This one shoots forking plasma bolts.
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Ammunition/Magazines/Plasma_Cartridges/HYPR/unstable.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-unshaded-6
+      map: ["enum.GunVisualLayers.MagUnshaded"]
+      shader: unshaded
+  - type: ProjectileBatteryAmmoProvider
+    proto: BulletPlasmaLightBarrage
+    fireCost: 30
+  - type: Tag
+    tags:
+    - PlasmaCartridgeHYPR
+
+# Magnum
+
+- type: entity
+  parent: BasePlasmaCartridge
+  id: PlasmaCartridgeBDSS
+  name: MSO-PD BDSS cartridge
+  description: A plasma cartridge for the MSO-PD BDSS. When Powered, it refills with plasma.
+  components:
+  - type: Item
+    size: Tiny
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Ammunition/Magazines/Plasma_Cartridges/BDSS/basic.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-unshaded-6
+      map: ["enum.GunVisualLayers.MagUnshaded"]
+      shader: unshaded
+  - type: ProjectileBatteryAmmoProvider
+    proto: BulletPlasmaMediumTriad
+    fireCost: 62.5
+  - type: Tag
+    tags:
+    - PlasmaCartridgeBDSS
+
+- type: entity
+  parent: BasePlasmaCartridge
+  id: PlasmaCartridgeBDSSUnstable
+  name: MSO-PD BDSS unstable cartridge
+  description: A plasma cartridge for the MSO-PD BDSS. This one shoots voatile bursting plasma bolts.
+  components:
+  - type: Item
+    size: Tiny
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Ammunition/Magazines/Plasma_Cartridges/BDSS/unstable.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-unshaded-6
+      map: ["enum.GunVisualLayers.MagUnshaded"]
+      shader: unshaded
+  - type: ProjectileBatteryAmmoProvider
+    proto: BulletPlasmaBursting
+    fireCost: 125
+  - type: Tag
+    tags:
+    - PlasmaCartridgeBDSS

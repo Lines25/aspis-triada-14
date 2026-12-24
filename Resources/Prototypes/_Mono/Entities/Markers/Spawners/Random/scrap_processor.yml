@@ -288,6 +288,7 @@
     - id: RoboticArmCircuitboard
     - id: StorageBinCircuitboard
     - id: InteractorCircuitboard
+    - id: ModificationStationMachineCircuitboard # Triad
     - !type:GroupSelector
       children:
       - id: LatheUpgradeKitCryo

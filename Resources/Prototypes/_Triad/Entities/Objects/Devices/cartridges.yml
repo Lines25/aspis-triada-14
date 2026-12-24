@@ -1,0 +1,18 @@
+- type: entity
+  parent: NFBasePDACartridge
+  id: ShuttleStatisticsCartridge
+  name: ShuttleStats cartridge
+  description: A program for keeping track of your shuttles.
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Devices/cartridge.rsi
+    state: cart-ship-stats
+  - type: Icon
+    sprite: _Triad/Objects/Devices/cartridge.rsi
+    state: cart-ship-stats
+  - type: UIFragment
+    ui: !type:ShuttleStatisticsUi
+  - type: Cartridge
+    programName: shuttle-statistics-program-name
+    icon: { sprite: Objects/Devices/cartridge.rsi, state: cart }
+  - type: ShuttleStatisticsCartridge

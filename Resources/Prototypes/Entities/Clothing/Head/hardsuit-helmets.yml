@@ -51,9 +51,9 @@
       head-vox:
       - state: equipped-head-light-vox
         shader: unshaded
-      head-avali: #Starlight
-      - state: equipped-head-light-avali
-        shader: unshaded
+      # head-avali: #Starlight
+      # - state: equipped-head-light-avali
+      #   shader: unshaded
       head-vulpkanin: # Mono
       - state: equipped-head-light-vulpkanin
         shader: unshaded
@@ -67,10 +67,10 @@
       - state: equipped-head-vox
       - state: equipped-head-unshaded-vox
         shader: unshaded
-      head-avali: #Starlight
-      - state: equipped-head-avali
-      - state: equipped-head-unshaded-avali
-        shader: unshaded
+      # head-avali: #Starlight
+      # - state: equipped-head-avali
+      # - state: equipped-head-unshaded-avali
+      #   shader: unshaded
       head-vulpkanin: # Mono
       - state: equipped-head-vulpkanin
       - state: equipped-head-unshaded-vulpkanin

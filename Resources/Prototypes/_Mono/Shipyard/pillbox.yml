@@ -4,7 +4,7 @@
   name: TPC Pillbox
   description: "Модифікований шатл Takeaway, який перетворився з гарного маленького ресторану на мандрівну аптеку та бар, де є все, що знадобиться аптекарю для торгівлі своїми товарами. Сонячні апарати були знищені, а генератор замінено на реактор Pinch Fusion"
   price: 91000
-  category: Medium
+  category: Frigate
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/pillbox.yml
   guidebookPage: null
@@ -20,7 +20,7 @@
   minPlayers: 0
   stations:
     Pillbox:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Pillbox CIV{1}'

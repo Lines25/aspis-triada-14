@@ -28,7 +28,7 @@
 #  minPlayers: 0
 #  stations:
 #    Fortunate:
-#      stationProto: StandardFrontierExpeditionVessel
+#      stationProto: StandardTriadExpedVessel
 #      components:
 #        - type: StationNameSetup
 #          mapNameTemplate: 'Fortunate MIL{1}'

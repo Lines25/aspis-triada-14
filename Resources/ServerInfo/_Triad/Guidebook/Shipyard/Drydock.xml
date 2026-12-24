@@ -1,0 +1,94 @@
+<Document>
+	# Drydock
+
+	<Box Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+		<ColorBox OutlineColor="#a4885c" OutlineThickness="3" Margin="12" VerticalAlignment="Center">
+			<Box HorizontalAlignment="Center" VerticalAlignment="Center" Margin="4">
+				<GuideEntityEmbed Entity="ComputerShipyard" Caption=""/>
+			</Box>
+		</ColorBox>
+
+		<Box Orientation="Vertical" HorizontalAlignment="Left">
+			[mono][color=#897236]MAX BERTHS     [/color]  7 per bank account[/mono]
+
+			[mono][color=#897236]MAX STORAGE SIZE  [/color]  2400 tiles[/mono]
+		</Box>
+	</Box>
+
+	The Drydock tab on the shipyard console is where you can manage your stored ships. A stored ship sits in a [color=#a4885c][bold]berth[/bold][/color] inside of the station's drydock, and retrieving it empties that berth until the ship returns to port.
+
+	[color=#897236][mono]──── [color=#ffdd33][bold]BERTHS[/bold][/color] ──────────────────────────────────────────[/mono][/color]
+
+	Every ship you buy includes a berth of its hull class. Berths are automatically created with the purchase, but you can also buy them manually.
+    Berths can only fit ships within the size class or smaller. You'll need to upgrade your berth if your ship is too large for the berth.
+
+    Hull classes:
+
+	[mono]Cutter        up to 96 tiles      $2,500\nCorvette      up to 192 tiles     $5,000\nFrigate       up to 384 tiles    $10,000\nCruiser       up to 768 tiles    $20,000\nCapital       up to 1,536 tiles  $40,000\nSupercapital  above 1,536 tiles  $80,000[/mono]
+
+	- Selling an empty berth refunds half its price.
+    - Ships larger than 2400 tiles cannot be stored into a berth.
+    - You can see extra information about your ship with the [bold]Shuttle Statistics[/bold] PDA application.
+
+	[color=#897236][mono]──── [color=lime][bold]STORING[/bold][/color] ─────────────────────────────────────────[/mono][/color]
+
+	- First, dock at the station the console you are using is on.
+	- Ensure all crewmembers disembark from your shuttle.
+	- Pick a berth and press the store button. The button is greyed out for ships that are too small or too large to store.
+
+	[color=#897236][mono]──── [color=#00ccff][bold]RETRIEVING[/bold][/color] ──────────────────────────────────────[/mono][/color]
+
+	- The ship arrives from its berth and docks at the station.
+	- A pending rename, if you queued one, is applied to the shuttle.
+    - You may only have two ships out active in space at a time.
+
+	[color=#897236][mono]──── [color=#d9a441][bold]CARRIER SHIPS[/bold][/color] ─────────────────────────────────[/mono][/color]
+
+	A shipyard console aboard a ship is a carrier drydock. Carriers can be on a Cruiser-class ship or bigger. They can store and retrieves Cutter-class shuttles.
+
+	- A Cutter docks to the carrier and stores from the console as it would at a station. A retrieved Cutter arrives docked to the carrier.
+	- Carriers only allowed Cutter-class hulls, up to 96 tiles. Anything bigger should be stored at a station.
+	- Berth purchases, sales, transfers, renames and impound reclaims are done at a station.
+
+	[color=#897236][mono]──── [color=#00ccff][bold]CLEANING[/bold][/color] ──────────────────────────────────────[/mono][/color]
+
+    - Instead of traditionally storing a ship, you can use the 'Clean & store' button to request the ship to be cleaned when it arrives at the drydock.
+    - Any items not stored in containers, hazards such as puddles, and trash will be removed from your ship by technicians and sold if possible.
+    - This service is provided free of charge, but 25 percent of the revenue from the sold items will be collected as tax.
+
+	[color=#897236][mono]──── [color=#ffa500][bold]WHAT'S REMOVED ON STORE[/bold][/color] ───────────────────────────────[/mono][/color]
+
+	- Research points on a server reset on retrieve.
+	- Alien artifacts are known to be unstable after being activated. They will burst into artifact fragments when stored. Remove artifacts BEFORE storing your ship.
+	- Contraband permits owned by other citizens are removed.
+
+	[color=#897236][mono]──── [color=#ffa500][bold]TAX[/bold][/color] ───────────────────────────────[/mono][/color]
+
+	The Triad Frontier Association provides the Drydock service for lower costs than private shipyards.
+
+    Storing your ship is taxed on how difficult your ship is to maintain. This is determined through multiple factors:
+    - Any dangerous puddles, such as slipping hazards, flammable chemicals, or corrosive chemicals.
+    - Stored explosives.
+    - Multiple high-risk generators, such as the Z-pinch fusion reactor.
+    - Armor density.
+
+    A tax slip will print out from the shipyard console if you owe any taxes. All the information detailing when and how much is owed is located on the slip.
+
+	<Box>
+		<GuideEntityEmbed Entity="PaperTfaTaxReport"/>
+	</Box>
+
+    [bold]Taxes are only owed in the first retrieval of a cycle.[/bold] You will not need to pay for retrieving your ship more than once in the same cryo-cycle.
+
+	[color=#897236][mono]──── [color=#cc3333][bold]ROUND END[/bold][/color] ───────────────────────────────────────[/mono][/color]
+
+	An incoming [color=yellow]coronal mass ejection[/color] is announced 30 minutes before the round ends, with further warnings at 15 and 5 minutes. If your ship is still out at any of those marks, you get your own warning alongside the sector-wide one.
+
+	A ship still out when the round ends is impounded. What that costs and how to get it back is on the [textlink="Impound Lot" link="ImpoundLot"] page.
+
+	[color=#897236][mono]──── [color=#aa88cc][bold]SIDENOTES[/bold][/color] ───────────────────────────────────────[/mono][/color]
+
+	- The Drydock Registry on the shuttle records console lists every ship by owner, ship name or callsign, along with whether it is stored, underway, impounded or deregistered.
+	- You can transfer your ship deed to a new card with the press of the 'Transfer deed' button, in the event that you lose your deed.
+
+</Document>

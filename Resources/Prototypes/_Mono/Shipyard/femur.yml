@@ -10,7 +10,7 @@
   name: DIS Femur
   description: "DIS Femur, жадібна до влади загроза, — це судно середнього класу, яке здатне працювати на льотному судні. Сформований і оснащений усіма необхідними інструментами для агресивних операцій з борту. Незважаючи на те, що Drake Industries загалом відома своєю політикою неагресії в секторі, вони нещодавно почали викачувати цей підлий корпус, але керівна рада не робила публічних заяв."
   price: 93900
-  category: Medium
+  category: Frigate
   group: Military
   shuttlePath: /SharedMaps/_Mono/Shuttles/femur.yml
   guidebookPage: Null
@@ -26,7 +26,7 @@
   minPlayers: 0
   stations:
     Femur:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Femur MIL{1}'

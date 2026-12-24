@@ -10,7 +10,9 @@
   - MofficTranslator
   - XenoTranslator
   - AnimalTranslator
-  - ValyrianStandardTranslator
+  - BirdsongTranslator
+  - ScratchTranslator
+  - CaprineTranslator
   - ChittinTranslator
   - GaryTranslator # Mono
   - TerraSlavicTranslator # Mono
@@ -30,7 +32,7 @@
 #  - SolCommonTranslatorImplanter
   - RootSpeakTranslatorImplanter
   - MofficTranslatorImplanter
-  - ValyrianStandardTranslatorImplanter
+  - BirdsongTranslatorImplanter
   - ChittinTranslatorImplanter
   - GaryTranslatorImplanter # Mono
   - TerraSlavicTranslatorImplanter # Triad

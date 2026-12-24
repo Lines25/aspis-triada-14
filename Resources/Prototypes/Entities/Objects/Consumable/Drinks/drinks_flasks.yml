@@ -17,6 +17,7 @@
     solution: drink
   - type: ExaminableSolution
     examinableWhileClosed: false
+  - type: KeepOnShipSaveCleanup
 
 - type: entity
   id: DrinkFlaskVisualsOpenable

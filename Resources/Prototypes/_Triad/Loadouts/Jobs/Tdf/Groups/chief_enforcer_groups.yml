@@ -75,7 +75,5 @@
   minLimit: 0
   maxLimit: 1
   loadouts:
-  - ContractorClothingNeckIFFOrange
-  - ContractorClothingNeckIFFNeutral
   - ClothingNeckMantleTdfChiefEnforcer
   - ClothingNeckCloakTdfChiefEnforcer

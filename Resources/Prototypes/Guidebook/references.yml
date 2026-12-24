@@ -9,6 +9,7 @@
   - FoodRecipes
   - Writing
   - MedicalRecipes # Frontier
+  - ModificationStationRecipes # Triad: adds modification station recipes to the guidebook
 
 - type: guideEntry
   id: Drinks

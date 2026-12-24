@@ -1,8 +1,9 @@
 - type: entity
-  name: crispy
+  name: cat
   id: MobCatCrispy
   parent: EdibleBase
   description: Mistakes were made.
+  suffix: Crispy
   components:
   - type: FlavorProfile
     flavors:
@@ -86,15 +87,17 @@
   - type: DeepFried
     crispinessLevelSet: Crispy
     originalName: crispy
+  - type: NameModifier
+    baseName: cat
   - type: FriedTrait
     crispinessLevelSet: Crispy
 
 - type: entity
-  name: spooky
+  name: cat
   id: MobCatSpooky
   parent: MobCatCrispy
   description: A grave mistake.
-  suffix: Admeme # only way to get it at the moment
+  suffix: Admeme, Spooky # only way to get it at the moment
   components:
   - type: FlavorProfile
     flavors:
@@ -105,6 +108,8 @@
   - type: FriedTrait
     crispinessLevelSet: Spectral
   - type: Spectral
+  - type: NameModifier
+    baseName: cat
 
 - type: entity
   name: dragon omelette

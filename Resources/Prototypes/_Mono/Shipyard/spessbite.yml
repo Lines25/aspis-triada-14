@@ -12,7 +12,7 @@
   name: PTI Spessbite
   description: "Фуд-вантажівка, обладнана всіма зручностями, тісниться в майже клаустрофобному салоні. Хоча дуже затишно."
   price: 35000
-  category: Small
+  category: Corvette
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/spessbite.yml
   guidebookPage: null
@@ -30,7 +30,7 @@
   minPlayers: 0
   stations:
     Spessbite:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Spessbite CIV{1}'

@@ -43,7 +43,7 @@
   parent: CrateGenericSteel 
   id: CrateNanotrasen
   name: NT crate
-  description: A white and blue crate with the Nanotrasen Symbol.
+  description: A white and blue crate from a bygone era. # Triad - NT is gone.
   components:
   - type: Icon
     sprite: _Mono/Structures/Storage/Crates/nanotrasen.rsi
@@ -54,7 +54,7 @@
   parent: CrateGenericSteel 
   id: CrateNanotrasenDS
   name: menacing NT crate
-  description: A red and black crate with a menacing aura, it sends chills down your spine looking at it
+  description: A dusty-looking red and black crate with a menacing aura. # Triad - NT is gone.
   components:
   - type: Icon
     sprite: _Mono/Structures/Storage/Crates/nt_ds.rsi

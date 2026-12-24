@@ -15168,8 +15168,6 @@ entities:
     - type: Transform
       parent: 1
       pos: -2.5,-13.5
-    - type: Advertise
-      nextAdvertisementTime: 1102.2660653
 - proto: VendingMachineBooze
   entities:
   - uid: 2153
@@ -15177,8 +15175,6 @@ entities:
     - type: Transform
       parent: 1
       pos: -3.5,2.5
-    - type: Advertise
-      nextAdvertisementTime: 1278.2993157
 - proto: VendingMachineChefvend
   entities:
   - uid: 2154
@@ -15186,8 +15182,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 8.5,11.5
-    - type: Advertise
-      nextAdvertisementTime: 1048.2661884
 - proto: VendingMachineChemicals
   entities:
   - uid: 2155
@@ -15202,8 +15196,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 3.5,-13.5
-    - type: Advertise
-      nextAdvertisementTime: 931.2662564
 - proto: VendingMachineDinnerware
   entities:
   - uid: 2157
@@ -15211,8 +15203,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 7.5,12.5
-    - type: Advertise
-      nextAdvertisementTime: 1149.2993757
 - proto: VendingMachineGames
   entities:
   - uid: 2158
@@ -15220,8 +15210,6 @@ entities:
     - type: Transform
       parent: 1
       pos: -1.5,-8.5
-    - type: Advertise
-      nextAdvertisementTime: 1431.2991477
 - proto: VendingMachineNutri
   entities:
   - uid: 2159
@@ -15229,8 +15217,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 4.5,2.5
-    - type: Advertise
-      nextAdvertisementTime: 1373.2991567
 - proto: VendingMachineSeedsUnlocked
   entities:
   - uid: 2160
@@ -15238,8 +15224,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 6.5,2.5
-    - type: Advertise
-      nextAdvertisementTime: 983.2662064
 - proto: VendingMachineSovietSoda
   entities:
   - uid: 2161
@@ -15247,8 +15231,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 9.5,2.5
-    - type: Advertise
-      nextAdvertisementTime: 1179.2993057
 - proto: WallReinforced
   entities:
   - uid: 2162

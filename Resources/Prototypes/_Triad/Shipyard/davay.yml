@@ -1,0 +1,41 @@
+# Author Info
+# Sketchii
+# Discord etch_sketch
+# GitHub https://github.com/SketchiiArtist
+
+# Shuttle Notes:
+#
+
+- type: vessel
+  id: Davay
+  parent: BaseVessel
+  name: PDM Davay
+  description: "Броньований науковий шаттл середнього розміру. Те, що колись було потужним бойовим судном, тепер переобладнано для відновлення втрачених технологій."
+  price: 55320
+  category: Frigate
+  group: Shipyard
+  shuttlePath: /SharedMaps/_Triad/Shuttles/davay.yml
+  #guidebookPage: null
+  class:
+  - Science
+  engine:
+  - Uranium
+
+- type: gameMap
+  id: Davay
+  mapName: 'PDM Davay'
+  mapPath: /SharedMaps/_Triad/Shuttles/davay.yml
+  minPlayers: 0
+  stations:
+    Davay:
+      stationProto: StandardTriadExpedVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Davay CIV{1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs:
+            Contractor: [ 0, 0 ]
+

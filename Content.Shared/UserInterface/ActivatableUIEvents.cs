@@ -26,6 +26,11 @@ public sealed class AfterActivatableUIOpenEvent : EntityEventArgs
     public EntityUid User { get; }
     public readonly EntityUid Actor;
 
+    /// <summary>
+    /// Stellar - if an interaction particle should be played for this event.
+    /// </summary>
+    public bool InteractionParticle;
+
     public AfterActivatableUIOpenEvent(EntityUid who, EntityUid actor)
     {
         User = who;

@@ -18,6 +18,7 @@
     - type: Item
       size: Normal
       sprite: _DV/Objects/Specific/Chemistry/jug.rsi # DeltaV - Resprited some medical items
+    - type: KeepOnShipSaveCleanup
     - type: MixableSolution
       solution: beaker
     - type: RefillableSolution

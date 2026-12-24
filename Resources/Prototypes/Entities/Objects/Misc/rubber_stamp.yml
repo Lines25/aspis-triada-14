@@ -17,6 +17,7 @@
   - type: Sprite
     sprite: Objects/Misc/stamps.rsi
     state: stamp-mime
+  - type: KeepOnShipSaveCleanup
   - type: Item
     size: Tiny
   - type: StealTarget
@@ -64,7 +65,7 @@
     stampedName: stamp-component-stamped-name-centcom
     stampedColor: "#006600"
     stampState: "paper_stamp-centcom"
-    protected: True # Frontier
+    protected: false # Triad - false. Centcom isn't real anymore
   - type: Sprite
     state: stamp-centcom
 

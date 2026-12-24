@@ -12,7 +12,7 @@ using DrawDepthTag = Robust.Shared.GameObjects.DrawDepth;
 
 namespace Content.Shared.Doors.Components;
 
-[RegisterComponent, NetworkedComponent, AutoGenerateComponentState(true)]
+[RegisterComponent, NetworkedComponent, AutoGenerateComponentState(true), AutoGenerateComponentPause] // Triad: pause
 public sealed partial class DoorComponent : Component
 {
     /// <summary>
@@ -66,6 +66,7 @@ public sealed partial class DoorComponent : Component
     /// <summary>
     ///     When the door is active, this is the time when the state will next update.
     /// </summary>
+    [DataField(customTypeSerializer: typeof(TimeOffsetSerializer)), AutoPausedField]
     [AutoNetworkedField, ViewVariables]
     public TimeSpan? NextStateChange;
 
@@ -137,10 +138,19 @@ public sealed partial class DoorComponent : Component
 
     #region Graphics
 
+    public const string OpenKey = "door_animation_open";
+
+    public const string CloseKey = "door_animation_close";
+
     /// <summary>
-    /// The key used when playing door opening/closing/emagging/deny animations.
+    /// The key used when playing door deny animations.
     /// </summary>
-    public const string AnimationKey = "door_animation";
+    public const string DenyKey = "door_animation_deny";
+
+    /// <summary>
+    /// The key used when playing door emag animations.
+    /// </summary>
+    public const string EmagKey = "door_animation_emag";
 
     /// <summary>
     /// The sprite state used for the door when it's open.
@@ -234,16 +244,7 @@ public sealed partial class DoorComponent : Component
     private float? SecondsUntilStateChange
     {
         [UsedImplicitly]
-        get
-        {
-            if (NextStateChange == null)
-            {
-                return null;
-            }
-
-            var curTime = IoCManager.Resolve<IGameTiming>().CurTime;
-            return (float)(NextStateChange.Value - curTime).TotalSeconds;
-        }
+        get => null;
         set
         {
             if (value == null || value.Value > 0)

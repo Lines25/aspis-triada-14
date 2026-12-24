@@ -9,7 +9,7 @@
   description: "Реліквія флоту UCA, оновлена ​​для сучасності, щоб служити мехоносцем для TDF. Фаланга прибуде до точки та переконається, що ця точка залишається під контролем TDF."
   price: 405000
   purchasable: false # voucher only
-  category: Large
+  category: Capital
   group: Security
   access: Security # Shouldn't be buyable with sec voucher.
   mapchecker_group_override: Security

@@ -2420,8 +2420,6 @@ entities:
     - type: Transform
       parent: 1
       pos: -1.5,-8.5
-    - type: Advertise
-      nextAdvertisementTime: 598.3667875
 - proto: WallReinforced
   entities:
   - uid: 312

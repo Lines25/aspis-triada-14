@@ -795,6 +795,8 @@
 #  - AmmoBox700Thz
   - Magazine10Phz
   - AmmoBox10Phz
+  - PlasmaCartridgeHYPR # Triad
+  - PlasmaCartridgeBDSS # Triad
 
 #advanced = Uranium + Incendiary + Plasteel AP + Synth AP + RIP
 # MARK: Dynamic
@@ -982,6 +984,8 @@
   - AmmoBox10Phz
 #  - LargePowerCell400Thz
 #  - LargePowerCell700Thz
+  - PlasmaCartridgeHYPRUnstable # Triad
+  - PlasmaCartridgeBDSSUnstable # Triad
 
 #Big Ammo Boxes
   - AmmoBox762x39mmBigFMJ
@@ -1009,3 +1013,9 @@
   - AmmoBox10Phz
 #  - LargePowerCell400Thz
 #  - LargePowerCell700Thz
+# Triad Start: Adds Plasma Cartridges
+  - PlasmaCartridgeHYPR
+  - PlasmaCartridgeBDSS
+  - PlasmaCartridgeHYPRUnstable
+  - PlasmaCartridgeBDSSUnstable
+# Triad End

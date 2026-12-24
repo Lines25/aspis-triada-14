@@ -10,7 +10,7 @@
   name: MI-COR Kunai
   description: "Висококласний марсіанський корвет, законно врятований міліцією Ironworks. Озброєний 4 30-мм, 2 20-мм, 1 торпедним апаратом і 1 50-мм гарматою АК. Включає невеликий медичний відсік і приміщення екіпажу з камбузом для тривалого патрулювання.  Підтримує FTL."
   price: 130700 # 71K base + 40K for torps and 26K for medical bay with nanomed.
-  category: medium
+  category: Frigate
   group: Military
   shuttlePath: /SharedMaps/_Mono/Shuttles/kunai.yml
   guidebookPage: Null
@@ -26,7 +26,7 @@
   minPlayers: 0
   stations:
     Kunai:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Kunai MIL{1}'

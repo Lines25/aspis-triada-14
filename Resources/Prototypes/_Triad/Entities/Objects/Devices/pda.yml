@@ -45,6 +45,7 @@
     - AstroNavCartridge
     - WantedListCartridge
     - TriTalkCartridge # Triad
+    - ShuttleStatisticsCartridge
   - type: PdaBorderColor
     borderColor: "#515151"
     accentVColor: "#858321"
@@ -107,6 +108,7 @@
     - WantedListCartridge
     - MedTekCartridge
     - TriTalkCartridge # Triad
+    - ShuttleStatisticsCartridge
   - type: Appearance
     appearanceDataInit:
       enum.PdaVisuals.PdaType:
@@ -134,6 +136,7 @@
     - LedgerCartridge
     - MedTekCartridge
     - TriTalkCartridge # Triad
+    - ShuttleStatisticsCartridge
   - type: Appearance
     appearanceDataInit:
       enum.PdaVisuals.PdaType:
@@ -188,6 +191,7 @@
     - WantedListCartridge
     - LedgerCartridge
     - TriTalkCartridge # Triad
+    - ShuttleStatisticsCartridge
 
 - type: entity
   parent: TdfChiefPda

@@ -108,6 +108,9 @@ public sealed partial class NameIdentifierSystem : EntitySystem
 
     private void OnMapInit(EntityUid uid, NameIdentifierComponent component, MapInitEvent args)
     {
+        if (component.Named) // Triad - check if the item was already named
+            return;
+
         if (!_prototypeManager.TryIndex<NameIdentifierGroupPrototype>(component.Group, out var group))
             return;
 
@@ -139,6 +142,7 @@ public sealed partial class NameIdentifierSystem : EntitySystem
         _metaData.SetEntityName(uid, group.FullName
             ? uniqueName
             : $"{meta.EntityName} ({uniqueName})", meta);
+        component.Named = true; // Triad
         Dirty(uid, component);
     }
 

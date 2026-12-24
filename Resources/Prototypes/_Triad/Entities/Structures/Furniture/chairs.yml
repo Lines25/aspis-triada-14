@@ -2,6 +2,7 @@
   parent: ChairBase
   id: Handrail
   name: handrail
+  description: For holding onto.
   components:
   - type: Sprite
     sprite: _Triad/Structure/Furniture/chairs.rsi

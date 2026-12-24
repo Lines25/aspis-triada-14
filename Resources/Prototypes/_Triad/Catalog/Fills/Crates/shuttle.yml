@@ -1,0 +1,10 @@
+- type: entity
+  parent: CrateEngineering
+  id: CrateEngineeringComputerShipyardCarrier
+  name: carrier console crate
+  description: Contains a flatpack of a carrier console. Used on carrier ships to store and manage docked ships. Only compatible on Cruiser-class vessels and larger.
+  components:
+  - type: StorageFill
+    contents:
+    - id: ComputerShipyardCarrierFlatpack
+    - id: ContractorIDCard # TODO - add temp deed chips for the carrier console

@@ -1,0 +1,17 @@
+#custom armbands
+
+- type: entity
+  parent: ClothingArmbandBase
+  id: ClothingArmbandTDF
+  name: TDF armband
+  description: An armband bearing the colors of the TDF, required for identification when wearing non-standard uniforms and armor.
+  components:
+  - type: Sprite
+    sprite: _Triad/Clothing/Armbands/armband_TDF.rsi
+  - type: Clothing
+    sprite: _Triad/Clothing/Armbands/armband_TDF.rsi
+    clothingVisuals:
+      leftarmband:
+      - state: equipped-ARMBANDLEFT
+      rightarmband:
+      - state: equipped-ARMBANDRIGHT

@@ -246,3 +246,4 @@ public sealed class XenoArtifactShipSaveTest
         return loaded!;
     }
 }
+

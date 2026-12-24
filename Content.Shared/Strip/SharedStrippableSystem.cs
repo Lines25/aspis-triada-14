@@ -33,6 +33,7 @@ public abstract partial class SharedStrippableSystem : EntitySystem
     [Dependency] private SharedPopupSystem _popupSystem = default!;
 
     [Dependency] private ISharedAdminLogManager _adminLogger = default!;
+    [Dependency] private SharedInteractionSystem _interactionSystem = default!; // Moffstation - Interaction particles
 
     public override void Initialize()
     {
@@ -295,6 +296,7 @@ public abstract partial class SharedStrippableSystem : EntitySystem
 
         if (!stealth)
         {
+            _interactionSystem.DoContactInteraction(user, target, null, true); // Moffstation - Interaction particles - switched to person so the particles pop up
             if (IsStripHidden(slotDef, user))
                 _popupSystem.PopupEntity(Loc.GetString("strippable-component-alert-owner-hidden", ("slot", slot)), target, target, PopupType.Large);
             else
@@ -504,7 +506,10 @@ public abstract partial class SharedStrippableSystem : EntitySystem
         var (time, stealth) = GetStripTimeModifiers(user, target, null, targetStrippable.HandStripDelay);
 
         if (!stealth)
+        {
+            _interactionSystem.DoContactInteraction(user, target, null, true); // Moffstation - Interaction particles - switched to person so the particles pop up
             _popupSystem.PopupEntity(Loc.GetString("strippable-component-alert-owner", ("user", Identity.Entity(user, EntityManager)), ("item", item)), target, target);
+        }
 
         var prefix = stealth ? "stealthily " : "";
         _adminLogger.Add(LogType.Stripping, LogImpact.Low, $"{ToPrettyString(user):actor} is trying to {prefix}strip the item {ToPrettyString(item):item} from {ToPrettyString(target):target}'s hands");
@@ -637,6 +642,19 @@ public abstract partial class SharedStrippableSystem : EntitySystem
 
         if (!HasComp<StrippingComponent>(user))
             return false;
+
+        // Moffstation - Start - Interaction particles and strip menu notification
+        // Do this check to make it harder to spam the chat
+        var (_, stealth) = GetStripTimeModifiers(user, target, null, target.Comp.HandStripDelay);
+        if (!stealth && !_ui.IsUiOpen(target.Owner, StrippingUiKey.Key))
+        {
+            _popupSystem.PopupCoordinates(
+                Loc.GetString("strip-menu-viewing-message", ("user", Identity.Entity(user, EntityManager))),
+                Transform(user).Coordinates,
+                target.Owner
+                );
+        }
+        // Moffstation - end
 
         _ui.OpenUi(target.Owner, StrippingUiKey.Key, user);
         return true;

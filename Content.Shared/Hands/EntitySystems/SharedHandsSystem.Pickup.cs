@@ -245,6 +245,9 @@ public abstract partial class SharedHandsSystem : EntitySystem
         }
         RaiseLocalEvent(entity, new PickedUpEvent(uid, entity), false); // Frontier
 
+        // Stellar - Interaction particles
+        _interactionSystem.DoContactInteraction(uid, entity, null, true); //Possibly fires twice if manually picked up via interacting with the object
+
         if (log)
         {
             // Frontier modification: adds extra things to the log

@@ -10,7 +10,7 @@
   name: HES Arribane
   description: "Човник, створений Horizon Energy для роботи в атмосфері та видобутку газу. Житлові приміщення тісні, але комфортні."
   price: 97500
-  category: Large
+  category: Cruiser
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/arribane.yml
   guidebookPage: Null
@@ -26,7 +26,7 @@
   minPlayers: 0
   stations:
     Arribane:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Arribane CIV{1}'

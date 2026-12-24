@@ -2,7 +2,7 @@
   name: shuttle records console
   parent: [BaseStructureDisableToolUse, BaseStructureIndestructible, BaseStructureAccessReaderImmuneToEmag, BaseComputer]
   id: ComputerShuttleRecordsBase
-  description: Used to browse shuttle records and recover or reassign shuttle ownership to IDs.
+  description: Used to browse shuttle records, copy ship deeds to IDs, and view the drydock registry. # Triad
   abstract: true
   components:
   - type: Sprite

@@ -12,7 +12,7 @@
   name: PDM Ugol
   description: "Персональний малогабаритний шатл. Особистий простір має цінник."
   price: 12700
-  category: Small
+  category: Cutter
   group: Shipyard
   shuttlePath: /SharedMaps/_Triad/Shuttles/ugol.yml
   #guidebookPage: null
@@ -28,7 +28,7 @@
   minPlayers: 0
   stations:
     Ugol:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Ugol CIV{1}'

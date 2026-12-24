@@ -10,7 +10,7 @@
   name: SKR Picses
   description: "Компактний, але потужний експедиційний корабель із міцним обшивкою корпусу. Це судно має військове позначення IFF."
   price: 77150
-  category: Medium
+  category: Frigate
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/Expedition/picses.yml
   guidebookPage: null
@@ -26,7 +26,7 @@
   minPlayers: 0
   stations:
     Picses:
-      stationProto: StandardFrontierExpeditionVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Picses EXP{1}'

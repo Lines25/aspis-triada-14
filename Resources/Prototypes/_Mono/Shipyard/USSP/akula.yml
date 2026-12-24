@@ -6,7 +6,7 @@
   name: PPU Akula
   description: "Переслідувач USSP на дальній дистанції, призначений для удару та бігу. Поставляється з двома драконами і CTLA-25."
   price: 64000
-  category: Medium
+  category: Corvette
   group: BlackMarket
   access: Mercenary
   shuttlePath: /SharedMaps/_Mono/Shuttles/USSP/akula.yml
@@ -23,7 +23,7 @@
   minPlayers: 0
   stations:
     Akula:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Akula MIL{1}'

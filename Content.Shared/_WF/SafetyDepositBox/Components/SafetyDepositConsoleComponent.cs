@@ -1,7 +1,6 @@
 using Content.Shared.Containers.ItemSlots;
 using Robust.Shared.Audio;
 using Robust.Shared.GameStates;
-using Robust.Shared.Prototypes;
 
 namespace Content.Shared._WF.SafetyDepositBox.Components;
 
@@ -26,4 +25,8 @@ public sealed partial class SafetyDepositConsoleComponent : Component
     [DataField]
     public SoundSpecifier ConfirmSound =
         new SoundPathSpecifier("/Audio/Effects/Cargo/ping.ogg");
+
+    [DataField]
+    public SoundSpecifier PrintSound =
+        new SoundPathSpecifier("/Audio/Machines/printer.ogg");
 }

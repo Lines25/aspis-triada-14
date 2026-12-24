@@ -1,0 +1,38 @@
+<PanelContainer xmlns="https://spacestation14.io"
+                xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+                Name="DeedShipPanel"
+                Margin="0 8 0 6">
+    <PanelContainer.PanelOverride>
+        <gfx:StyleBoxFlat BorderThickness="3" BorderColor="#333333" BackgroundColor="#333333" />
+    </PanelContainer.PanelOverride>
+    <PanelContainer Margin="1 1 1 1">
+        <PanelContainer.PanelOverride>
+            <gfx:StyleBoxFlat BorderThickness="3" BorderColor="#636363" BackgroundColor="#141414" />
+        </PanelContainer.PanelOverride>
+        <BoxContainer Orientation="Horizontal"
+                      Margin="10 6"
+                      VerticalAlignment="Center">
+            <RichTextLabel Name="DeedShipLabel"
+                           HorizontalExpand="True"
+                           VerticalAlignment="Center"
+                           Access="Public" />
+            <!-- Store sits on each free berth's row. This says why those buttons are greyed,
+                                    and how far along a store is. -->
+            <Label Name="StoreStatusLabel"
+                   Visible="False"
+                   Modulate="#d9a441"
+                   VerticalAlignment="Center"
+                   Margin="12 0 0 0"
+                   Access="Public" />
+            <!-- For a card with no deed while the operator has a ship out: moves that ship's
+                                    deed onto the card, wherever the ship is. -->
+            <Button Name="ReissueButton"
+                    Visible="False"
+                    StyleClasses="ButtonSquare"
+                    MinWidth="130"
+                    Text="{Loc 'shipyard-console-reissue-button'}"
+                    ToolTip="{Loc 'shipyard-console-reissue-tooltip'}"
+                    Access="Public"/>
+        </BoxContainer>
+    </PanelContainer>
+</PanelContainer>

@@ -4,6 +4,9 @@
   abstract: true
   slipData:
     requiredSlipSpeed: 3.5
+  drydockTaxFeePerUnit: 5
+  drydockTaxMinQuantity: 15
+  drydockTaxType: SlippingHazard
   metabolisms:
     Drink:
       effects:
@@ -51,6 +54,9 @@
     requiredSlipSpeed: 3.5
   friction: 0.4
   flammability: 1
+  drydockTaxFeePerUnit: 25
+  drydockTaxMinQuantity: 10
+  drydockTaxType: SlippingHazard
   metabolisms:
     Drink:
       effects:

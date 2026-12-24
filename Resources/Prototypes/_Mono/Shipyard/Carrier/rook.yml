@@ -12,7 +12,7 @@
   name: Rook
   description: "Мікровинищувач, оснащений двома драконами та одним 30-мм ланцюгом."
   price: 15000
-  category: Small
+  category: Cutter
   group: Custom
   access: Brig
   mapchecker_group_override: Security
@@ -30,7 +30,7 @@
   minPlayers: 0
   stations:
     Rook:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'Rook SEC{1}'

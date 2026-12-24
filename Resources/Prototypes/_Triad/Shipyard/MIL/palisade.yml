@@ -8,7 +8,7 @@
   name: NSC Palisade
   description: "Вантажне судно супроводу, озброєне 4 АК570, 4 L85 і 2 ракетними ракетами Sunny. Палісад створений для того, щоб витримувати сильні удари завдяки своїй важкій лобовій броні, пам’ятайте про відсутність броньованого підрулювача в задній частині."
   price: 78000
-  category: Medium
+  category: Cruiser
   group: Military
   shuttlePath: /SharedMaps/_Triad/Shuttles/MIL/palisade.yml
   guidebookPage: Null

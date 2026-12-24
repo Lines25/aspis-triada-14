@@ -9,7 +9,6 @@ using Content.Server.DoAfter;
 using Content.Server.Fluids.EntitySystems;
 using Content.Server.Kitchen.Components;
 using Content.Server.Nutrition;
-using Content.Server.Nutrition.Components;
 using Content.Server.Nyanotrasen.Kitchen.Components;
 using Content.Server.Popups;
 using Content.Server.Power.EntitySystems;
@@ -55,6 +54,7 @@ using Robust.Shared.Random;
 using Robust.Shared.Timing;
 using Content.Shared._NF.Kitchen.Components; // Frontier
 using Content.Server._NF.Kitchen.Components;
+using Content.Shared.NameModifier.EntitySystems;
 using Content.Shared.Nutrition.Components; // Frontier
 
 namespace Content.Server.Nyanotrasen.Kitchen.EntitySystems;
@@ -75,6 +75,7 @@ public sealed partial class DeepFryerSystem : SharedDeepfryerSystem
     [Dependency] private SharedHandsSystem _handsSystem = default!;
     [Dependency] private MobStateSystem _mobStateSystem = default!;
     [Dependency] private SolutionContainerSystem _solutionContainerSystem = default!;
+    [Dependency] private NameModifierSystem _nameMod = default!;
     [Dependency] private SolutionTransferSystem _solutionTransferSystem = default!;
     [Dependency] private PuddleSystem _puddleSystem = default!;
     [Dependency] private TemperatureSystem _temperature = default!;
@@ -253,28 +254,25 @@ public sealed partial class DeepFryerSystem : SharedDeepfryerSystem
         }
     }
 
-    private void UpdateDeepFriedName(EntityUid uid, DeepFriedComponent component, CrispinessLevelSetPrototype? crispinessLevels = null) // Frontier: add crispinessLevelSet
+    [SubscribeLocalEvent]
+    private void OnDeepFriedRefreshNameModifiers(Entity<DeepFriedComponent> ent, ref RefreshNameModifiersEvent args)
     {
-        if (component.OriginalName == null)
-            return;
-
-        // Frontier: assign crispiness levels to a prototype
-        if (crispinessLevels == null && !_prototypeManager.TryIndex<CrispinessLevelSetPrototype>(component.CrispinessLevelSet, out crispinessLevels))
+        if (!_prototypeManager.TryIndex(ent.Comp.CrispinessLevelSet, out var crispinessLevels))
             return;
 
         if (crispinessLevels.Levels.Count <= 0)
             return;
 
-        int crispiness = int.Max(0, component.Crispiness);
-        {
-            string name;
-            if (crispiness < crispinessLevels.Levels.Count)
-                name = crispinessLevels.Levels[crispiness].Name;
-            else
-                name = crispinessLevels.Levels[^1].Name;
-            _metaDataSystem.SetEntityName(uid, Loc.GetString(name, ("entity", component.OriginalName)));
-        }
-        // End Frontier
+        var crispiness = int.Max(0, ent.Comp.Crispiness);
+
+        var loc = string.Empty;
+        if (crispiness < crispinessLevels.Levels.Count)
+            loc = crispinessLevels.Levels[crispiness].Name;
+        else
+            loc = crispinessLevels.Levels[^1].Name;
+
+        if (!string.IsNullOrEmpty(loc) && ent.Comp.LifeStage < ComponentLifeStage.Stopping)
+            args.AddModifier(loc);
     }
 
     /// <summary>
@@ -339,7 +337,7 @@ public sealed partial class DeepFryerSystem : SharedDeepfryerSystem
                 return;
             }
 
-            UpdateDeepFriedName(item, deepFriedComponent, crispinessLevels);
+            _nameMod.RefreshNameModifiers(item);
             return;
         }
 
@@ -746,9 +744,7 @@ public sealed partial class DeepFryerSystem : SharedDeepfryerSystem
 
     private void OnInitDeepFried(EntityUid uid, DeepFriedComponent component, ComponentInit args)
     {
-        var meta = MetaData(uid);
-        component.OriginalName = meta.EntityName;
-        UpdateDeepFriedName(uid, component);
+        _nameMod.RefreshNameModifiers(uid);
     }
 
     private void OnExamineFried(EntityUid uid, DeepFriedComponent component, ExaminedEvent args)
@@ -788,7 +784,7 @@ public sealed partial class DeepFryerSystem : SharedDeepfryerSystem
         sliceDeepFriedComponent.Crispiness = sourceDeepFriedComponent.Crispiness;
         sliceDeepFriedComponent.PriceCoefficient = sourceDeepFriedComponent.PriceCoefficient;
 
-        UpdateDeepFriedName(args.Slice, sliceDeepFriedComponent);
+        _nameMod.RefreshNameModifiers(args.Slice);
 
         // TODO: Flavor profiles aren't copied to the slices. This should
         // probably be handled on upstream, but for now let's assume the
@@ -805,7 +801,7 @@ public sealed partial class DeepFryerSystem : SharedDeepfryerSystem
     public void SetDeepFriedCrispinessLevelSet(EntityUid uid, DeepFriedComponent component, ProtoId<CrispinessLevelSetPrototype> crispiness)
     {
         component.CrispinessLevelSet = crispiness;
-        UpdateDeepFriedName(uid, component);
+        _nameMod.RefreshNameModifiers(uid);
     }
 }
 

@@ -13,7 +13,7 @@
   name: HES Phaeron
   description: "Цей гігантський газовий танкер, який є частиною останньої ініціативи Horizon Energy з видобутку газу, здатний збирати та зберігати жахливу кількість газу. Ідеально підходить для збору плазми в секторі Тріада."
   price: 52450
-  category: Medium
+  category: Frigate
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/phaeron.yml
   guidebookPage: Null
@@ -29,7 +29,7 @@
   minPlayers: 0
   stations:
     Phaeron:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Phaeron CIV{1}'

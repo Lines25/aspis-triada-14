@@ -4,15 +4,16 @@
   description: job-description-doc
   playTimeTracker: JobDirectorOfCare
   requirements:
+    - !type:DepartmentTimeRequirement
+      department: Medical
+      time: 90000 # Triad - 25 hours
+  alternateRequirementSets:
+    longerPlaytimeLessMed:
     - !type:OverallPlaytimeRequirement
-      time: 81000 # Triad - 22.5 hours
+      time: 234000 # Triad - 65 hours
     - !type:DepartmentTimeRequirement
       department: Medical
       time: 36000 # Triad - 10 hours
-  alternateRequirementSets: # mono
-    longerPlaytimeLessSec: # mono
-    - !type:OverallPlaytimeRequirement # mono
-      time: 234000 # mono 65 hours
   startingGear: DocGear
   alwaysUseSpawner: true
   assignedCompany: MD

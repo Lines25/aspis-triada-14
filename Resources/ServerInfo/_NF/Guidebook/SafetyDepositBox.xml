@@ -1,7 +1,7 @@
 <Document>
   # Safety Deposit Box System
 
-The [color=#44cc00]Safety Deposit Box System[/color] allows you to securely store items across shifts in a persistent database. Your stored items will remain available even after the round ends or the server restarts.
+The [color=#44cc00]Safety Deposit Box System[/color] allows you to securely store items across cycles in a persistent database. Your stored items will remain available even after the round ends or the server restarts.
 
 ## Safety Deposit Console
   <Box>

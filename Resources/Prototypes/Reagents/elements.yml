@@ -255,6 +255,8 @@
   color: "#c6c8cc"
   meltingPoint: 65.5
   boilingPoint: 759.0
+  drydockTaxFeePerUnit: 100
+  drydockTaxMinQuantity: 2
 
 - type: reagent
   id: Phosphorus
@@ -285,6 +287,8 @@
   color: "#00ff04"
   meltingPoint: 700.0
   boilingPoint: 1737.0
+  drydockTaxFeePerUnit: 75
+  drydockTaxMinQuantity: 5
 
 - type: reagent
   id: Silicon
@@ -358,6 +362,8 @@
   color: "#8fa191"
   meltingPoint: 1133.0
   boilingPoint: 4131.0
+  drydockTaxFeePerUnit: 75
+  drydockTaxMinQuantity: 5
   plantMetabolism:
   - !type:PlantAdjustMutationLevel
     amount: 0.6

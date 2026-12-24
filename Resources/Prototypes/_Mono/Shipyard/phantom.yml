@@ -4,6 +4,9 @@
 
 # Shuttle Notes:
 
+#NOTE: Technically, this was commented out (mb cuz of imbalance) in upstream..
+#      but it was still updated (??) altho remain commented and map is still there in upstream (??)... 
+#      strange shit - Lines //Aspis
 - type: vessel
   id: Phantom
   parent: BaseVessel

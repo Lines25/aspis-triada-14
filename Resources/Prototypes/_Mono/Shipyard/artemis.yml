@@ -10,7 +10,7 @@
   name: HME Artemis
   description: "«Артеміда» — це компактний санітарний корабель, призначений для швидкого порятунку пацієнтів і виходу з них так само швидко, як вони прибули."
   price: 34000 # Its a barebones med ship, basically acting as a paramedic ship.
-  category: Small
+  category: Corvette
   group: Medical
   shuttlePath: /SharedMaps/_Mono/Shuttles/artemis.yml
   guidebookPage: null
@@ -26,7 +26,7 @@
   minPlayers: 0
   stations:
     Artemis:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Artemis MED{1}'

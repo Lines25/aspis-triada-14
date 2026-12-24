@@ -1,0 +1,173 @@
+﻿- type: entity
+  parent: WeaponPlasmaBase
+  id: WeaponPlasmaHYPR
+  name: MSO-PD HYPR
+  description: A high fire-rate plasma-spewing machine carbine created from MSO brand schematics purchased by the TFA for civilian use.
+  components:
+  - type: Item
+    size: Large
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/HYPR/hypr_player_32x.rsi
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/HYPR/hypr_icon.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-3
+      map: ["enum.GunVisualLayers.Mag"]
+    - state: mag-unshaded-3
+      map: ["enum.GunVisualLayers.MagUnshaded"]
+      shader: unshaded
+  - type: Clothing
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/HYPR/hypr_player_32x.rsi
+    quickEquip: false
+    slots:
+    - Back
+    - suitStorage
+  - type: Gun
+    minAngle: 21
+    maxAngle: 32
+    selectedMode: FullAuto
+    fireRate: 9
+    projectileSpeed: 35
+    availableModes:
+    - FullAuto
+    - SemiAuto
+    soundGunshot:
+      path: /Audio/_DV/Weapons/Guns/Gunshots/laser.ogg
+  - type: Wieldable
+    unwieldOnUse: false
+  - type: GunWieldBonus
+    minAngle: -19
+    maxAngle: -16
+  - type: MagazineAmmoProvider
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        startingItem: PlasmaCartridgeHYPR
+        insertSound: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/batrifle_magout.ogg
+        priority: 1
+        whitelist:
+          tags:
+          - PlasmaCartridgeHYPR
+        whitelistFailPopup: gun-magazine-whitelist-fail
+  - type: ContainerContainer
+    containers:
+      gun_magazine: !type:ContainerSlot
+
+- type: entity
+  parent: WeaponPlasmaHYPR
+  id: WeaponPlasmaHYPRUpgradedRecharger
+  name: MSO-PD HYPR MDF-R
+  suffix: recharger
+  description: A high fire-rate plasma-spewing machine carbine created from MSO brand schematics purchased by the TFA for civilian use. This one has been modified with parts from a portable recharger, allowing it to recharge the cartridge inserted into it.
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/HYPR/hypr_icon_recharger.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: empty
+      map: ["enum.PowerChargerVisualLayers.Base"]
+    - state: mag-3
+      map: ["enum.GunVisualLayers.Mag"]
+    - state: mag-unshaded-3
+      map: ["enum.GunVisualLayers.MagUnshaded"]
+      shader: unshaded
+    - state: light-off
+      map: ["enum.PowerChargerVisualLayers.Light"]
+      shader: unshaded
+  - type: Charger
+    chargeRate: 35
+    slotId: gun_magazine
+    portable: true
+  - type: ApcPowerReceiver
+    needsPower: false
+    powerLoad: 1
+  - type: PowerChargerVisuals
+
+- type: entity
+  parent: WeaponPlasmaBase
+  id: WeaponPlasmaHYPRUpgradedOneHand
+  name: MSO-PD HYPR MDF-O
+  suffix: one-handed
+  description: A high fire-rate plasma-spewing machine carbine created from MSO brand schematics purchased by the TFA for civilian use. This one has been modified with parts from an Atreides, making it easier to handle while holding it with only one hand.
+  components:
+  - type: Item
+    size: Large
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/HYPR/hypr_player_32x.rsi
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/HYPR/hypr_icon.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-3
+      map: ["enum.GunVisualLayers.Mag"]
+    - state: mag-unshaded-3
+      map: ["enum.GunVisualLayers.MagUnshaded"]
+      shader: unshaded
+  - type: Clothing
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/HYPR/hypr_player_32x.rsi
+    quickEquip: false
+    slots:
+    - Back
+    - suitStorage
+  - type: Gun
+    minAngle: 5
+    maxAngle: 23
+    selectedMode: FullAuto
+    fireRate: 9
+    projectileSpeed: 35
+    availableModes:
+    - FullAuto
+    - SemiAuto
+    soundGunshot:
+      path: /Audio/_DV/Weapons/Guns/Gunshots/laser.ogg
+  - type: GunSpreadModifier
+    spread: 0.5
+  - type: MagazineAmmoProvider
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        startingItem: PlasmaCartridgeHYPR
+        insertSound: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/batrifle_magout.ogg
+        priority: 1
+        whitelist:
+          tags:
+          - PlasmaCartridgeHYPR
+        whitelistFailPopup: gun-magazine-whitelist-fail
+  - type: ContainerContainer
+    containers:
+      gun_magazine: !type:ContainerSlot
+
+- type: entity
+  parent: WeaponPlasmaHYPRUpgradedOneHand
+  id: WeaponPlasmaHYPRUpgradedOneHandRecharger
+  name: MSO-PD HYPR MDF-OR
+  suffix: one-handed, recharger
+  description: A high fire-rate plasma-spewing machine carbine created from MSO brand schematics purchased by the TFA for civilian use. This one has some how been modified to both be easy to handle with only one hand and recharge the inserted cartridge.
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/HYPR/hypr_icon_recharger.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: empty
+      map: ["enum.PowerChargerVisualLayers.Base"]
+    - state: mag-3
+      map: ["enum.GunVisualLayers.Mag"]
+    - state: mag-unshaded-3
+      map: ["enum.GunVisualLayers.MagUnshaded"]
+      shader: unshaded
+    - state: light-off
+      map: ["enum.PowerChargerVisualLayers.Light"]
+      shader: unshaded
+  - type: Charger
+    chargeRate: 35
+    slotId: gun_magazine
+    portable: true
+  - type: ApcPowerReceiver
+    needsPower: false
+    powerLoad: 1
+  - type: PowerChargerVisuals

@@ -16,13 +16,6 @@ namespace Content.Server.Nyanotrasen.Kitchen.Components
         public float PriceCoefficient { get; set; } = 1.0f;
 
         /// <summary>
-        /// What was the entity's original name before any modification?
-        /// </summary>
-        [ViewVariables(VVAccess.ReadWrite)]
-        [DataField("originalName")]
-        public string? OriginalName { get; set; }
-
-        /// <summary>
         /// Frontier: the crispiness level set to use for shaders, examination, etc.
         /// </summary>
         [DataField]

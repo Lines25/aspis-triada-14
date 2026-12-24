@@ -8,14 +8,7 @@
       time: 108000 # 30 hours
     - !type:DepartmentTimeRequirement
       department: Security
-      time: 54000 # 15 hours
-  alternateRequirementSets:
-    longerPlaytimeLessSec:
-    - !type:OverallPlaytimeRequirement
-      time: 450000 # 125 hours
-    - !type:DepartmentTimeRequirement
-      department: Security
-      time: 18000 # 5 hours
+      time: 72000 # 20 hours
   startingGear: TdfLeaderGear
   alwaysUseSpawner: true
   icon: JobIconTdfPatrolTeamLeader

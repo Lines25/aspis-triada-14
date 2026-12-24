@@ -1,7 +1,7 @@
 - type: roleLoadout
   id: JobTdfCadet
   groups:
-  - TdfNeck
+  - TdfArmband
   - TdfCadetJumpsuit
   - TdfGloves
   - TdfBackpack
@@ -16,7 +16,7 @@
   - TdfCadetPda
   - ContractorWallet
   - ContractorCartridge
-  - ContractorEncryptionKey
+  - TdfEncryptionKey
   - ContractorFun
   - ContractorTrinkets
   - ContractorBureaucracy
@@ -29,8 +29,8 @@
 - type: roleLoadout
   id: JobTdfEnforcer
   groups:
+  - TdfArmband
   - TdfHead
-  - TdfNeck
   - TdfEnforcerJumpsuit
   - TdfGloves
   - TdfBackpack
@@ -45,7 +45,7 @@
   - TdfPda
   - ContractorWallet
   - ContractorCartridge
-  - ContractorEncryptionKey
+  - TdfEncryptionKey
   - ContractorFun
   - ContractorTrinkets
   - ContractorBureaucracy
@@ -58,6 +58,7 @@
 - type: roleLoadout
   id: JobTdfMedic
   groups:
+  - TdfArmband
   - TdfMedicHead
   - TdfMedicNeck
   - TdfMedicJumpsuit
@@ -74,7 +75,7 @@
   - TdfMedicPDA
   - ContractorWallet
   - ContractorCartridge
-  - ContractorEncryptionKey
+  - TdfEncryptionKey
   - ContractorFun
   - ContractorTrinkets
   - ContractorBureaucracy
@@ -87,8 +88,8 @@
 - type: roleLoadout
   id: JobTdfPatrolTeamLeader
   groups:
+  - TdfArmband
   - TdfHead
-  - TdfNeck
   - TdfPatrolTeamLeaderJumpsuit
   - TdfGloves
   - TdfBackpack
@@ -103,7 +104,7 @@
   - TdfPatrolTeamLeaderPda
   - ContractorWallet
   - ContractorCartridge
-  - ContractorEncryptionKey
+  - TdfEncryptionKey
   - ContractorFun
   - SeniorOfficerTrinkets
   - ContractorBureaucracy
@@ -116,8 +117,8 @@
 - type: roleLoadout
   id: JobTdfLieutenant
   groups:
+  - TdfArmband
   - TdfLieutenantHead
-  - TdfNeck
   - TdfLieutenantJumpsuit
   - TdfGloves
   - TdfBackpack
@@ -127,12 +128,12 @@
   - TdfBalaclava
   - TdfGlasses
   - TdfBelt
-  - TdfEarsSenior
+  - TdfEarsOfficer
   - NfsdBoxSurvival
   - TdfLieutenantPda
   - ContractorWallet
   - ContractorCartridge
-  - ContractorEncryptionKey
+  - TdfEncryptionKey
   - ContractorFun
   - SeniorOfficerTrinkets
   - ContractorBureaucracy
@@ -145,6 +146,7 @@
 - type: roleLoadout
   id: JobTdfChiefEnforcer
   groups:
+  - TdfArmband
   - TdfChiefEnforcerHead
   - TdfChiefEnforcerNeck
   - TdfChiefEnforcerJumpsuit
@@ -156,17 +158,22 @@
   - TdfBalaclava
   - TdfGlasses
   - TdfBelt
-  - TdfEarsSenior
+  - TdfEarsSeniorOfficer
   - NfsdBoxSurvival
   - TdfChiefEnforcerPda
   - ContractorWallet
   - ContractorCartridge
   - ContractorFun
-  - ContractorEncryptionKey
+  - TdfEncryptionKey
   - SeniorOfficerTrinkets
   - ContractorBureaucracy
   - NfsdSpeciesSpecific
   - TdfChiefEnforcerFirearm
   - TdfChiefEnforcerMag
   - FactionArmorPlates
+  canCustomizeName: true
+
+- type: roleLoadout
+  id: JobTDFStationAi
+  nameDataset: NamesAI
   canCustomizeName: true

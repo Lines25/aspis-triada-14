@@ -1,4 +1,18 @@
 - type: loadoutGroup
+  id: ContractorArmband
+  name: loadout-group-armband
+  minLimit: 0
+  maxLimit: 1
+  loadouts:
+  - ClothingArmbandIFFNeutral
+  - ClothingArmbandIFFGreen
+  - ClothingArmbandIFFRed
+  - ClothingArmbandIFFBlue
+  - ClothingArmbandIFFCyan
+  - ClothingArmbandIFFOrange
+  - ClothingArmbandIFFPurple
+
+- type: loadoutGroup
   id: ContractorJumpsuit
   name: loadout-group-contractor-jumpsuit
   loadouts:
@@ -1143,10 +1157,23 @@
   id: ContractorBureaucracy
   name: loadout-group-contractor-bureaucracy
   minLimit: 0
-  maxLimit: 3
+  maxLimit: 6
   loadouts:
+  - BoxPaper
+  - BoxPaperOffice
+  - BoxPaperCaptainsThoughts
+  - BoxReamClassic
+  - BoxReamBright
+  - BoxFolderRed
+  - BoxFolderGreen
+  - BoxFolderBlue
+  - BoxFolderGrey
   - ContractorBoxFolderMedicalDoctor
+  - BoxFolderClipboard
+  - BoxEnvelope
+  - BoxEnvelopeManila
   - ContractorBrbSign
+  - DeskBell
   - ContractorHandLabeler
   - ContractorBusinessCardPackWhite
   - ContractorBusinessCardPackBlack

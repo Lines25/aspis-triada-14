@@ -11,7 +11,7 @@
   name: JIN Zeros
   description: "Корабель-ресторан для зупинки вантажівок, розроблений так, щоб нагадувати напіввантажівку, укомплектований їдальнею, доступною EVA, і невеликим вантажним відсіком."
   price: 112500
-  category: Large
+  category: Capital
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/zeros.yml
   guidebookPage: null
@@ -29,7 +29,7 @@
   minPlayers: 0
   stations:
     Zeros:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Zeros CIV{1}'

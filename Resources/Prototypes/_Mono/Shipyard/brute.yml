@@ -10,7 +10,7 @@
   name: DIS Brute
   description: "Те, що по суті є вантажним судном важкого класу, маркетинговий відділ DIS рекламує як нове диво вантажних перевезень. З чотирикратним шаром стінок для захисту вашого дорогоцінного вантажу під час водіння в нетверезому стані."
   price: 77850
-  category: Medium
+  category: Cruiser
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/brute.yml
   guidebookPage: null
@@ -26,7 +26,7 @@
   minPlayers: 0
   stations:
     Brute:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Brute CIV{1}'

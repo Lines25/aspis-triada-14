@@ -25,6 +25,8 @@
       - SafetyDepositBox
       - MobState
   - type: SafetyDepositBox
+  - type: ShipyardSellCondition # Teleport to shipyard console on sale and drydock store
+    preserveOnSale: true
   - type: Appearance
   - type: Tag
     tags:

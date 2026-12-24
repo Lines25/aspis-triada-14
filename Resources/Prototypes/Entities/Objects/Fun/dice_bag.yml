@@ -18,6 +18,7 @@
     state: dicebag
   - type: Item
     size: Small
+  - type: KeepOnShipSaveCleanup
   - type: Storage
     grid:
     - 0,0,3,1

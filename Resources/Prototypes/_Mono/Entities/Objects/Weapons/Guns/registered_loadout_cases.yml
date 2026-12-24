@@ -8,15 +8,17 @@
     - id: WeaponPistolAnacondaRegistered
       amount: 1
 
-- type: entity
-  parent: WeaponCaseShort
-  id: WeaponCaseShortEg4Registered
-  suffix: Loadout, EG-4
-  components:
-  - type: StorageFill
-    contents:
-    - id: WeaponEnergyRevolverRegistered
-      amount: 1
+# Triad: Removes the EG-4
+#- type: entity
+#  parent: WeaponCaseShort
+#  id: WeaponCaseShortEg4Registered
+#  suffix: Loadout, EG-4
+#  components:
+#  - type: StorageFill
+#    contents:
+#    - id: WeaponEnergyRevolverRegistered
+#      amount: 1
+# Triad End
 
 - type: entity
   parent: WeaponCaseLong

@@ -9,7 +9,7 @@
   name: SKR Mudskipper
   description: "Сильно модифікований Сапсан для бойового використання. Зовнішні шари внутрішніх відсіків були зруйновані для додаткового шару броні, внутрішню частину було переобладнано для генератора щитів, а кріплення для зброї тепер містять 4 поворотні гармати Draupnir."
   price: 75000
-  category: Medium
+  category: Frigate
   group: Scrap
   shuttlePath: /SharedMaps/_Mono/Shuttles/Scrap/mudskipper.yml
   guidebookPage: Null
@@ -26,7 +26,7 @@
   minPlayers: 0
   stations:
     Mudskipper:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Mudskipper SRP{1}'

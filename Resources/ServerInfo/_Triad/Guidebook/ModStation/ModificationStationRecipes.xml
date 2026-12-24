@@ -1,0 +1,10 @@
+﻿<Document>
+
+  # Modification Station Recipes
+
+  Recipes used by the modification station to alter your equipment.
+
+  #MSO Recipes
+  <GuideMicrowaveGroupEmbed Group="MSO"/>
+
+</Document>

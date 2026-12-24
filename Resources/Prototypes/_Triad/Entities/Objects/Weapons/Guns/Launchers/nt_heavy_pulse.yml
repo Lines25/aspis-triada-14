@@ -74,6 +74,9 @@
       state: all
   - type: StaticPrice
     price: 50000
+  - type: Tag
+    tags:
+    - RechargerBlacklist
 
 - type: entity
   parent: WeaponHeavyPulseCannon

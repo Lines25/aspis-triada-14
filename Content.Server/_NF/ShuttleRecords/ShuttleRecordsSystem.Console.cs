@@ -45,6 +45,9 @@ public sealed partial class ShuttleRecordsSystem
         if (!TryGetShuttleRecordsDataComponent(out var dataComponent))
             return;
 
+        if (!skipRecords) // Triad
+            UpdateActive(dataComponent);
+
         var targetIdEntity = component.TargetIdSlot.ContainerSlot?.ContainedEntity;
         bool targetIdValid = targetIdEntity is { Valid: true };
         string? targetIdFullName = null;
@@ -85,7 +88,10 @@ public sealed partial class ShuttleRecordsSystem
             return;
         List<ShuttleRecord>? records = null;
         if (!skipRecords)
+        {
+            UpdateActive(dataComponent); // Triad
             records = dataComponent.ShuttleRecords.Values.ToList();
+        }
         var query = EntityQueryEnumerator<ShuttleRecordsConsoleComponent>();
         while (query.MoveNext(out var consoleUid, out var component))
         {
@@ -157,6 +163,15 @@ public sealed partial class ShuttleRecordsSystem
             return;
         }
 
+        // Triad start
+        if (DeedRefusal(args.ShuttleNetEntity, targetId) is { } refusal)
+        {
+            _popup.PopupEntity(Loc.GetString(refusal), args.Actor, args.Actor);
+            _audioSystem.PlayPredicted(component.ErrorSound, uid, null, AudioParams.Default.WithMaxDistance(5f));
+            return;
+        }
+        // Triad end
+
         // Ensure that after the deduction math there is more than 0 left in the account.
         var transactionPrice = GetTransactionCost(component, record.PurchasePrice);
         if (!_bank.TrySectorWithdraw(component.Account, (int)transactionPrice, LedgerEntryType.ShuttleRecordFees))
@@ -167,6 +182,7 @@ public sealed partial class ShuttleRecordsSystem
         }
 
         AssignShuttleDeedProperties(record, targetId);
+        FinishDeed(component, record, targetId); // Triad
 
         // Refreshing the state, so that the newly applied deed is shown in the UI.
         // We cannot do this client side because of the checks that we have to do serverside.
@@ -176,8 +192,8 @@ public sealed partial class ShuttleRecordsSystem
         var shuttleName = record.Name + " " + record.Suffix;
         _adminLogger.Add(
             LogType.ShuttleRecordsUsage,
-            LogImpact.Low,
-            $"{ToPrettyString(args.Actor):actor} used {transactionPrice} from station bank account to copy shuttle deed {shuttleName}.");
+            LogImpact.Medium, // Triad
+            $"{ToPrettyString(args.Actor):actor} used {transactionPrice} from station bank account to copy shuttle deed {shuttleName} of {ToPrettyString(GetEntity(record.EntityUid))} onto {ToPrettyString(targetId)}."); // Triad
         _audioSystem.PlayPredicted(component.ConfirmSound, uid, null, AudioParams.Default.WithMaxDistance(5f));
     }
 

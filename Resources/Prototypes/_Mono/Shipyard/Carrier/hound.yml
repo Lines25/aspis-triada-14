@@ -12,7 +12,7 @@
   name: Hound
   description: "Безпілотник безпеки, оснащений гарматою «Прометей»."
   price: 35000
-  category: Small
+  category: Cutter
   group: Custom
   access: Brig
   mapchecker_group_override: Security
@@ -30,7 +30,7 @@
   minPlayers: 0
   stations:
     Hound:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'Hound SEC{1}'

@@ -10,7 +10,7 @@
   name: MI-COR Tanuki
   description: "Tanuki — це міцний мілітаризований вантажний човник від Militia Ironworks. Завдяки легко модифікованому вантажному відсіку та надміцній броні він створений як ідеальна платформа (і мисливець за дронами) для міліції та незалежних операторів. Він має здорову кількість лазерної вогневої потужності для свого розміру, оснащений 2 лазерними гарматами «Прометей» для ефективного вогню на великі відстані та 3 плазмовими гарматами «Цербер» для ураження ворогів на близькій відстані. Містить невеликий камбуз і медичний відсік, стандартний для міліційних кораблів, і здатний використовувати FTL."
   price: 115000 # 95K base + 20K for medical/galley.
-  category: medium
+  category: Frigate
   group: Military
   shuttlePath: /SharedMaps/_Mono/Shuttles/tanuki.yml
   guidebookPage: Null
@@ -26,7 +26,7 @@
   minPlayers: 0
   stations:
     Tanuki:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Tanuki MIL{1}'

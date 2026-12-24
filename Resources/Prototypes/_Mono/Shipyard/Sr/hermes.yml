@@ -4,7 +4,7 @@
   name: Hermes
   description: "Поштовий сегмент корабля комбінованого обслуговування, розроблений насамперед для швидкості. Цей розроблений і створений The Pantheon Collective."
   price: 37500
-  category: Small
+  category: Corvette
   group: Sr
   access: Mail
   shuttlePath: /SharedMaps/_Mono/Shuttles/hermes.yml
@@ -21,7 +21,7 @@
   minPlayers: 0
   stations:
     Hermes:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Hermes SRV{1}'

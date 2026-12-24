@@ -12,7 +12,7 @@
   name: DWI Kuldi
   description: "Оснащений повною хімічною лабораторією та кріогенною лабораторією, це судно є рішенням Dornan-Weryl Industrial для більшості медичних послуг."
   price: 95000 # A bit higher than the grid appraisal +vendors
-  category: Medium
+  category: Cruiser
   group: Medical
   shuttlePath: /SharedMaps/_Mono/Shuttles/kuldi.yml
   guidebookPage: null
@@ -29,7 +29,7 @@
   minPlayers: 0
   stations:
     Kuldi:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Kuldi MED{1}'

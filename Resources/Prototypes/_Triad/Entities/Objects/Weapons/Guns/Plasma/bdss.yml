@@ -1,0 +1,201 @@
+﻿- type: entity
+  parent: WeaponPlasmaBase
+  id: WeaponPlasmaBDSS
+  name: MSO-PD BDSS
+  description: A heavy-hitting plasma-spewing magnum created from MSO brand schematics purchased by the TFA for civilian use.
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/BDSS/bdss_icon.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-3
+      map: ["enum.GunVisualLayers.Mag"]
+    - state: mag-unshaded-3
+      map: ["enum.GunVisualLayers.MagUnshaded"]
+      shader: unshaded
+  - type: Clothing
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/BDSS/bdss_player_32x.rsi
+    quickEquip: false
+    slots:
+    - Back
+    - Belt
+    - suitStorage
+  - type: Item
+    size: Small
+    shape:
+    - 0,0,1,0
+    - 0,1,0,1
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/BDSS/bdss_player_32x.rsi
+  - type: Gun
+    selectedMode: SemiAuto
+    fireRate: 1.5
+    projectileSpeed: 35
+    soundGunshot:
+      path: /Audio/Weapons/Guns/Gunshots/laser_cannon.ogg
+  - type: MagazineAmmoProvider
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        startingItem: PlasmaCartridgeBDSS
+        insertSound: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/batrifle_magout.ogg
+        priority: 1
+        whitelist:
+          tags:
+          - PlasmaCartridgeBDSS
+        whitelistFailPopup: gun-magazine-whitelist-fail
+  - type: ContainerContainer
+    containers:
+      gun_magazine: !type:ContainerSlot
+  - type: Tag
+    tags:
+    - Sidearm
+
+- type: entity
+  parent: WeaponPlasmaBDSS
+  id: WeaponPlasmaBDSSUpgradedRecharger
+  name: MSO-PD BDSS MDF-R
+  suffix: recharger
+  description: A heavy-hitting plasma-spewing magnum created from MSO brand schematics purchased by the TFA for civilian use. This one has been modified with parts from a portable recharger, allowing it to recharge the cartridge inserted into it.
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/BDSS/bdss_icon_recharger.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: empty
+      map: ["enum.PowerChargerVisualLayers.Base"]
+    - state: mag-3
+      map: ["enum.GunVisualLayers.Mag"]
+    - state: mag-unshaded-3
+      map: ["enum.GunVisualLayers.MagUnshaded"]
+      shader: unshaded
+    - state: light-off
+      map: ["enum.PowerChargerVisualLayers.Light"]
+      shader: unshaded
+  - type: Charger
+    chargeRate: 35
+    slotId: gun_magazine
+    portable: true
+  - type: ApcPowerReceiver
+    needsPower: false
+    powerLoad: 1
+  - type: PowerChargerVisuals
+
+- type: entity
+  parent: [WeaponPlasmaBDSS, BaseMeleeWeaponEnergy]
+  id: WeaponPlasmaBDSSUpgradedBayonet
+  name: MSO-PD BDSS MDF-B
+  suffix: bayonet
+  description: A heavy-hitting plasma-spewing magnum created from MSO brand schematics purchased by the TFA for civilian use. This one has been modified with parts from an energy dagger, adding a plasma bayonet to the front of the gun.
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/BDSS/bdss_bayonet.rsi
+    offset: 0.25,0
+    layers:
+    - state: base
+      map: [ "enum.GunVisualLayers.Base" ]
+    - state: mag-3
+      map: [ "enum.GunVisualLayers.Mag" ]
+    - state: mag-unshaded-3
+      map: [ "enum.GunVisualLayers.MagUnshaded" ]
+      shader: unshaded
+    - state: bayonet
+      visible: false
+      shader: unshaded
+      map: [ "blade" ]
+  - type: Clothing
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/BDSS/bdss_player_32x.rsi
+  - type: Item
+    size: Small
+    shape:
+    - 0,0,1,0
+    - 0,1,0,1
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/BDSS/bdss_bayonet.rsi
+  - type: MagazineAmmoProvider
+  - type: ItemToggle
+    soundActivate:
+      path: /Audio/_Goobstation/Weapons/EswordWelder/on.ogg
+    soundDeactivate:
+      path: /Audio/_Goobstation/Weapons/EswordWelder/off.ogg
+  - type: ItemToggleActiveSound
+    activeSound:
+      path: /Audio/_Goobstation/Weapons/EswordWelder/hum.ogg
+      params:
+        volume: -5
+  - type: ItemToggleSize
+    activatedSize: Large
+    activatedShape:
+    - 0,0,2,1
+  - type: MeleeWeapon
+    wideAnimationRotation: -90
+    angle: 0
+    attackRate: 1.75
+    heavyStaminaCost: 0
+    damage:
+      types:
+        Blunt: 4.5
+  - type: ItemToggleMeleeWeapon
+    activatedSoundOnHit:
+      path: /Audio/_Goobstation/Weapons/EswordWelder/eblade1.ogg
+      params:
+        variation: 0.250
+        volume: -3
+    activatedSoundOnHitNoDamage:
+      path: /Audio/_Goobstation/Weapons/EswordWelder/eblade1.ogg
+      params:
+        variation: 0.250
+        volume: -3
+    activatedSoundOnSwing:
+      path: /Audio/_Goobstation/Weapons/EswordWelder/swing.ogg
+      params:
+        variation: 0.125
+        volume: -3
+    activatedDamage:
+      types:
+        Slash: 10
+        Heat: 10
+        Caustic: 5
+        Structural: 30
+  - type: AltFireMelee
+    attackType: Heavy
+  - type: EnergySword
+    activatedColor: LightYellow
+    colorOptions: []
+
+- type: entity
+  parent: WeaponPlasmaBDSSUpgradedBayonet
+  id: WeaponPlasmaBDSSUpgradedBayonetRecharger
+  name: MSO-PD BDSS MDF-BR
+  suffix: bayonet, recharger
+  description: A heavy-hitting plasma-spewing magnum created from MSO brand schematics purchased by the TFA for civilian use. This one has some how been modified to both have a bayonet on the front and recharge the inserted cartridge.
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/BDSS/bdss_bayonet_recharger.rsi
+    offset: 0.25,0
+    layers:
+    - state: base
+      map: [ "enum.GunVisualLayers.Base" ]
+    - state: empty
+      map: [ "enum.PowerChargerVisualLayers.Base" ]
+    - state: mag-3
+      map: [ "enum.GunVisualLayers.Mag" ]
+    - state: mag-unshaded-3
+      map: [ "enum.GunVisualLayers.MagUnshaded" ]
+      shader: unshaded
+    - state: bayonet
+      visible: false
+      shader: unshaded
+      map: [ "blade" ]
+    - state: light-off
+      map: ["enum.PowerChargerVisualLayers.Light"]
+      shader: unshaded
+  - type: Charger
+    chargeRate: 35
+    slotId: gun_magazine
+    portable: true
+  - type: ApcPowerReceiver
+    needsPower: false
+    powerLoad: 1
+  - type: PowerChargerVisuals

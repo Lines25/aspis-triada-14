@@ -1,0 +1,35 @@
+- type: entity
+  parent: [BaseStructureDestructible, ComputerShipyard]
+  id: ComputerShipyardCarrier
+  name: carrier console
+  description: Used on carrier ships to store and manage docked ships. Only compatible on Cruiser-class ships and larger.
+  components:
+  - type: Computer
+    board: ShipyardCarrierComputerCircuitboard
+  - type: ActivatableUI
+    key: enum.ShipyardConsoleUiKey.Custom
+  - type: UserInterface
+    interfaces:
+      enum.ShipyardConsoleUiKey.Custom:
+        type: ShipyardConsoleBoundUserInterface
+  - type: Sprite
+    sprite: _NF/Structures/Machines/computers.rsi
+    layers:
+    - map: ["computerLayerBody"]
+      state: computer_blackmarket
+    - map: ["computerLayerKeyboard"]
+      state: generic_keyboard
+    - map: ["computerLayerScreen"]
+      sprite: _Triad/Structure/Machines/computers.rsi
+      state: shipyard_carrier
+    - map: ["computerLayerKeys"]
+      state: atmos_key
+  - type: ShipyardListing
+  - type: DrydockCarrierConsole
+  - type: ShipyardConsole
+    canTransferDeed: false
+  - type: DisableToolUse
+    disableAll: false
+  - type: ShipRepairable
+    repairTime: 35
+    repairCost: 175

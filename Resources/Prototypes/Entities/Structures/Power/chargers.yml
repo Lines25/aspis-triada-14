@@ -167,6 +167,10 @@
           - HitscanBatteryAmmoProvider
           - ProjectileBatteryAmmoProvider
           - Stunbaton
+        blacklist:
+          tags:
+          - PowerCage
+          - RechargerBlacklist
 
 - type: entity
   parent: BaseItemRecharger
@@ -192,6 +196,10 @@
           tags:
           - PowerCell
           - PowerCellSmall
+        blacklist:
+          tags:
+          - PowerCage
+          - RechargerBlacklist
 
 - type: entity
   parent: BaseItemRecharger
@@ -218,6 +226,9 @@
           - HitscanBatteryAmmoProvider
           - ProjectileBatteryAmmoProvider
           - Stunbaton
+        blacklist:
+          tags:
+          - PowerCage
 
 - type: entity
   parent: BaseRecharger

@@ -1,5 +1,5 @@
 - type: entity
-  parent: BaseStructureDynamic
+  parent: [BaseStructureDynamic, BaseClass2AShipContrabandSilent]
   id: CrateTradeBaseSecure
   abstract: true
   categories: [ HideSpawnMenu ]

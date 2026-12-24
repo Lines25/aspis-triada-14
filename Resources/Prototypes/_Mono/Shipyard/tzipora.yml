@@ -10,7 +10,7 @@
   name: SKR Tzipora
   description: "Удосконалений медичний корабель, оснащений кріо, хімією та хірургією."
   price: 145530
-  category: Large
+  category: Cruiser
   group: Medical
   shuttlePath: /SharedMaps/_Mono/Shuttles/tzipora.yml
   guidebookPage: null
@@ -27,7 +27,7 @@
   minPlayers: 0
   stations:
     Tzipora:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Tzipora MED{1}'

@@ -10,7 +10,7 @@
   name: PB Padval
   description: "Padval — це фабрика і магазин, все в одному. Це судно призначене для виробництва товарів для продажу сектору тріад загалом."
   price: 79000 # i think this price is fair because its only really good for making stuff in techfabs and being a mobile store
-  category: Medium
+  category: Cruiser
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/Expedition/padval.yml
   guidebookPage: null
@@ -26,7 +26,7 @@
   minPlayers: 0
   stations:
     Padval:
-      stationProto: StandardFrontierExpeditionVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Padval EXP{1}'

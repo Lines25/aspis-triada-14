@@ -1,0 +1,88 @@
+﻿- type: entity
+  abstract: true
+  parent: BaseItem
+  id: WeaponPlasmaBase
+  components:
+  - type: AmmoCounter
+  - type: Appearance
+  - type: ContainerContainer
+    containers:
+      gun_magazine: !type:ContainerSlot
+  - type: MagazineVisuals
+    magState: mag
+    steps: 4
+    zeroVisible: true
+  - type: StaticPrice
+    price: 500
+  - type: EmitSoundOnPickup
+    sound:
+      collection: LasersPickUp
+  - type: EmitSoundOnDrop
+    sound:
+      collection: LasersDrop
+  - type: EmitSoundOnLand
+    sound:
+      collection: LasersDrop
+  - type: WeaponCaseInsertable
+
+- type: entity
+  parent: [WeaponPlasmaBase, BaseFactionGearTDFT2, BaseShipContrabandPermittableTdf]
+  id: WeaponPlasmaPSHTR
+  name: MSO PSHTR PSTL-R
+  description: A burst-fire plasma-spewing sidearm capable of self internal plasma production; it's created from MSO brand schematics purchased by the TDF for military use.
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/pshtr.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-unshaded-5
+      map: ["enum.GunVisualLayers.MagUnshaded"]
+      shader: unshaded
+  - type: Clothing
+    sprite: _Triad/Objects/Weapons/Guns/Plasma/pshtr.rsi
+    quickEquip: false
+    slots:
+    - Belt
+    - suitStorage
+    - Back
+  - type: Item
+    size: Small
+    shape:
+    - 0,0,1,0
+    - 0,1,0,1
+  - type: MagazineVisuals
+    magState: mag
+    steps: 6
+    zeroVisible: true
+  - type: Gun
+    fireRate: 5
+    burstFireRate: 15
+    shotsPerBurst: 3
+    burstCooldown: .5
+    selectedMode: Burst
+    availableModes:
+    - Burst
+    minAngle: 3
+    maxAngle: 10
+    projectileSpeed: 35
+    soundGunshot:
+      path: /Audio/Weapons/Guns/Gunshots/laser_cannon.ogg
+    soundEmpty:
+      path: /Audio/_DV/Weapons/Guns/Empty/dry_fire.ogg
+  - type: Battery
+    maxCharge: 750
+    startingCharge: 750
+  - type: ProjectileBatteryAmmoProvider
+    proto: BulletPlasmaLight
+    fireCost: 50
+  - type: Tag
+    tags:
+    - Sidearm
+  - type: BatterySelfRecharger
+    autoRecharge: true
+    autoRechargeRate: 125
+    autoRechargePause: true
+    autoRechargePauseTime: 3
+  - type: EmpResistance
+    coefficient: 0

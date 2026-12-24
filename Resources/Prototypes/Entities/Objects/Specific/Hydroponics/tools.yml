@@ -19,6 +19,7 @@
         Slash: 6
   - type: Item
     sprite: Objects/Tools/Hydroponics/hoe.rsi
+  - type: KeepOnShipSaveCleanup
 
 - type: entity
   name: plant clippers
@@ -49,6 +50,7 @@
       path: /Audio/_Shitmed/Medical/Surgery/retractor1.ogg
     endSound:
       path: /Audio/_Shitmed/Medical/Surgery/retractor2.ogg
+  - type: KeepOnShipSaveCleanup
 
 - type: entity
   name: scythe
@@ -73,6 +75,7 @@
     - back
   - type: StaticPrice
     price: 40
+  - type: KeepOnShipSaveCleanup
 
 - type: entity
   name: hatchet
@@ -103,6 +106,7 @@
   - type: SurgeryTool # Shitmed
     startSound:
       path: /Audio/_Shitmed/Medical/Surgery/saw.ogg
+  - type: KeepOnShipSaveCleanup
 
 - type: entity
   name: spade
@@ -128,6 +132,7 @@
     sprite: Objects/Tools/Hydroponics/spade.rsi
   - type: Shovel
     speedModifier: 0.75 # slower at digging than a full-sized shovel
+  - type: KeepOnShipSaveCleanup
 
 - type: entity
   name: plant bag

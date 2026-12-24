@@ -27,7 +27,13 @@ namespace Content.Shared.Preferences
     [Serializable, NetSerializable]
     public sealed partial class HumanoidCharacterProfile : ICharacterProfile
     {
-        private static readonly Regex RestrictedNameRegex = new(@"[^A-Za-zА-Яа-яҐґЄєІіЇї0-9 '\-]"); //Aspis Cyrillic names
+		/* Aspis Cyrillic names
+		 *
+		 * IDK why but Triad added `,\\u0022` so we should add that stuff here too ig
+		 * Also - `.` was added too
+		 * - Lines
+		*/
+        private static readonly Regex RestrictedNameRegex = new(@"[^A-Za-zА-Яа-яҐґЄєІіЇї0-9,\u0022 '.\-]");
         private static readonly Regex ICNameCaseRegex = new(@"^(?<word>\w)|\b(?<word>\w)(?=\w*$)");
 
         public const int MaxNameLength = 64; //Aspis 32 => 64

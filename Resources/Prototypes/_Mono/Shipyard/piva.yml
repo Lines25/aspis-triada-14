@@ -10,7 +10,7 @@
   name: PB Piva
   description: "Невеликий, але спритний вантажний човник із бічним затвором для полегшення обміну вантажем у космосі без стикування."
   price: 18500 # its got no ftl, barely any cargo space, its THE cheapest cargo ship you can buy.
-  category: Small
+  category: Cutter
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/piva.yml
   guidebookPage: Null
@@ -26,7 +26,7 @@
   minPlayers: 0
   stations:
     Piva:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Piva CIV{1}'

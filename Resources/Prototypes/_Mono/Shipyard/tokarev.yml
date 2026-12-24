@@ -10,7 +10,7 @@
   name: VIN Tokarev
   description: "Багатоцільовий корабель, який може супроводжувати медичний персонал у вивченні нових рубежів у дослідженнях, завжди готовий допомогти тим, хто цього потребує."
   price: 120000
-  category: Large
+  category: Cruiser
   group: Medical
   shuttlePath: /SharedMaps/_Mono/Shuttles/tokarev.yml
   guidebookPage: null
@@ -27,7 +27,7 @@
   minPlayers: 0
   stations:
     Tokarev:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Tokarev MED{1}'

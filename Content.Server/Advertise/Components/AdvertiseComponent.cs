@@ -1,6 +1,7 @@
 using Content.Server.Advertise.EntitySystems;
 using Content.Shared.Dataset;
 using Robust.Shared.Prototypes;
+using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom; // Triad - for TimeOffsetSerializer
 
 namespace Content.Server.Advertise.Components;
 
@@ -41,7 +42,7 @@ public sealed partial class AdvertiseComponent : Component
     /// <summary>
     /// The next time an advertisement will be said.
     /// </summary>
-    [DataField]
+    [ViewVariables]
     [Access(typeof(AdvertiseSystem))] // Mono - you really don't want to change this outside of AdvertiseSystem
     public TimeSpan NextAdvertisementTime { get; set; } = TimeSpan.Zero;
 

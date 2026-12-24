@@ -9,7 +9,7 @@
   name: Betelgeuse
   description: "Тісне рятувальне судно, яке керується надіями та мріями, але містить одну з найпотужніших корабельних гармат гірничого класу в цьому секторі."
   price: 43500
-  category: Small
+  category: Corvette
   group: Scrap
   shuttlePath: /SharedMaps/_Mono/Shuttles/betelgeuse.yml
   guidebookPage: Null
@@ -25,7 +25,7 @@
   minPlayers: 0
   stations:
     Betelgeuse:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Betelgeuse CIV{1}'

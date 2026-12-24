@@ -1,6 +1,7 @@
 # Parent this to make a grenade explosion proof, preventing accidental detonations.
 - type: entity
   id: BaseSafeGrenade
+  abstract: true
   components:
   - type: ExplosionResistance
     damageCoefficient: 0
@@ -8,6 +9,7 @@
 # Parent this to clear the explosion resistance, making them able to chain react.
 - type: entity
   id: BaseUnsafeGrenade
+  abstract: true
   components:
   - type: ExplosionResistance
     damageCoefficient: 1

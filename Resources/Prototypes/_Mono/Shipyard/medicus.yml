@@ -11,7 +11,7 @@
   name: UW Medicus #medisus
   description: "Надійне медичне судно, оснащене кріогенними, ботанічними, хімічними та фельдшерськими можливостями."
   price: 76500 #appraises at 70000
-  category: Medium
+  category: Cruiser
   group: Medical
   shuttlePath: /SharedMaps/_Mono/Shuttles/medicus.yml
   guidebookPage: null
@@ -29,7 +29,7 @@
   minPlayers: 0
   stations:
     Medicus:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Medicus MED{1}'

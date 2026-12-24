@@ -21,3 +21,4 @@
   name: "deploy foldable"
   components:
   - type: DeployFoldable
+  - type: KeepOnShipSaveCleanup

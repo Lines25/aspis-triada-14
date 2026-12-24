@@ -20,6 +20,7 @@
     solution: absorbed
   - type: Absorbent
     pickupAmount: 15
+  - type: KeepOnShipSaveCleanup
   - type: SolutionContainerManager
     solutions:
       food:
@@ -36,7 +37,6 @@
   - type: DnaSubstanceTrace
   - type: Item
     size: Small
-  - type: HLPersistOnShipSave #Triad
 
 - type: entity
   id: TowelColorWhite

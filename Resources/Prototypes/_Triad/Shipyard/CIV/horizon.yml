@@ -11,7 +11,7 @@
   name: NSC Horizon
   description: "Важке вантажне судно з двигуном AME для далеких перевезень. Для роботи рекомендується 2-4 члени екіпажу."
   price: 138000
-  category: Large
+  category: Capital
   group: Shipyard
   shuttlePath: /SharedMaps/_Triad/Shuttles/CIV/horizon.yml
   #guidebookPage: ShipyardHorizon

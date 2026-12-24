@@ -7,14 +7,14 @@
   name: TDF Adjutant
   description: "Один із перших кораблів, який можна простежити до першого справжнього військового корабля оригінального CDF, коли сектор був у повній війні. Тепер він служить нагадуванням про боротьбу та багато життів, втрачених у змаганнях, щоб розірвати кайдани гноблення. 2 TARNYX, 2 90-мм довгий лук, PDW і система ракет. Цей корабель гарантує, що ті, хто оскверняє святість незалежності сектору, знатимуть боротьбу гноблення."
   price: 145750
-  category: Medium
+  category: Frigate
   group: Security
   access: Security
   shuttlePath: /SharedMaps/_Triad/Shuttles/TDF/adjutant.yml
   guidebookPage: Null
   class:
   - Patrol
-  - Corvette
+  - Combat
   engine:
   - Bananium
 

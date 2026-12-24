@@ -38,10 +38,10 @@ comp-pda-ui-station-alert-level = Sector is at DEFCON [color={ $color }]{ $level
 
 comp-pda-ui-station-alert-level-instructions = Advise: [color=white]{ $instructions }[/color]
 
-comp-pda-ui-station-time = Shift duration: [color=white]{ $time }[/color]
+comp-pda-ui-station-time = Cycle duration: [color=white]{ $time }[/color]
 
 # Frontier
-comp-pda-ui-remaining-time = Time until shift end: [color=white]{ $time }[/color]
+comp-pda-ui-remaining-time = Estimated time till CME: [color=white]{ $time }[/color]
 
 comp-pda-ui-eject-id-button = Eject ID
 

@@ -2,11 +2,15 @@ using Content.Shared.Implants.Components;
 using Content.Shared.Mobs;
 using Content.Shared.Mobs.Components;
 using Content.Shared.Morgue.Components;
+using Content.Shared.Radio;
+using Robust.Shared.Prototypes;
 
 namespace Content.Server.Explosion.EntitySystems;
 
 public sealed partial class TriggerSystem : EntitySystem
 {
+    private static readonly ProtoId<RadioChannelPrototype> PlanetsideRattleChannel = "Traffic";
+
     public void UpdateRattleTimer()
     {
         var query = EntityQueryEnumerator<SubdermalImplantComponent, RattleComponent>();
@@ -21,12 +25,13 @@ public sealed partial class TriggerSystem : EntitySystem
 
             var shouldReset =
                 mobState.CurrentState != MobState.Dead &&
-                (rattle.DeathTime != TimeSpan.Zero ||
+                (rattle.DeathTime != null ||
                 rattle.NextTrigger != TimeSpan.Zero);
 
             if (shouldReset)
             {
-                rattle.DeathTime = TimeSpan.Zero;
+                rattle.DeathTime = null;
+                rattle.BackupTriggerThreshold = null;
                 rattle.NextTrigger = TimeSpan.Zero;
                 continue;
             }

@@ -6,7 +6,7 @@
   name: NCS Natisk
   description: "Танк із шаром армованих стінок під зовнішнім корпусом, що забезпечує його здатність посилати непристойну кількість вогневої потужності."
   price: 53500
-  category: Medium
+  category: Frigate
   group: BlackMarket
   access: Mercenary
   shuttlePath: /SharedMaps/_Mono/Shuttles/USSP/natisk.yml
@@ -23,7 +23,7 @@
   minPlayers: 0
   stations:
     Natisk:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Natisk MIL{1}'

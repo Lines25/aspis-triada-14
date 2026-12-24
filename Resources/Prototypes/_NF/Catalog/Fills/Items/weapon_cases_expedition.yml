@@ -7,7 +7,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponPistolMk58Expedition
+    - id: WeaponPistolMk58 # Triad: Removes Expedition Variants
       amount: 1
     - id: Magazine45_ACPPistolFMJ
       amount: 2
@@ -57,7 +57,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponPistolUniversalExpedition
+    - id: WeaponPistolMk32 # Triad: Removes Expedition Variants
       amount: 1
     - id: Magazine9x19mmPistolFMJ
       amount: 2
@@ -69,7 +69,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponPistolPollockExpedition
+    - id: WeaponPistolPollock # Triad: Removes Expedition Variants
       amount: 1
     - id: Magazine9x19mmPistolFMJ
       amount: 2
@@ -92,7 +92,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponRevolverArgentiExpedition
+    - id: WeaponRevolverArgenti # Triad: Removes Expedition Variants
       amount: 1
     - id: SpeedLoader556x45mmFMJ
       amount: 2
@@ -104,7 +104,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponRevolverDeckardExpedition
+    - id: WeaponRevolverDeckard # Triad: Removes Expedition Variants
       amount: 1
     - id: SpeedLoader45_magnumFMJ
       amount: 2
@@ -128,7 +128,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponRevolverMatebaExpedition
+    - id: WeaponRevolverMateba # Triad: Removes Expedition Variants
       amount: 1
     - id: SpeedLoader45_magnumFMJ
       amount: 2
@@ -140,7 +140,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponRevolverFitzExpedition
+    - id: WeaponRevolverFitz # Triad: Removes Expedition Variants
       amount: 1
     - id: SpeedLoader45_magnumFMJ
       amount: 2
@@ -152,7 +152,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponRevolverFaithExpedition
+    - id: WeaponRevolverFaith # Triad: Removes Expedition Variants
       amount: 1
     - id: SpeedLoader45_magnumFMJ
       amount: 2
@@ -164,7 +164,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponRevolverLuckyExpedition
+    - id: WeaponRevolverLucky # Triad: Removes Expedition Variants
       amount: 1
     - id: SpeedLoader45_magnumFMJ
       amount: 2
@@ -176,7 +176,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponRevolverPirateExpedition
+    - id: WeaponRevolverPirate # Triad: Removes Expedition Variants
       amount: 1
     - id: SpeedLoader45_magnumFMJ
       amount: 2
@@ -189,7 +189,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponShotgunHandmadeExpedition
+    - id: WeaponShotgunHandmade # Triad: Removes Expedition Variants
       amount: 1
     - id: AmmoBox12_gaugeBuckshot
       amount: 1
@@ -201,7 +201,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponShotgunDoubleBarreledExpedition
+    - id: WeaponShotgunDoubleBarreled # Triad: Removes Expedition Variants
       amount: 1
     - id: AmmoBox12_gaugeBuckshot
       amount: 2
@@ -213,7 +213,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponShotgunSawnExpedition
+    - id: WeaponShotgunSawn # Triad: Removes Expedition Variants
       amount: 1
     - id: AmmoBox12_gaugeBuckshot
       amount: 1
@@ -225,7 +225,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponShotgunKammererExpedition
+    - id: WeaponShotgunKammerer # Triad: Removes Expedition Variants
       amount: 1
     - id: AmmoBox12_gaugeBuckshot
       amount: 2
@@ -237,7 +237,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponShotgunEnforcerExpedition
+    - id: WeaponShotgunEnforcer # Triad: Removes Expedition Variants
       amount: 1
     - id: AmmoBox12_gaugeBuckshot
       amount: 2
@@ -264,7 +264,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponSubMachineGunWt550Expedition
+    - id: WeaponSubMachineGunWt550 # Triad: Removes Expedition Variants
       amount: 1
     - id: Magazine46x30mmSubMachineGunTopMountedFMJ
       amount: 2
@@ -278,7 +278,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponSubMachineGunAtreidesExpedition
+    - id: WeaponSubMachineGunAtreides # Triad: Removes Expedition Variants
       amount: 1
     - id: Magazine57x28mmSubMachineGunFMJ
       amount: 2
@@ -292,7 +292,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponSubMachineGunDrozdExpedition
+    - id: WeaponSubMachineGunDrozd # Triad: Removes Expedition Variants
       amount: 1
     - id: Magazine45_ACPSubMachineGunFMJ
       amount: 2
@@ -320,7 +320,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponSubMachineGunTypewriterExpedition
+    - id: WeaponSubMachineGunTypewriter # Triad: Removes Expedition Variants
       amount: 1
     - id: Magazine45_ACPSubMachineGunFMJ
       amount: 2
@@ -347,7 +347,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponRifleNovaliteC1Expedition
+    - id: WeaponRifleNovaliteC1 # Triad: Removes Expedition Variants
       amount: 1
     - id: MagazineNovaliteC1
       amount: 2
@@ -407,7 +407,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponRifleVulcanExpedition
+    - id: WeaponRifleVulcan # Triad: Removes Expedition Variants
       amount: 1
     - id: Magazine762x51mmFMJ
       amount: 2
@@ -432,7 +432,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponLaserGunExpedition
+    - id: WeaponLaserPistolNF # Triad: Removes Expedition Variants
       amount: 2
 
 - type: entity
@@ -442,7 +442,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponLaserSvalinnExpedition
+    - id: WeaponLaserSvalinn # Triad: Removes Expedition Variants
       amount: 1
     - id: PowerCellHigh
       amount: 2
@@ -454,18 +454,20 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponLaserCarbineExpedition
+    - id: WeaponLaserCarbine # Triad: Removes Expedition Variants
       amount: 1
 
-- type: entity
-  parent: WeaponCaseLong
-  id: WeaponCaseLongEnergyGunExpedition
-  suffix: Dungeon, Energy Gun
-  components:
-  - type: StorageFill
-    contents:
-    - id: WeaponEnergyGunExpedition
-      amount: 1
+# Triad: Removes the Energy Gun from the loot pool
+#- type: entity
+#  parent: WeaponCaseLong
+#  id: WeaponCaseLongEnergyGunExpedition
+#  suffix: Dungeon, Energy Gun
+#  components:
+#  - type: StorageFill
+#    contents:
+#    - id: WeaponEnergyGunExpedition
+#      amount: 1
+# Triad End
 
 - type: entity
   parent: WeaponCaseShort
@@ -474,7 +476,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponAdvancedLaserExpedition
+    - id: WeaponAdvancedLaser # Triad: Removes Expedition Variants
       amount: 1
 
 - type: entity
@@ -484,7 +486,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponLaserCannonExpedition
+    - id: WeaponLaserCannon # Triad: Removes Expedition Variants
       amount: 1
 
 - type: entity
@@ -494,7 +496,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponXrayCannonExpedition
+    - id: WeaponXrayCannon # Triad: Removes Expedition Variants
       amount: 1
 
 # Sniper
@@ -505,7 +507,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponSniperMosinExpedition
+    - id: WeaponSniperMosin # Triad: Removes Expedition Variants
       amount: 1
     - id: AmmoBox762x39mmFMJ
       amount: 2
@@ -541,7 +543,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponMusketExpedition
+    - id: Musket # Triad: Removes Expedition Variants
       amount: 1
     - id: AmmoBox145x114mm
       amount: 2
@@ -553,7 +555,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: WeaponSniperCeremonialExpedition
+    - id: WeaponSniperCeremonial # Triad: Removes Expedition Variants
       amount: 1
     - id: AmmoBox762x39mmFMJ
       amount: 2

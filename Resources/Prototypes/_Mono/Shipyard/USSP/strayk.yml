@@ -6,7 +6,7 @@
   name: NCS Strayk
   description: "Погано оснащений і тісний ударний корабель. Оснащений 2 торпедними установками та 1 30-мм ланцюгом, здатний виявляти невидимі цілі."
   price: 45820
-  category: Small
+  category: Corvette
   group: BlackMarket
   access: Mercenary
   shuttlePath: /SharedMaps/_Mono/Shuttles/USSP/strayk.yml
@@ -24,7 +24,7 @@
   minPlayers: 0
   stations:
     Strayk:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Strayk MIL{1}'

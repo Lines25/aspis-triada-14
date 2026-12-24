@@ -44,6 +44,7 @@
   - type: PressurizedSolution
     solution: drink
   - type: Shakeable
+  - type: KeepOnShipSaveCleanup
 
 - type: entity
   parent: DrinkBase

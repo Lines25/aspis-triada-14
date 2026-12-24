@@ -33,7 +33,7 @@
   # minPlayers: 0
   # stations:
     # Watchdog:
-      # stationProto: StandardFrontierVessel
+      # stationProto: StandardTriadExpedVessel
       # components:
         # - type: StationNameSetup
           # mapNameTemplate: 'Watchdog CO{1}'

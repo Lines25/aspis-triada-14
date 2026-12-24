@@ -6,7 +6,7 @@
   name: SKR QJ-270 Heavy Fighter
   description: "Оснащений 2 57-мм і 2 легкими відсіками для боєприпасів. На відміну від інших винищувачів, корпус виготовлений із пластитану, а не із сталі, що значно покращує живучість."
   price: 30300
-  category: Small
+  category: Cutter
   group: Custom
   mapchecker_group_override: Shipyard  # Treat this as a Shipyard vessel for mapchecker purposes
   shuttlePath: /SharedMaps/_Mono/Shuttles/Carrier/qj270.yml
@@ -24,7 +24,7 @@
   minPlayers: 0
   stations:
     QJ270:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'QJ-270 TSF{1}'

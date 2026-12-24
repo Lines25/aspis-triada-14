@@ -211,6 +211,8 @@
   flavor: sour
   color: "#48b3b8"
   physicalDesc: reagent-physical-desc-ferrous
+  drydockTaxFeePerUnit: 50
+  drydockTaxMinQuantity: 2
   metabolisms:
     Drink:
       effects:
@@ -234,6 +236,8 @@
   color: "#5050ff"
   boilingPoint: 165
   meltingPoint: -87
+  drydockTaxFeePerUnit: 200
+  drydockTaxMinQuantity: 2
   tileReactions: # Mono - alien romulus
   - !type:PryTileReaction
   reactiveEffects:
@@ -278,6 +282,8 @@
   recognizable: true
   boilingPoint: 337.0
   meltingPoint: 10.31
+  drydockTaxFeePerUnit: 150
+  drydockTaxMinQuantity: 2
   plantMetabolism:
   - !type:PlantAdjustToxins
     amount: 10
@@ -326,6 +332,8 @@
   color: "#00ff5f"
   boilingPoint: 340282300000000000000000000000000000000 # Ethidium bromide, which doesn't boil.
   meltingPoint: 261.0
+  drydockTaxFeePerUnit: 100
+  drydockTaxMinQuantity: 5
   plantMetabolism:
   - !type:PlantAdjustMutationLevel
     amount: 1

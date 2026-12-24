@@ -1,0 +1,26 @@
+- type: latheRecipe
+  id: ForkPlastic
+  name: lathe-recipe-ForkPlastic-name
+  result: ForkPlastic
+  parent: BaseServiceItemsRecipe
+  completetime: 1
+  materials:
+    Plastic: 75
+
+- type: latheRecipe
+  id: SpoonPlastic
+  name: lathe-recipe-SpoonPlastic-name
+  result: SpoonPlastic
+  parent: BaseServiceItemsRecipe
+  completetime: 1
+  materials:
+    Plastic: 75
+
+- type: latheRecipe
+  id: KnifePlastic
+  name: lathe-recipe-KnifePlastic-name
+  result: KnifePlastic
+  parent: BaseServiceItemsRecipe
+  completetime: 1
+  materials:
+    Plastic: 75

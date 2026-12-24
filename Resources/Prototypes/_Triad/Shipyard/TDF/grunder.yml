@@ -7,7 +7,7 @@
   name: TDF Grunder
   description: "Розроблений для швидкого розгортання, Grunder обладнаний для запуску абордажних груп із заднього відсіку. Незважаючи на відсутність броні, корабель відмінно справляється з зняттям ворожих корпусів і обходом щитів. Однак він значною мірою покладається на підтримку флоту і повинен чекати слушної нагоди для удару."
   price: 135000
-  category: Medium
+  category: Frigate
   group: Security
   access: Security
   shuttlePath: /SharedMaps/_Triad/Shuttles/TDF/grunder.yml

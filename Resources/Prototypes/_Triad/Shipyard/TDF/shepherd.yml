@@ -4,13 +4,15 @@
   name: TDF Shepherd
   description: "Модифіковане шахтне судно, модернізоване для задоволення потреби в перехоплювачі TDF. Оснащений 2 драпнірами, 2 АК-570 і 2 рубіконами, щоб швидко знищити дрібні цілі або відколоти великі. Дуже маневрений і доступний."
   price: 120000
-  category: Small
+  category: Frigate
   group: Security
   access: Security
   shuttlePath: /SharedMaps/_Triad/Shuttles/TDF/shepherd.yml
   guidebookPage: Null
   class:
-  - Frigate
+  - Combat
+  - Salvage
+  - Fighter
   engine:
   - Bananium
 
@@ -21,7 +23,7 @@
   minPlayers: 0
   stations:
     Shepherd:
-      stationProto: StandardFrontierSecurityVessel
+      stationProto: StandardTriadTdfVessel
       components:
       - type: StationNameSetup
         mapNameTemplate: 'Shepherd TDF{1}'

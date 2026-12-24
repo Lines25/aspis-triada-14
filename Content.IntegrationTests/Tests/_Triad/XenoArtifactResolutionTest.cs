@@ -88,7 +88,7 @@ public sealed class XenoArtifactResolutionTest
     /// The default test grid is a single tile; effects that spawn-and-anchor around the artifact
     /// (anomaly injectors and the like) then land off-grid and error. Plate out a real floor.
     /// </summary>
-    private static async Task PlateTestGrid(Pair.TestPair pair, Robust.UnitTesting.Pool.TestMapData testMap, int radius = 4)
+    private static async Task PlateTestGrid(Pair.TestPair pair, TestMapData testMap, int radius = 4)
     {
         var server = pair.Server;
         var tileMan = server.ResolveDependency<Robust.Shared.Map.ITileDefinitionManager>();

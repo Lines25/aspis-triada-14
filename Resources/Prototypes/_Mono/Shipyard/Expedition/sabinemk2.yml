@@ -28,7 +28,7 @@
 #  minPlayers: 0
 #  stations:
 #    Sabinemk2:
-#      stationProto: StandardFrontierExpeditionVessel
+#      stationProto: StandardTriadExpedVessel
 #      components:
 #        - type: StationNameSetup
 #          mapNameTemplate: 'Sabine MkII MIL{1}'

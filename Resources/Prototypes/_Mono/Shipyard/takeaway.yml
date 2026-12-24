@@ -11,7 +11,7 @@
   name: UW Takeaway
   description: "Влучно названа ботанічна кухонна посудина середнього розміру з порталом, який дивиться на клієнта, для замовлення на винос. Також входить у вартість обіду."
   price: 64000
-  category: Medium
+  category: Cruiser
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/takeaway.yml
   guidebookPage: ShipyardTakeaway
@@ -33,7 +33,7 @@
   minPlayers: 0
   stations:
     Takeaway:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Takeaway CIV{1}'

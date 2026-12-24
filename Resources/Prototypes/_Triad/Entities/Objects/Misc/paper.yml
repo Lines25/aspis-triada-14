@@ -32,3 +32,58 @@
     layers:
     - state: folder-tdf-invert
     - state: folder-base
+
+- type: entity
+  parent: [PaperCargoInvoice, BaseClass2AShipContrabandSilent]
+  id: PaperTfaTaxReport
+  name: TFA tax report
+  description: Uh oh.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Paper
+    content: tfa-paper-ship-tax-text # Default contents, will be edited.
+    destroyOnFax: true
+    destroyMessage: fax-delete-paper-intellectual-property
+    editingDisabled: true
+  - type: PaperVisuals
+    headerImagePath: "/Textures/_Triad/Interface/Paper/paper_heading_tfa_tax.svg.96dpi.png"
+    headerMargin: 0.0, 0.0, 0.0, 12.0
+  - type: Tag
+    tags:
+    - Document
+    - Paper
+    - NFPaperStampProtected
+
+- type: entity
+  parent: [Paper, BaseClass2AShipContrabandSilent]
+  id: PaperTfaDepositBoxNoticeArtifacts
+  name: safety deposit box notice
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: Objects/Misc/bureaucracy.rsi
+    layers:
+    - state: paper_receipt
+    - state: paper_receipt_words
+      map: ["enum.PaperVisualLayers.Writing"]
+      visible: false
+    - state: paper_stamp-generic
+      map: ["enum.PaperVisualLayers.Stamp"]
+      visible: false
+  - type: Paper
+    content: tfa-paper-deposit-box-notice-artifact-blacklist
+    destroyOnFax: true
+    destroyMessage: fax-delete-paper-intellectual-property
+    editingDisabled: true
+  - type: PaperVisuals
+    headerMargin: 0.0, 6.0, 0.0, 0.0
+    backgroundImagePath: "/Textures/Interface/Paper/paper_background_perforated.svg.96dpi.png"
+    backgroundImageTile: true
+    backgroundPatchMargin: 0.0, 6.0, 0.0, 6.0
+    contentMargin: 4.0, 4.0, 4.0, 4.0
+    maxWritableArea: 400.0, 256.0
+  - type: Tag
+    tags:
+    - Document
+    - Paper
+    - NFPaperStampProtected

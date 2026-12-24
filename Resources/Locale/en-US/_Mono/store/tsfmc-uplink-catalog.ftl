@@ -28,8 +28,8 @@ uplink-security-thrusterkit-desc = Contains 32 super capaciters. Perfect for upg
 uplink-security-cyborg-module-name = Security Cyborg Module
 uplink-security-cyborg-module-desc = A machete, an energy gun, and a stun baton, made specifically for borgs.
 
-uplink-security-eg4-name = EG-4 Energy Revolver
-uplink-security-eg4-desc = A self-recharging energy weapon, capable of shooting both disabling and lethal bolts. Like a mini-energy gun.
+uplink-security-peashooter-name = MSO PSHTR PSTL-R
+uplink-security-peashooter-desc = A burst-fire plasma-spewing sidearm capable of self internal plasma production; it's created from MSO brand schematics purchased by the TDF for military use.
 
 uplink-security-annie-name = Annie
 uplink-security-annie-desc = A 7.62x39mm subsonic weapon, made to shoulder the weight of impossible operations.

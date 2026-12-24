@@ -25,6 +25,7 @@ using Robust.Shared.Utility;
 using Robust.Shared.ContentPack;
 using Robust.Shared.Physics;
 using Robust.Shared.Map.Components;
+using Content.Shared.UserInterface; // Triad: ghosts don't use the console
 
 namespace Content.Server._NF.Shipyard.Systems;
 
@@ -89,11 +90,6 @@ public sealed partial class ShipyardSystem : SharedShipyardSystem
         SubscribeLocalEvent<ShipyardConsoleComponent, BoundUIOpenedEvent>(OnConsoleUIOpened);
         SubscribeLocalEvent<ShipyardConsoleComponent, ShipyardConsoleSellMessage>(OnSellMessage);
         SubscribeLocalEvent<ShipyardConsoleComponent, ShipyardConsolePurchaseMessage>(OnPurchaseMessage);
-        SubscribeLocalEvent<ShipyardConsoleComponent, ShipyardConsoleUnassignDeedMessage>(OnUnassignDeedMessage);
-        SubscribeLocalEvent<ShipyardConsoleComponent, ShipyardConsoleRenameMessage>(OnRenameMessage);
-        // Ship saving/loading functionality
-        SubscribeLocalEvent<ShipyardConsoleComponent, ShipyardConsoleSaveMessage>(OnSaveMessage); // Triad
-        SubscribeLocalEvent<ShipyardConsoleComponent, ShipyardConsoleLoadMessage>(OnLoadMessage);
         SubscribeLocalEvent<ShipyardConsoleComponent, EntInsertedIntoContainerMessage>(OnItemSlotChanged);
         SubscribeLocalEvent<ShipyardConsoleComponent, EntRemovedFromContainerMessage>(OnItemSlotChanged);
         SubscribeLocalEvent<RoundRestartCleanupEvent>(OnRoundRestart);
@@ -389,7 +385,7 @@ public sealed partial class ShipyardSystem : SharedShipyardSystem
         return result;
     }
 
-    private void CleanGrid(EntityUid grid, EntityUid destination)
+    internal int CleanGrid(EntityUid grid, EntityUid destination, bool sale = true)
     {
         var xform = Transform(grid);
         var enumerator = xform.ChildEnumerator;
@@ -397,7 +393,7 @@ public sealed partial class ShipyardSystem : SharedShipyardSystem
 
         while (enumerator.MoveNext(out var child))
         {
-            FindEntitiesToPreserve(child, ref entitiesToPreserve);
+            FindEntitiesToPreserve(child, ref entitiesToPreserve, sale); // Triad
         }
         foreach (var ent in entitiesToPreserve)
         {
@@ -405,17 +401,20 @@ public sealed partial class ShipyardSystem : SharedShipyardSystem
             _transform.SetCoordinates(ent, new EntityCoordinates(destination, 0, 0));
             _transform.AttachToGridOrMap(ent);
         }
+
+        return entitiesToPreserve.Count; // Triad
     }
 
     // checks if something has the ShipyardPreserveOnSaleComponent and if it does, adds it to the list
-    private void FindEntitiesToPreserve(EntityUid entity, ref List<EntityUid> output)
+    private void FindEntitiesToPreserve(EntityUid entity, ref List<EntityUid> output, bool sale = true) // Triad: sale
     {
         if (TryComp<ShipyardSellConditionComponent>(entity, out var comp) && comp.PreserveOnSale == true)
         {
             output.Add(entity);
             return;
         }
-        if (TryComp<EntityStorageComponent>(entity, out var storageComp))
+
+        if (sale && TryComp<EntityStorageComponent>(entity, out var storageComp)) // Triad: sale
         {
             // Make storage containers delete their contents when they are deleted during ship sale
             storageComp.DeleteContentsOnDestruction = true;
@@ -428,7 +427,7 @@ public sealed partial class ShipyardSystem : SharedShipyardSystem
             {
                 foreach (var ent in container.ContainedEntities)
                 {
-                    FindEntitiesToPreserve(ent, ref output);
+                    FindEntitiesToPreserve(ent, ref output, sale); // Triad
                 }
             }
         }

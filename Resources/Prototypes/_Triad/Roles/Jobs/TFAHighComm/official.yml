@@ -25,6 +25,7 @@
     - type: AddNpcFactionOnMapInit
       factions:
       - TDF # not TDF, but friendly and works with them
+    - type: ShipSavingBlacklist # TFA can't save or drydock ships, they get vouchers
     - type: CryoSleepRadioOverride
       overrides:
       - CentCom # com radio
@@ -41,6 +42,6 @@
   equipment: # clothing comes from the JobTfaHighCommandRep loadout
     id: TfaHighComPda
     ears: ClothingHeadsetAltHighCommand
-    belt: WeaponEnergyRevolver
+    belt: WeaponPlasmaPSHTR
     pocket1: BoxFolderBlack
     pocket2: LuxuryPen

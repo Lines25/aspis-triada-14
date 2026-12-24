@@ -75,41 +75,22 @@
   id: CombatModeDefault
   sound:
     collection: CombatModeDefault
-
+# Triad change start: Reuse factional for music for everyone since we dont have TSFMC or PDV as playable factions
 - type: soundCollection
   id: CombatModeDefault
   files:
     - /Audio/_Crescent/CombatMode/default_1.ogg
     - /Audio/_Crescent/CombatMode/default_2.ogg
-
-## FACTION COMBAT MUSIC TRACKS
-## ID MUST BE "combatmode<FACTION>"!
-
-### PDV
-- type: ambientMusic
-  id: CombatModePDV
-  sound:
-    collection: CombatModePDV
-
-- type: soundCollection
-  id: CombatModePDV
-  files:
-    - /Audio/_Crescent/CombatMode/PDV_1.ogg
-    - /Audio/_Crescent/CombatMode/PDV_2.ogg
-
-### TSFMC
-- type: ambientMusic
-  id: CombatModeTSFMC
-  sound:
-    collection: CombatModeTSFMC
-
-- type: soundCollection
-  id: CombatModeTSFMC
-  files:
     - /Audio/_Crescent/CombatMode/TSFMC_1.ogg
     - /Audio/_Crescent/CombatMode/TSFMC_2.ogg
+    - /Audio/_Crescent/CombatMode/PDV_1.ogg
+    - /Audio/_Crescent/CombatMode/PDV_2.ogg
+    - /Audio/StationEvents/sound_station_14.ogg
+    - /Audio/StationEvents/countdown.ogg
+# Triad removal: PDV combat music sound collection
+# Triad removal: TSFMC combat music sound collection
 
-
+# Triad end
 ### BIOME AMBIENT
 
 # far reaches III

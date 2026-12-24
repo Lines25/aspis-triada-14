@@ -19,7 +19,7 @@
     size: Normal
   - type: StaticPrice
     price: 200
-  - type: HLPersistOnShipSave #Triad
+  - type: KeepOnShipSaveCleanup
 
 #These are for instruments that are larger, can't be picked up, or have collision
 - type: entity
@@ -71,6 +71,7 @@
   - type: StaticPrice
     price: 300
   - type: RequireProjectileTarget
+  - type: KeepOnShipSaveCleanup
 
 - type: entity
   parent: BasePlaceableInstrument

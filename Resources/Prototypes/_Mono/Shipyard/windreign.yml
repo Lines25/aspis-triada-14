@@ -4,7 +4,7 @@
   name: HES Windreign
   description: "Масивне судно високого класу Horizon Energy, створене для тривалої роботи в атмосфері та видобутку газу. Перевізник із невеликим парком човників для видобутку газу та рятування. Має велику, розкішну зону екіпажу. Рекомендований екіпаж 2-6 осіб."
   price: 250000
-  category: Large
+  category: Capital
   group: Shipyard
   shuttlePath: /SharedMaps/_Mono/Shuttles/windreign.yml
   guidebookPage: Null
@@ -22,7 +22,7 @@
   minPlayers: 0
   stations:
     Windreign:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Windreign CIV{1}'

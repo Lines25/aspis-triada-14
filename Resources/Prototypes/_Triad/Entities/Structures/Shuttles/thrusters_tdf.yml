@@ -1,5 +1,12 @@
+# Triad: propulsion is not contraband. These four carried BaseClass2AShipContrabandSilent, which made
+# a store strip the hull rather than refuse it: the drydock purge deletes marked entities wherever
+# they sit, so QJ270, QJ340, QJ490 and Zephyr came back without their thrusters and gyroscopes, and
+# with the boards and capacitors inside them gone too. The purge stays absolute on purpose - anchoring
+# is something a player can do to anything - so the fix belongs here, on the thing wrongly marked.
+# TDF hulls are kept out of the drydock by ShipSavingBlacklist on BaseVesselTdf, which is the gate
+# that was actually meant to express "a TDF ship is issued, not owned".
 - type: entity
-  parent: [ThrusterLargeNfsd, BaseClass2AShipContrabandSilent]
+  parent: ThrusterLargeNfsd
   id: ThrusterLargeTdf
   suffix: TDF
   components:
@@ -7,14 +14,19 @@
     sprite: _Triad/Structure/Shuttles/thrustertdf_large.rsi
   - type: Machine
     board: LargeThrusterTDFMachineCircuitboard
+    partOverrides:
+      Capacitor: SuperCapacitorStockPart
 
 - type: entity
-  parent: [ThrusterNfsd, BaseClass2AShipContrabandSilent]
+  parent: ThrusterNfsd
   id: ThrusterTdf
   suffix: TDF
   components:
   - type: Sprite
     sprite: _Triad/Structure/Shuttles/thrustertdf.rsi
+  - type: Machine
+    partOverrides:
+      Capacitor: SuperCapacitorStockPart
 
 - type: entity
   parent: DebugThrusterNfsd
@@ -25,14 +37,20 @@
     sprite: _Triad/Structure/Shuttles/thrustertdf.rsi
   - type: Machine
     board: ThrusterNfsdMachineCircuitboard
+    partOverrides:
+      Capacitor: SuperCapacitorStockPart
 
 - type: entity
-  parent: [GyroscopeNfsd, BaseClass2AShipContrabandSilent]
+  parent: GyroscopeNfsd
   id: GyroscopeTdf
   suffix: TDF
   components:
   - type: Sprite
     sprite: _Triad/Structure/Shuttles/tdfgyroscope.rsi
+  - type: Machine
+    partOverrides:
+      Capacitor: SuperCapacitorStockPart
+      Manipulator: PicoManipulatorStockPart
 
 - type: entity
   parent: DebugGyroscopeNfsd
@@ -41,12 +59,20 @@
   components:
   - type: Sprite
     sprite: _Triad/Structure/Shuttles/tdfgyroscope.rsi
+  - type: Machine
+    partOverrides:
+      Capacitor: SuperCapacitorStockPart
+      Manipulator: PicoManipulatorStockPart
 
 - type: entity
-  parent: [SmallGyroscopeNfsd, BaseClass2AShipContrabandSilent]
+  parent: SmallGyroscopeNfsd
   id: SmallGyroscopeTdf
   name: small gyroscope
   suffix: TDF
   components:
   - type: Sprite
     sprite: _NF/Structures/Shuttles/nfsdgyroscope.rsi # TODO - Sprite
+  - type: Machine
+    partOverrides:
+      Capacitor: SuperCapacitorStockPart
+      Manipulator: PicoManipulatorStockPart

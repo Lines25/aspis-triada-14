@@ -1,0 +1,44 @@
+﻿- type: entity
+  parent: BaseItem
+  id: ModificationKitPlasmaRecharger
+  name: MSO rechager MDF kit
+  description: An MSO brand modification kit that allows for some of their weapons to recharge their inserted cartridge.
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Misc/modification_kits.rsi
+    layers:
+    - state: base
+    - state: recharger
+  - type: GuideHelp
+    guides:
+    - MSORecipes
+
+- type: entity
+  parent: BaseItem
+  id: ModificationKitPlasmaUtility
+  name: MSO utility MDF kit
+  description: An MSO brand modification kit that provides some extra utility to the gun it's used on.
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Misc/modification_kits.rsi
+    layers:
+    - state: base
+    - state: utility
+  - type: GuideHelp
+    guides:
+    - MSORecipes
+
+- type: entity
+  parent: BaseItem
+  id: ModificationKitPlasmaSpecial
+  name: MSO special MDF kit
+  description: An MSO brand modification kit that was altered with Solarian technologies. It should be able to combine two already upgraded items into one.
+  components:
+  - type: Sprite
+    sprite: _Triad/Objects/Misc/modification_kits.rsi
+    layers:
+    - state: base
+    - state: special
+  - type: GuideHelp
+    guides:
+    - MSORecipes

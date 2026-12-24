@@ -11,7 +11,7 @@
   name: NSC Prospector
   description: "Велике експедиційне судно, оснащене двоядерним AME. Для роботи рекомендується 5-7 чоловік екіпажу."
   price: 236400
-  category: Large
+  category: Capital
   group: Shipyard
   shuttlePath: /SharedMaps/_Triad/Shuttles/EXP/prospector.yml
   class:

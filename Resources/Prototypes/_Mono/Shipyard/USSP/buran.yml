@@ -6,13 +6,13 @@
   name: VEF Buran
   description: "Фрегат USSP великого розміру з величезною бортовою вогневою міццю та товстою бронею. Слава комісаріату."
   price: 320000
-  category: Large
+  category: Capital
   group: BlackMarket
   access: Mercenary
   shuttlePath: /SharedMaps/_Mono/Shuttles/USSP/buran.yml
   guidebookPage: Null
   class:
-  - Frigate
+  - Combat
   engine:
   - AME
 
@@ -23,7 +23,7 @@
   minPlayers: 0
   stations:
     Buran:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       gridComponents:
       - type: VesselInfo
         description: "Застарілий, але все ще надійний."

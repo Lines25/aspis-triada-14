@@ -10,7 +10,7 @@
   name: DFNT Promise
   description: "Старий дизайн медичного корабля ще з епохи переломів. Він оснащений усім необхідним для госпітального корабля, а також просторими приміщеннями екіпажу для тривалих змін."
   price: 106500
-  category: Medium
+  category: Cruiser
   group: Medical
   shuttlePath: /SharedMaps/_Mono/Shuttles/promise.yml
   guidebookPage: null
@@ -27,7 +27,7 @@
   minPlayers: 0
   stations:
     Promise:
-      stationProto: StandardFrontierVessel
+      stationProto: StandardTriadExpedVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Promise MED{1}'

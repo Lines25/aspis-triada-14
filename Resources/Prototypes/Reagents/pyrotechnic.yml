@@ -12,6 +12,8 @@
       amount: -2
     - !type:PlantAdjustHealth
       amount: -2
+  drydockTaxFeePerUnit: 200
+  drydockTaxMinQuantity: 2
 
 - type: reagent
   id: Thermite
@@ -189,6 +191,8 @@
   color: "#215263"
   boilingPoint: 418.0 # I went with ammonium lauryl sulfate as the basis for this
   meltingPoint: 7.4 # I made this up
+  drydockTaxFeePerUnit: 30
+  drydockTaxMinQuantity: 5
 
 - type: reagent
   id: WeldingFuel
@@ -206,6 +210,8 @@
   meltingPoint: -80.7
   friction: 0.4
   flammability: 2
+  drydockTaxFeePerUnit: 125
+  drydockTaxMinQuantity: 5
   tileReactions:
   - !type:FlammableTileReaction {}
   metabolisms:
@@ -232,3 +238,5 @@
   color: "#9e6b38"
   boilingPoint: 190.0 # Perfluorooctanoic Acid.
   meltingPoint: 45.0
+  drydockTaxFeePerUnit: 30
+  drydockTaxMinQuantity: 5

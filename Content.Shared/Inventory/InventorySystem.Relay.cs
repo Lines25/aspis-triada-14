@@ -37,11 +37,11 @@ public partial class InventorySystem
         SubscribeLocalEvent<InventoryComponent, ElectrocutionAttemptEvent>(RelayInventoryEvent);
         SubscribeLocalEvent<InventoryComponent, SlipAttemptEvent>(RelayInventoryEvent);
         SubscribeLocalEvent<InventoryComponent, RefreshMovementSpeedModifiersEvent>(RelayInventoryEvent);
-        SubscribeLocalEvent<InventoryComponent, BeforeStripEvent>(RelayInventoryEventAlways); // Mono
-        SubscribeLocalEvent<InventoryComponent, SeeIdentityAttemptEvent>(RelayInventoryEventAlways); // Mono
+        SubscribeLocalEvent<InventoryComponent, BeforeStripEvent>(RelayInventoryEvent);
+        SubscribeLocalEvent<InventoryComponent, SeeIdentityAttemptEvent>(RelayInventoryEvent);
         SubscribeLocalEvent<InventoryComponent, ModifyChangedTemperatureEvent>(RelayInventoryEvent);
         SubscribeLocalEvent<InventoryComponent, GetDefaultRadioChannelEvent>(RelayInventoryEvent);
-        SubscribeLocalEvent<InventoryComponent, RefreshNameModifiersEvent>(RelayInventoryEventAlways); // Mono
+        SubscribeLocalEvent<InventoryComponent, RefreshNameModifiersEvent>(RelayInventoryEvent);
         SubscribeLocalEvent<InventoryComponent, TransformSpeakerNameEvent>(RelayInventoryEvent);
         SubscribeLocalEvent<InventoryComponent, SelfBeforeHyposprayInjectsEvent>(RelayInventoryEvent);
         SubscribeLocalEvent<InventoryComponent, TargetBeforeHyposprayInjectsEvent>(RelayInventoryEvent);
@@ -94,19 +94,7 @@ public partial class InventorySystem
         RelayEvent((uid, component), args);
     }
 
-    // Mono
-    protected void RefRelayInventoryEventAlways<T>(EntityUid uid, InventoryComponent component, ref T args) where T : IInventoryRelayEvent
-    {
-        RelayEvent((uid, component), ref args, true);
-    }
-
-    // Mono
-    protected void RelayInventoryEventAlways<T>(EntityUid uid, InventoryComponent component, T args) where T : IInventoryRelayEvent
-    {
-        RelayEvent((uid, component), args, true);
-    }
-
-    public void RelayEvent<T>(Entity<InventoryComponent> inventory, ref T args, bool ignoreBlocked = false) where T : IInventoryRelayEvent
+    public void RelayEvent<T>(Entity<InventoryComponent> inventory, ref T args) where T : IInventoryRelayEvent
     {
         if (args.TargetSlots == SlotFlags.NONE)
             return;
@@ -114,27 +102,25 @@ public partial class InventorySystem
         // this copies the by-ref event if it is a struct
         var ev = new InventoryRelayedEvent<T>(args);
         var enumerator = new InventorySlotEnumerator(inventory, args.TargetSlots);
-        while (enumerator.NextItem(out var item, out var slot))
+        while (enumerator.NextItem(out var item))
         {
-            if (!ignoreBlocked && !inventory.Comp.RelayBlockedSlots.Contains(slot.Name)) // Mono
-                RaiseLocalEvent(item, ev);
+            RaiseLocalEvent(item, ev);
         }
 
         // and now we copy it back
         args = ev.Args;
     }
 
-    public void RelayEvent<T>(Entity<InventoryComponent> inventory, T args, bool ignoreBlocked = false) where T : IInventoryRelayEvent
+    public void RelayEvent<T>(Entity<InventoryComponent> inventory, T args) where T : IInventoryRelayEvent
     {
         if (args.TargetSlots == SlotFlags.NONE)
             return;
 
         var ev = new InventoryRelayedEvent<T>(args);
         var enumerator = new InventorySlotEnumerator(inventory, args.TargetSlots);
-        while (enumerator.NextItem(out var item, out var slot))
+        while (enumerator.NextItem(out var item))
         {
-            if (!ignoreBlocked && !inventory.Comp.RelayBlockedSlots.Contains(slot.Name)) // Mono
-                RaiseLocalEvent(item, ev);
+            RaiseLocalEvent(item, ev);
         }
     }
 

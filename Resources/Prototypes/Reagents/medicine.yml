@@ -1106,6 +1106,9 @@
         damage:
           types:
             Caustic: -0.6 # 6 per u
+      # Triad: makes you warmer as a counterpart to Insuzine.
+      - !type:AdjustTemperature
+        amount: 3300
       - !type:HealthChange
         conditions:
         - !type:OrganType # Goobstation - Yowie
@@ -1151,6 +1154,11 @@
         visualType: Medium
         messages: [ "generic-reagent-effect-nauseous" ]
         probability: 0.2
+      - !type:AdjustTemperature # Triad - Half as much as the Insuzine OD because it could cause ashing.
+        conditions:
+        - !type:ReagentThreshold
+          min: 30
+        amount: 15000
 
 - type: reagent
   id: Lacerinol

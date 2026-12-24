@@ -46,4 +46,8 @@ public class ShuttleRecord(
 
     [ViewVariables]
     public bool LoadedFromSave { get; set; } = loadedFromSave;
+
+    /// <summary>Triad: whether the ship still exists, set by the server when the records are sent.</summary>
+    [ViewVariables]
+    public bool Active { get; set; }
 }
